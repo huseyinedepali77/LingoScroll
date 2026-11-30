@@ -1,230 +1,233 @@
 [
   {
-    "id": 126112801,
+    "id": 126113001,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "She works as a secret _____ for the government.",
-    "translation": "Hükümet için gizli bir ajan olarak çalışıyor.",
-    "context": "Film ve kitaplarda sıkça duyduğun 'spy' kelimesi, gizli görevlerde bulunan ajanlar için kullanılır. Kulağa heyecan verici gelse de, gerçek hayatta casusluk pek de James Bond filmlerindeki gibi değildir! 'Is Alice Huang a spy or not?' haberindeki gibi, bazen kimin casus olduğunu anlamak bile zordur.",
+    "phrase": "My flight was _____ due to bad weather.",
+    "translation": "Uçağım kötü hava yüzünden rötarlıydı.",
+    "context": "Uçak yolculuklarında sıkça karşılaşılan bir durumdur. Hava muhalefeti, teknik arıza gibi sebeplerle uçağın kalkışının veya inişinin gecikmesi durumudur. 'Flight delays' senin planlarını alt üst edebilir, aman dikkat! İngilizcede bir şeyin geciktiğini belirtmek için 'delayed' kelimesini kullanırız.",
     "options": [
-      "spy",
-      "teacher",
-      "doctor",
-      "chef"
+      "delayed",
+      "canceled",
+      "on time",
+      "boarding"
     ],
-    "correctAnswer": "spy",
-    "category": "CASUAL",
-    "variations": [
-      "He thinks his neighbor is a spy.",
-      "The spy found secret information."
-    ]
-  },
-  {
-    "id": 126112802,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "The sudden _____ caused panic in the street.",
-    "translation": "Ani patlama sokakta paniğe neden oldu.",
-    "context": "'Explosion' kelimesi, bir şeyin aniden ve şiddetli bir şekilde patlaması anlamına gelir. 'Afghanistan explosion kills 10 students' gibi üzücü haberlerde de duyarız. Umarım bu kelimeyi sadece bilim deneylerinde veya havai fişek gösterilerinde kullanırsın!",
-    "options": [
-      "explosion",
-      "silence",
-      "party",
-      "meeting"
-    ],
-    "correctAnswer": "explosion",
-    "category": "MIXED",
-    "variations": [
-      "A loud explosion shook the building.",
-      "They heard an explosion from afar."
-    ]
-  },
-  {
-    "id": 126112803,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "phrase": "Which word means 'an offer to buy something'?",
-    "translation": "'Bir şeyi satın alma teklifi' anlamına gelen kelime hangisidir?",
-    "context": "Bir açık artırmada veya ihalelerde, bir şeyi satın almak için yaptığın teklife 'bid' denir. 'Argentina's bid to stop Falklands oil drilling rejected' haberinde olduğu gibi, bazen bu teklifler reddedilebilir. Teklif vermek için elini kaldırmak gibi düşünebilirsin!",
-    "options": [
-      "sale",
-      "bid",
-      "price",
-      "receipt"
-    ],
-    "correctAnswer": "bid",
-    "category": "BUSINESS",
-    "variations": []
-  },
-  {
-    "id": 126112804,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Heavy _____ caused flights to be cancelled.",
-    "translation": "Şiddetli fırtınalar uçuşların iptal edilmesine neden oldu.",
-    "context": "'Storm' kelimesi, yağmur, rüzgar, kar gibi hava olaylarının şiddetli olduğu durumlarda kullanılır. 'Thanksgiving storms' haberinde olduğu gibi bazen planlarımızı alt üst edebilirler. Ama battaniyenin altında sıcak çikolata içmek için de harika bir bahanedirler, değil mi?",
-    "options": [
-      "storms",
-      "sun",
-      "clouds",
-      "flowers"
-    ],
-    "correctAnswer": "storms",
+    "correctAnswer": "delayed",
     "category": "TRAVEL",
     "variations": [
-      "The ship survived the violent storm.",
-      "We saw a big storm coming."
+      "Our train was _____ by an hour.",
+      "The meeting is _____ until tomorrow."
     ]
   },
   {
-    "id": 126112805,
+    "id": 126113002,
     "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The team made an amazing _____ to win the game.",
-    "translation": "Takım maçı kazanmak için inanılmaz bir geri dönüş yaptı.",
-    "context": "Özellikle spor haberlerinde sıkça duyduğun 'comeback', geride olan bir takımın veya kişinin birdenbire durumu tersine çevirip öne geçmesi anlamına gelir. 'Spurs make super comeback against Lakers' haberindeki gibi, maçların en heyecanlı anları genellikle bu geri dönüşlerdir! Hayatta da düşüp kalktığında, bir 'comeback' yapabilirsin!",
+    "level": "BEGINNER",
+    "phrase": "The two parties agreed to form a _____ government.",
+    "translation": "İki parti koalisyon hükümeti kurmak için anlaştı.",
+    "context": "Birden fazla siyasi partinin, tek başına yeterli çoğunluğu sağlayamadığında, bir araya gelerek ortak bir hükümet kurması durumudur. Tıpkı bir takım sporu gibi, herkesin anlaşması ve ortak hedefler belirlemesi gerekir. İspanya'da da sağ partilerin koalisyon kurmaya çalıştığı haberlerde yer alıyor.",
     "options": [
-      "comeback",
-      "mistake",
-      "timeout",
-      "score"
+      "coalition",
+      "solo",
+      "single",
+      "monarchy"
     ],
-    "correctAnswer": "comeback",
-    "category": "CASUAL",
-    "variations": [
-      "She is trying to make a comeback in music.",
-      "His political comeback surprised everyone."
-    ]
-  },
-  {
-    "id": 126112806,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "What does 'slammed with storms' mean?",
-    "translation": "'Slammed with storms' ne anlama gelir?",
-    "context": "Bu ifade, bir yerin şiddetli fırtınalardan çok etkilendiğini anlatır. 'US slammed with Thanksgiving storms' haberindeki gibi, fırtınanın bir yere sertçe çarptığını hayal edebilirsin. Yani bildiğimiz 'fırtına vurdu' demenin biraz daha havalı ve dramatik hali!",
-    "options": [
-      "Experienced severe storms",
-      "Enjoyed light rain",
-      "Avoided bad weather",
-      "Waited for sunshine"
-    ],
-    "correctAnswer": "Experienced severe storms",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126112807,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The company delayed its latest _____ due to a shortage.",
-    "translation": "Şirket, kıtlık nedeniyle son yonga sevkiyatlarını erteledi.",
-    "context": "'Chip shipments' ifadesi, bilgisayarlar, telefonlar ve diğer elektronik cihazlar için üretilen mikroçip veya yongaların bir yerden başka bir yere taşınması, sevk edilmesi anlamına gelir. 'Nvidia hits pause on chip shipments' haberinde olduğu gibi, bu sevkiyatlar durduğunda bütün dünya teknolojisi etkilenebilir! Minik çiplerin ne kadar önemli olduğunu görüyorsun, değil mi?",
-    "options": [
-      "chip shipments",
-      "food orders",
-      "car sales",
-      "book deliveries"
-    ],
-    "correctAnswer": "chip shipments",
+    "correctAnswer": "coalition",
     "category": "BUSINESS",
     "variations": [
-      "Global chip shipments decreased last quarter.",
-      "They are tracking the next chip shipments."
+      "They formed a _____ to achieve their goals.",
+      "A _____ needs strong leadership."
     ]
   },
   {
-    "id": 126112808,
+    "id": 126113003,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "BEGINNER",
+    "phrase": "Which phrase means to change from one brand or service to another?",
+    "translation": "'Switch to' bir markadan veya hizmetten diğerine geçmek demektir.",
+    "context": "Bir markadan veya üründen başka bir markaya geçiş yapmak demektir. Mesela 'Can I switch to Kobo?' demek, Kindle'dan Kobo'ya geçmek istiyorum anlamına gelir. Tıpkı telefon operatörünü değiştirmek veya farklı bir kahve markasına geçmek gibi düşünebilirsin!",
+    "options": [
+      "stick with",
+      "switch to",
+      "hold on",
+      "give up"
+    ],
+    "correctAnswer": "switch to",
+    "category": "CASUAL",
+    "variations": []
+  },
+  {
+    "id": 126113004,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "We can't go out because of the _____ rain.",
+    "translation": "Yoğun yağmur yüzünden dışarı çıkamıyoruz.",
+    "context": "'Heavy rain' sağanak yağmur demektir. Yani bardaktan boşanırcasına yağan, şemsiyenin bile işe yaramadığı o tür yağmur. Bazı bölgelerde yolların kapanmasına bile yol açabiliyor, tıpkı sel haberlerinde olduğu gibi. Hava durumunu kontrol etmeden dışarı çıkma, yoksa sırılsıklam olabilirsin!",
+    "options": [
+      "heavy",
+      "light",
+      "tiny",
+      "few"
+    ],
+    "correctAnswer": "heavy",
+    "category": "MIXED",
+    "variations": [
+      "There was _____ traffic on the road.",
+      "She lifted the _____ box."
+    ]
+  },
+  {
+    "id": 126113005,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "My car broke down, so it had to be _____.",
-    "translation": "Arabam bozuldu, bu yüzden çekilmesi gerekti.",
-    "context": "Bir araba veya gemi gibi bir aracın arıza yapıp başka bir araç (genellikle çekici) tarafından çekilerek götürülmesine 'towed away' denir. 'Capsized tanker... to be towed away from Ibiza' haberindeki gibi, bazen büyük gemilerin bile yardıma ihtiyacı olur. Umarım arabanın başına böyle bir şey gelmez, yoksa masrafı büyük olur!",
+    "phrase": "Qatar is submitting an _____ bid for the next games.",
+    "translation": "Katar bir sonraki oyunlar için bir Olimpiyat teklifi sunuyor.",
+    "context": "Bir şehrin veya ülkenin Olimpiyat Oyunları'na ev sahipliği yapmak için yaptığı resmi başvurudur. Büyük bir organizasyon ve ülke için prestij meselesidir! Tıpkı ev sahipliği yapmak için bir parti düzenlemeye çalışmak gibi ama çok daha büyük ölçekli ve milyonlarca izleyicinin ilgisini çeken bir olay!",
     "options": [
-      "towed away",
-      "driven fast",
-      "painted new",
-      "sold quickly"
+      "Olympic",
+      "local",
+      "annual",
+      "small"
     ],
-    "correctAnswer": "towed away",
+    "correctAnswer": "Olympic",
     "category": "TRAVEL",
     "variations": [
-      "The illegally parked car was towed away.",
-      "They had to tow away the damaged boat."
+      "The city launched its _____ campaign.",
+      "Paris won the _____ Games bid."
     ]
   },
   {
-    "id": 126112809,
+    "id": 126113006,
     "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "The leader tried to _____ before the election.",
-    "translation": "Lider seçim öncesinde destekçilerini toplamaya çalıştı.",
-    "context": "Politikada veya büyük bir hareketin parçası olarak, insanları bir araya getirip motive etmek, coşturmak anlamına gelir. 'Spanish PM and rivals rally supporters' haberinde olduğu gibi, liderler seçimden önce bunu sıkça yapar. Bir futbol maçı öncesi taraftarları gaza getiren teknik direktör gibi düşünebilirsin!",
+    "level": "INTERMEDIATE",
+    "phrase": "The company decided to _____ controls on its new products.",
+    "translation": "Şirket yeni ürünlerindeki kontrolleri sıkılaştırmaya karar verdi.",
+    "context": "Bir sistemdeki kuralları, denetimleri veya güvenlik önlemlerini daha sıkı hale getirmek demektir. Güvenlikten veya kaliteden ödün vermemek için adeta bir vida sıkmak gibi düşünebilirsin. Nvidia'nın çip kontrollerini 'tighten' ettiği haberlerde yer alıyor.",
     "options": [
-      "rally supporters",
-      "cancel meetings",
-      "ignore critics",
-      "avoid discussions"
+      "tighten",
+      "loosen",
+      "open",
+      "relax"
     ],
-    "correctAnswer": "rally supporters",
-    "category": "CASUAL",
-    "variations": [
-      "His speech aimed to rally more supporters.",
-      "The new policy helped to rally public support."
-    ]
-  },
-  {
-    "id": 126112810,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "What does it mean if an athlete is 'in contention'?",
-    "translation": "Bir sporcunun 'in contention' olması ne anlama gelir?",
-    "context": "Spor dünyasında, bir sporcunun veya takımın bir şampiyonluk veya önemli bir pozisyon için hala güçlü bir aday olduğunu, yani 'iddialı' olduğunu belirtir. 'McKibbin in contention at Australian PGA Championship' haberindeki gibi, bu onların kazanma şansının yüksek olduğunu gösterir. Yani, 'Ben de varım!' demenin daha havalı bir yolu!",
-    "options": [
-      "They are injured and cannot play.",
-      "They have already won the championship.",
-      "They have a good chance to win or place high.",
-      "They are withdrawing from the competition."
-    ],
-    "correctAnswer": "They have a good chance to win or place high.",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126112811,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "The government approved new offshore _____ projects.",
-    "translation": "Hükümet, yeni açık deniz petrol arama projelerini onayladı.",
-    "context": "'Oil drilling', petrol çıkarmak için yerin altını (veya denizin dibini) delme işlemidir. 'Argentina's bid to stop Falklands oil drilling rejected' haberinde olduğu gibi, bu konu genellikle çevresel ve politik tartışmalara yol açar. Kocaman bir pipetle dünyanın içindeki yağı çekmek gibi düşünebilirsin, ama çok daha karmaşık ve riskli!",
-    "options": [
-      "oil drilling",
-      "water conservation",
-      "forest planting",
-      "solar panel"
-    ],
-    "correctAnswer": "oil drilling",
+    "correctAnswer": "tighten",
     "category": "BUSINESS",
     "variations": [
-      "Deep sea oil drilling carries risks.",
-      "Environmentalists oppose new oil drilling."
+      "They need to _____ security measures.",
+      "The regulations were _____ last year."
     ]
   },
   {
-    "id": 126112812,
+    "id": 126113007,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "What does 'recaptured' mean in the news headline 'Pregnant inmate recaptured'?",
+    "translation": "'Recaptured' kelimesi 'tekrar yakalandı' anlamına gelir.",
+    "context": "Genellikle kaçan bir suçlunun veya hayvanın tekrar yakalanması durumudur. Film sahnelerinde polislerin peşine düştüğü ve sonunda yakaladığı sahneyi düşün, işte o an 'recaptured' oluyor! New Mexico'da polis aracını çalan hamile mahkumun tekrar yakalandığı haberi buna güzel bir örnek.",
+    "options": [
+      "freed again",
+      "caught again",
+      "released on bail",
+      "escaped successfully"
+    ],
+    "correctAnswer": "caught again",
+    "category": "CASUAL",
+    "variations": []
+  },
+  {
+    "id": 126113008,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The bottled water _____ caused public concern.",
+    "translation": "Şişelenmiş su paniği kamuoyunda endişeye neden oldu.",
+    "context": "Genellikle bir ürün, durum veya olay hakkında halk arasında yayılan korku veya endişe durumudur. Mesela 'food scare' bir gıda maddesiyle ilgili endişeleri ifade eder. Yani bir anda herkesin 'Eyvah, bu güvenli mi?' diye düşündüğü bir durum. Hindistan'daki şişelenmiş su vakası da tam olarak böyle bir 'scare' yaratmış.",
+    "options": [
+      "scare",
+      "calm",
+      "joy",
+      "peace"
+    ],
+    "correctAnswer": "scare",
+    "category": "MIXED",
+    "variations": [
+      "There was a health _____ in the city.",
+      "The recent outbreak caused a global _____."
+    ]
+  },
+  {
+    "id": 126113009,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "It was one of the _____ travel days of the year.",
+    "translation": "Yılın en yoğun seyahat günlerinden biriydi.",
+    "context": "Yılın en çok seyahat edilen, en kalabalık günlerini ifade eder. Bayram tatilleri, yaz sezonu başlangıcı gibi zamanlarda havaalanları ve yollar iğne atsan yere düşmez! Planlarını yaparken bu günlerden kaçınmak isteyebilirsin, yoksa bilet bulmakta veya trafikte zorlanabilirsin!",
+    "options": [
+      "busiest",
+      "emptiest",
+      "quietest",
+      "slowest"
+    ],
+    "correctAnswer": "busiest",
+    "category": "TRAVEL",
+    "variations": [
+      "Christmas Eve is always one of the _____ shopping days.",
+      "The roads are _____ during rush hour."
+    ]
+  },
+  {
+    "id": 126113010,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The football club needs to _____ transfer funds to buy new players.",
+    "translation": "Futbol kulübünün yeni oyuncular almak için transfer fonlarını artırması gerekiyor.",
+    "context": "Bir şeyi artırmak, geliştirmek veya güçlendirmek anlamında kullanılır. Futbol dünyasında 'transfer funds' yani oyuncu transferleri için ayrılan parayı artırmak çok önemlidir. Tıpkı bir oyunda gücünü 'boost' etmek gibi, Man Utd'nin de küme düşme derdinden kurtulmak için fonlarını 'boost' etmesi gerekiyor!",
+    "options": [
+      "boost",
+      "decrease",
+      "reduce",
+      "cut"
+    ],
+    "correctAnswer": "boost",
+    "category": "BUSINESS",
+    "variations": [
+      "The company hopes to _____ its sales.",
+      "Exercising can _____ your energy levels."
+    ]
+  },
+  {
+    "id": 126113011,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Which term describes a large ship that has overturned?",
-    "translation": "Devrilmiş büyük bir gemiyi tanımlayan terim hangisidir?",
-    "context": "Bir geminin veya botun suya batmadan yan yatması veya ters dönmesi durumuna 'capsized' denir. 'Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza' haberindeki gibi, bu durum genellikle tehlikeli kirliliğe yol açabilir ve kurtarma ekipleri için büyük bir zorluktur. Bir teknenin yan dönüp su alması gibi düşün, ama çok daha büyük ve riskli bir versiyonu!",
+    "phrase": "Which phrase means to follow rules or requirements?",
+    "translation": "'Comply with rules' kurallara veya gerekliliklere uymak demektir.",
+    "context": "Bir kurala, yasaya veya gereksinime uymak, riayet etmek demektir. Tıpkı okulda derslere zamanında gelme kuralına uymak gibi. Sosyal medyada dijital kimlik yaş doğrulamasına 'comply' etmek de kurallara uymak anlamına gelir. Uymayanlar için kötü sonuçları olabilir, dikkat!",
     "options": [
-      "sinking boat",
-      "capsized tanker",
-      "docked vessel",
-      "cruising yacht"
+      "defy rules",
+      "ignore rules",
+      "comply with rules",
+      "break rules"
     ],
-    "correctAnswer": "capsized tanker",
-    "category": "TRAVEL",
+    "correctAnswer": "comply with rules",
+    "category": "CASUAL",
     "variations": []
+  },
+  {
+    "id": 126113012,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The scientist calls for new laws to _____ the frontier of AI.",
+    "translation": "Bilim insanı yapay zekanın sınırlarını yavaşlatmak için yeni yasalar çağrısında bulunuyor.",
+    "context": "Bir şeyin ilerlemesini, gelişimini yavaşlatmak demektir. 'Slow the frontier' derken, yapay zekanın hızla ilerleyen sınırlarını, yani yeni gelişmelerini kontrol altına alarak yavaşlatmaktan bahsediliyor. Tıpkı bir yarışta 'gazı biraz kesmek' veya hız limitine uymak gibi düşünebilirsin, çünkü bazen çok hızlı gitmek tehlikeli olabilir!",
+    "options": [
+      "slow",
+      "accelerate",
+      "speed",
+      "boost"
+    ],
+    "correctAnswer": "slow",
+    "category": "MIXED",
+    "variations": [
+      "The government aims to _____ inflation.",
+      "He tried to _____ his breathing."
+    ]
   }
 ]
