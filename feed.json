@@ -1,233 +1,233 @@
 [
   {
-    "id": 126113001,
+    "id": 126120301,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "My flight was _____ due to bad weather.",
-    "translation": "Uçağım kötü hava yüzünden rötarlıydı.",
-    "context": "Uçak yolculuklarında sıkça karşılaşılan bir durumdur. Hava muhalefeti, teknik arıza gibi sebeplerle uçağın kalkışının veya inişinin gecikmesi durumudur. 'Flight delays' senin planlarını alt üst edebilir, aman dikkat! İngilizcede bir şeyin geciktiğini belirtmek için 'delayed' kelimesini kullanırız.",
+    "phrase": "The security team will _____ spending to protect our office.",
+    "translation": "harcamaları artırmak",
+    "context": "Şirket bütçesini veya güvenlik yatırımlarını coşturup artırmak istediğinde bu harika kalıbı kullanırsın. Sokakta veya iş yerinde 'Let's ramp up production!' diyerek herkesi gaza getirebilirsin.",
     "options": [
-      "delayed",
-      "canceled",
-      "on time",
-      "boarding"
+      "ramp up",
+      "slow down",
+      "shut down",
+      "cut off"
     ],
-    "correctAnswer": "delayed",
-    "category": "TRAVEL",
-    "variations": [
-      "Our train was _____ by an hour.",
-      "The meeting is _____ until tomorrow."
-    ]
-  },
-  {
-    "id": 126113002,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "The two parties agreed to form a _____ government.",
-    "translation": "İki parti koalisyon hükümeti kurmak için anlaştı.",
-    "context": "Birden fazla siyasi partinin, tek başına yeterli çoğunluğu sağlayamadığında, bir araya gelerek ortak bir hükümet kurması durumudur. Tıpkı bir takım sporu gibi, herkesin anlaşması ve ortak hedefler belirlemesi gerekir. İspanya'da da sağ partilerin koalisyon kurmaya çalıştığı haberlerde yer alıyor.",
-    "options": [
-      "coalition",
-      "solo",
-      "single",
-      "monarchy"
-    ],
-    "correctAnswer": "coalition",
+    "correctAnswer": "ramp up",
     "category": "BUSINESS",
     "variations": [
-      "They formed a _____ to achieve their goals.",
-      "A _____ needs strong leadership."
+      "We need to ramp up security fast.",
+      "They plan to ramp up spending soon."
     ]
   },
   {
-    "id": 126113003,
+    "id": 126120302,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "Let us check which flight schedule is _____ today.",
+    "translation": "gerçek, hakiki",
+    "context": "Sosyal medyada gördüğün o inanılmaz kedi videolarının veya fırtına görüntülerin gerçek mi yoksa yapay zeka ürünü mü olduğunu anlamaya çalışırken bu kelime hayat kurtarır. 'Is this video real?' diye sormak en doğal hakkın!",
+    "options": [
+      "real",
+      "fake",
+      "broken",
+      "lost"
+    ],
+    "correctAnswer": "real",
+    "category": "TRAVEL",
+    "variations": [
+      "Is this ticket real or fake?",
+      "Make sure your passport is real."
+    ]
+  },
+  {
+    "id": 126120303,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Which phrase means to change from one brand or service to another?",
-    "translation": "'Switch to' bir markadan veya hizmetten diğerine geçmek demektir.",
-    "context": "Bir markadan veya üründen başka bir markaya geçiş yapmak demektir. Mesela 'Can I switch to Kobo?' demek, Kindle'dan Kobo'ya geçmek istiyorum anlamına gelir. Tıpkı telefon operatörünü değiştirmek veya farklı bir kahve markasına geçmek gibi düşünebilirsin!",
+    "phrase": "Maçta son dakikada atılan harika gol için arkadaşına ne dersin?",
+    "translation": "Bu galibiyet kesinlikle harika bir dönüm noktası olacak.",
+    "context": "Futbolda kötü giden gidişatın bir anda tersine döndüğü o efsane anlar için kullanılır. Günlük hayatta işler iyi gitmeye başladığında da 'This is a total turning point!' diyerek coşkuyu artırabilirsin.",
     "options": [
-      "stick with",
-      "switch to",
-      "hold on",
-      "give up"
+      "This win is a huge turning point for us.",
+      "The weather is very cold today.",
+      "I lost my luggage at the airport.",
+      "We need more coffee in the office."
     ],
-    "correctAnswer": "switch to",
+    "correctAnswer": "This win is a huge turning point for us.",
     "category": "CASUAL",
     "variations": []
   },
   {
-    "id": 126113004,
+    "id": 126120304,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "We can't go out because of the _____ rain.",
-    "translation": "Yoğun yağmur yüzünden dışarı çıkamıyoruz.",
-    "context": "'Heavy rain' sağanak yağmur demektir. Yani bardaktan boşanırcasına yağan, şemsiyenin bile işe yaramadığı o tür yağmur. Bazı bölgelerde yolların kapanmasına bile yol açabiliyor, tıpkı sel haberlerinde olduğu gibi. Hava durumunu kontrol etmeden dışarı çıkma, yoksa sırılsıklam olabilirsin!",
+    "phrase": "Please do not _____ me while I am coding.",
+    "translation": "engellemek, kesintiye uğratmak",
+    "context": "En heyecanlı yerinde bilgisayar oyununun veya yazılım kodlamanın ortasında biri gelip seni böldüğünde tam bu fiili yapıştırırsın. Günlük hayatta 'Sorry to cut you off' diyerek lafa girmek de çok yaygındır.",
     "options": [
-      "heavy",
-      "light",
-      "tiny",
-      "few"
+      "cut off",
+      "clean up",
+      "wake up",
+      "bring in"
     ],
-    "correctAnswer": "heavy",
+    "correctAnswer": "cut off",
     "category": "MIXED",
     "variations": [
-      "There was _____ traffic on the road.",
-      "She lifted the _____ box."
+      "Do not cut off my internet connection.",
+      "They cut off the power supply."
     ]
   },
   {
-    "id": 126113005,
+    "id": 126120305,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Qatar is submitting an _____ bid for the next games.",
-    "translation": "Katar bir sonraki oyunlar için bir Olimpiyat teklifi sunuyor.",
-    "context": "Bir şehrin veya ülkenin Olimpiyat Oyunları'na ev sahipliği yapmak için yaptığı resmi başvurudur. Büyük bir organizasyon ve ülke için prestij meselesidir! Tıpkı ev sahipliği yapmak için bir parti düzenlemeye çalışmak gibi ama çok daha büyük ölçekli ve milyonlarca izleyicinin ilgisini çeken bir olay!",
+    "phrase": "The police started to _____ the strange funeral case.",
+    "translation": "araştırmak, soruşturmak",
+    "context": "Tuhaf bir olay veya gizemli bir suçla karşılaştığında polislerin yaptığı ilk iştir. Dedektifçilik oynamayı seviyorsan 'We must investigate this mystery!' diyerek havalı bir duruş sergileyebilirsin.",
     "options": [
-      "Olympic",
-      "local",
-      "annual",
-      "small"
+      "investigate",
+      "celebrate",
+      "ignore",
+      "forget"
     ],
-    "correctAnswer": "Olympic",
-    "category": "TRAVEL",
+    "correctAnswer": "investigate",
+    "category": "MIXED",
     "variations": [
-      "The city launched its _____ campaign.",
-      "Paris won the _____ Games bid."
+      "Detectives will investigate the crime scene.",
+      "Police continue to investigate the fraud."
     ]
   },
   {
-    "id": 126113006,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The company decided to _____ controls on its new products.",
-    "translation": "Şirket yeni ürünlerindeki kontrolleri sıkılaştırmaya karar verdi.",
-    "context": "Bir sistemdeki kuralları, denetimleri veya güvenlik önlemlerini daha sıkı hale getirmek demektir. Güvenlikten veya kaliteden ödün vermemek için adeta bir vida sıkmak gibi düşünebilirsin. Nvidia'nın çip kontrollerini 'tighten' ettiği haberlerde yer alıyor.",
-    "options": [
-      "tighten",
-      "loosen",
-      "open",
-      "relax"
-    ],
-    "correctAnswer": "tighten",
-    "category": "BUSINESS",
-    "variations": [
-      "They need to _____ security measures.",
-      "The regulations were _____ last year."
-    ]
-  },
-  {
-    "id": 126113007,
+    "id": 126120306,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "What does 'recaptured' mean in the news headline 'Pregnant inmate recaptured'?",
-    "translation": "'Recaptured' kelimesi 'tekrar yakalandı' anlamına gelir.",
-    "context": "Genellikle kaçan bir suçlunun veya hayvanın tekrar yakalanması durumudur. Film sahnelerinde polislerin peşine düştüğü ve sonunda yakaladığı sahneyi düşün, işte o an 'recaptured' oluyor! New Mexico'da polis aracını çalan hamile mahkumun tekrar yakalandığı haberi buna güzel bir örnek.",
+    "phrase": "Yapay zeka hukuk girişiminin küçük bir hukuk bürosunu satın alması olayını açıklarken hangisini kullanırsın?",
+    "translation": "Şirketler büyümek için küçük büroları satın alıyor.",
+    "context": "İş dünyasında büyük balıkların küçük balıkları yutarak devasa bir yapı oluşturması trendini anlatır. Yatırımcı toplantılarında bu terimi kullanarak akıllıca bir hava atabilirsin.",
     "options": [
-      "freed again",
-      "caught again",
-      "released on bail",
-      "escaped successfully"
+      "Companies are buying small firms in a roll-up trend.",
+      "Everyone loves eating burgers at night.",
+      "Airports are extremely busy during summer.",
+      "The weather forecast looks sunny and warm."
     ],
-    "correctAnswer": "caught again",
-    "category": "CASUAL",
+    "correctAnswer": "Companies are buying small firms in a roll-up trend.",
+    "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126113008,
+    "id": 126120307,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "The bottled water _____ caused public concern.",
-    "translation": "Şişelenmiş su paniği kamuoyunda endişeye neden oldu.",
-    "context": "Genellikle bir ürün, durum veya olay hakkında halk arasında yayılan korku veya endişe durumudur. Mesela 'food scare' bir gıda maddesiyle ilgili endişeleri ifade eder. Yani bir anda herkesin 'Eyvah, bu güvenli mi?' diye düşündüğü bir durum. Hindistan'daki şişelenmiş su vakası da tam olarak böyle bir 'scare' yaratmış.",
+    "phrase": "Our team needs to _____ a formal complaint about the referee.",
+    "translation": "resmi şikayette bulunmak, bildirim yapmak",
+    "context": "Hakem hatalarından veya kötü hizmetten bıktığında federasyona veya yönetime başvururken bu resmi kalıbı kullanırsın. 'I will lodge a complaint!' diyerek hakkını arayabilirsin.",
     "options": [
-      "scare",
-      "calm",
-      "joy",
-      "peace"
+      "lodge",
+      "build",
+      "wash",
+      "paint"
     ],
-    "correctAnswer": "scare",
-    "category": "MIXED",
+    "correctAnswer": "lodge",
+    "category": "CASUAL",
     "variations": [
-      "There was a health _____ in the city.",
-      "The recent outbreak caused a global _____."
+      "They decided to lodge a complaint today.",
+      "You can lodge your complaint online."
     ]
   },
   {
-    "id": 126113009,
+    "id": 126120308,
     "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "It was one of the _____ travel days of the year.",
-    "translation": "Yılın en yoğun seyahat günlerinden biriydi.",
-    "context": "Yılın en çok seyahat edilen, en kalabalık günlerini ifade eder. Bayram tatilleri, yaz sezonu başlangıcı gibi zamanlarda havaalanları ve yollar iğne atsan yere düşmez! Planlarını yaparken bu günlerden kaçınmak isteyebilirsin, yoksa bilet bulmakta veya trafikte zorlanabilirsin!",
+    "level": "INTERMEDIATE",
+    "phrase": "Be careful when you walk near the dangerous _____ line.",
+    "translation": "sahil şeridi, kıyı",
+    "context": "İklim değişikliğiyle mücadele ederken veya sahil kenarında tatil yaparken deniz kıyısındaki yürüyüş yolları için kullanılır. Seyahat ederken 'Let us walk along the coastline' demek çok romantiktir.",
     "options": [
-      "busiest",
-      "emptiest",
-      "quietest",
-      "slowest"
+      "coastline",
+      "highway",
+      "ceiling",
+      "kitchen"
     ],
-    "correctAnswer": "busiest",
+    "correctAnswer": "coastline",
     "category": "TRAVEL",
     "variations": [
-      "Christmas Eve is always one of the _____ shopping days.",
-      "The roads are _____ during rush hour."
+      "We saved the lovely coastline together.",
+      "The coastline was damaged by the storm."
     ]
   },
   {
-    "id": 126113010,
+    "id": 126120309,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "The football club needs to _____ transfer funds to buy new players.",
-    "translation": "Futbol kulübünün yeni oyuncular almak için transfer fonlarını artırması gerekiyor.",
-    "context": "Bir şeyi artırmak, geliştirmek veya güçlendirmek anlamında kullanılır. Futbol dünyasında 'transfer funds' yani oyuncu transferleri için ayrılan parayı artırmak çok önemlidir. Tıpkı bir oyunda gücünü 'boost' etmek gibi, Man Utd'nin de küme düşme derdinden kurtulmak için fonlarını 'boost' etmesi gerekiyor!",
+    "phrase": "Geopolitical tensions carry a high _____ of spreading globally.",
+    "translation": "risk, tehlike",
+    "context": "Dünya gündemindeki sıcak çatışmaların başka ülkelere sıçrama tehlikesini konuşurken uzlaşmaz durumları tanımlamak için kullanılır. Haber bültenlerinin vazgeçilmez kelimesidir.",
     "options": [
-      "boost",
-      "decrease",
-      "reduce",
-      "cut"
+      "risk",
+      "bonus",
+      "fame",
+      "gift"
     ],
-    "correctAnswer": "boost",
-    "category": "BUSINESS",
+    "correctAnswer": "risk",
+    "category": "MIXED",
     "variations": [
-      "The company hopes to _____ its sales.",
-      "Exercising can _____ your energy levels."
+      "There is a huge risk of rain.",
+      "Do not take any unnecessary risks."
     ]
   },
   {
-    "id": 126113011,
+    "id": 126120310,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Which phrase means to follow rules or requirements?",
-    "translation": "'Comply with rules' kurallara veya gerekliliklere uymak demektir.",
-    "context": "Bir kurala, yasaya veya gereksinime uymak, riayet etmek demektir. Tıpkı okulda derslere zamanında gelme kuralına uymak gibi. Sosyal medyada dijital kimlik yaş doğrulamasına 'comply' etmek de kurallara uymak anlamına gelir. Uymayanlar için kötü sonuçları olabilir, dikkat!",
+    "phrase": "Apple'ın yeni telefon piyasaya sürme sürecindeki ekran sıkıntısını ifade etmek için hangisi uygundur?",
+    "translation": "Telefonların piyasaya çıkış süreci ekran kıtlığı nedeniyle zorlu geçiyor.",
+    "context": "Teknoloji dünyasında yeni bir ürünün piyasaya sürüldüğü o sancılı ve problemli dönemi anlatmak için kullanılan harika bir ifadedir. Geek sohbetlerinde karizmatik durur.",
     "options": [
-      "defy rules",
-      "ignore rules",
-      "comply with rules",
-      "break rules"
+      "The product rollout continues with severe shortages.",
+      "We love eating fresh apples every morning.",
+      "Planes fly fast across the blue sky.",
+      "Trains arrive on time during weekends."
     ],
-    "correctAnswer": "comply with rules",
-    "category": "CASUAL",
+    "correctAnswer": "The product rollout continues with severe shortages.",
+    "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126113012,
+    "id": 126120311,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "The scientist calls for new laws to _____ the frontier of AI.",
-    "translation": "Bilim insanı yapay zekanın sınırlarını yavaşlatmak için yeni yasalar çağrısında bulunuyor.",
-    "context": "Bir şeyin ilerlemesini, gelişimini yavaşlatmak demektir. 'Slow the frontier' derken, yapay zekanın hızla ilerleyen sınırlarını, yani yeni gelişmelerini kontrol altına alarak yavaşlatmaktan bahsediliyor. Tıpkı bir yarışta 'gazı biraz kesmek' veya hız limitine uymak gibi düşünebilirsin, çünkü bazen çok hızlı gitmek tehlikeli olabilir!",
+    "phrase": "The startup managed to raise a massive _____ of venture capital.",
+    "translation": "başlangıç aşaması yatırım turu",
+    "context": "Silikon Vadisi'nde yeni kurulan dev teknoloji şirketlerinin milyar dolarlık fon toplama turunu ifade eder. Kendi start-up'ını kurduğunda ilk duyuracağın terim budur!",
     "options": [
-      "slow",
-      "accelerate",
-      "speed",
-      "boost"
+      "seed",
+      "leaf",
+      "root",
+      "branch"
     ],
-    "correctAnswer": "slow",
-    "category": "MIXED",
+    "correctAnswer": "seed",
+    "category": "TRAVEL",
     "variations": [
-      "The government aims to _____ inflation.",
-      "He tried to _____ his breathing."
+      "They secured a huge seed investment.",
+      "Our startup raised a massive seed fund."
+    ]
+  },
+  {
+    "id": 126120312,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Fans are excited for the upcoming football _____ this weekend.",
+    "translation": "şehir derbisi, yerel rekabet maçı",
+    "context": "Manchester United veya Newcastle gibi ezeli rakiplerin karşı karşıya geldiği o nefes kesici maç günleri için kullanılır. Sokakta taraftarların en çok kullandığı kelimelerden biridir.",
+    "options": [
+      "derby",
+      "party",
+      "market",
+      "concert"
+    ],
+    "correctAnswer": "derby",
+    "category": "CASUAL",
+    "variations": [
+      "The derby match starts at night.",
+      "Everyone is waiting for the big derby."
     ]
   }
 ]
