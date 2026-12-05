@@ -1,224 +1,242 @@
 [
   {
-    "id": 126120401,
+    "id": 126120501,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The flight ticket was too expensive, so I _____ a cheaper one.",
-    "translation": "daha ucuzunu buldum / satın aldım",
-    "context": "Seyahat ederken bütçe dostu seçenekler ararken sıkça kullanılan bir fiildir. Sokakta ucuz bilet kapmak için 'find a bargain' veya 'grab a cheap ticket' diyebilirsin.",
+    "phrase": "The pilot was _____ after the jet crashed into the sea.",
+    "translation": "kurtarıldı",
+    "context": "Tehlikeli durumlardan sağ salim kurtulunduğunda bu harika kelimeyi yapıştırırsın, pilotlar uçaktan atlayınca direkt bu durum yaşanır!",
     "options": [
-      "bought",
-      "smuggled",
-      "raised",
-      "closed"
+      "rescued",
+      "lost",
+      "hidden",
+      "stolen"
     ],
-    "correctAnswer": "bought",
+    "correctAnswer": "rescued",
     "category": "TRAVEL",
     "variations": [
-      "I _____ a budget flight for my holiday.",
-      "She _____ a cheap ticket online yesterday."
+      "The hiker was rescued from the cold mountain.",
+      "My cat was rescued from a very high tree."
     ]
   },
   {
-    "id": 126120402,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "phrase": "Jensen Huang tarafından yönetilen ve yapay zeka çipleriyle ünlenen teknoloji şirketinin adı nedir?",
-    "translation": "Nvidia",
-    "context": "Gündemi sarsan yapay zeka çipi haberlerinde adı geçen Nvidia, teknoloji dünyasının rockstar'ı gibi takılıyor. Sokakta teknoloji konuşurken adını sıkça duyarsın!",
-    "options": [
-      "Nvidia",
-      "Apple",
-      "Microsoft",
-      "Google"
-    ],
-    "correctAnswer": "Nvidia",
-    "category": "BUSINESS",
-    "variations": []
-  },
-  {
-    "id": 126120403,
+    "id": 126120502,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Manchester United stars are heading for an _____ in January.",
-    "translation": "takımdan ayrılış / çıkış kapısı",
-    "context": "Futbol dünyasında transfer dönemlerinde oyuncuların kulüpten ayrılmasını ifade etmek için 'exit' kelimesi patlar. Kafede maç izlerken 'He is heading for the exit' diyerek havalı bir analiz yapabilirsin.",
+    "phrase": "Nvidia is facing a big _____ as the government checks its business.",
+    "translation": "soruşturma",
+    "context": "Şirketler veya büyük patronlar hakkında resmi bir araştırma başlatıldığında bu havalı kelime kullanılır, tam bir iş dünyası dedikodusu malzemesidir.",
     "options": [
-      "exit",
-      "entry",
-      "target",
-      "flight"
+      "probe",
+      "party",
+      "lunch",
+      "joke"
     ],
-    "correctAnswer": "exit",
+    "correctAnswer": "probe",
+    "category": "BUSINESS",
+    "variations": [
+      "The police started a probe into the money loss.",
+      "A deep probe revealed the hidden software bugs."
+    ]
+  },
+  {
+    "id": 126120503,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "That old viral app _____ is back to make us smile again.",
+    "translation": "geri döndü",
+    "context": "Eski ve eğlenceli bir trend veya uygulama yeniden hayatımıza girdiğinde bu klasik kalıbı kullanarak nostalji restoranında yerini alırsın!",
+    "options": [
+      "is back",
+      "is gone",
+      "is sad",
+      "is loud"
+    ],
+    "correctAnswer": "is back",
     "category": "CASUAL",
     "variations": [
-      "The player is planning a quick _____ from the club.",
-      "Fans are talking about the winter transfer _____."
+      "My favorite TV show is back for a new season.",
+      "Summer is back and the weather is super hot."
     ]
   },
   {
-    "id": 126120404,
-    "type": "QUIZ_MULTIPLE_CHOICE",
+    "id": 126120504,
+    "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Haberlerde geçen ve yapay zeka alanında milyarlarca dolarlık yatırım alan girişimler hangi kategoridedir?",
-    "translation": "Startuplar / Yeni kurulan girişimler",
-    "context": "Silikon Vadisi'nde sabah kahvesini içerken herkesin dilinde 'startup' kelimesi vardır. Küçük fikirlerin dev paralara dönüştüğü bu dünyada sen de yerini al!",
+    "phrase": "Fans are blocking the team _____ before the big football match.",
+    "translation": "otobüs",
+    "context": "Taraftarlar maç günü protesto yapmak için takım aracının yolunu kestiğinde bu kelimeyi dilinden düşürmezsin.",
     "options": [
-      "Startuplar",
-      "Seyahat acentaları",
-      "Uçak firmaları",
-      "Futbol kulüpleri"
+      "bus",
+      "car",
+      "plane",
+      "bike"
     ],
-    "correctAnswer": "Startuplar",
+    "correctAnswer": "bus",
     "category": "MIXED",
-    "variations": []
+    "variations": [
+      "The players got on the team bus very early.",
+      "We missed our bus and waited in the rain."
+    ]
   },
   {
-    "id": 126120405,
+    "id": 126120505,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Make sure to _____ your hotel booking before traveling abroad.",
-    "translation": "onaylamak / teyit etmek",
-    "context": "Yurtdışı seyahatlerinde havalimanında sürpriz yaşamamak için rezervasyonları 'confirm' etmek şarttır. Yerel halk tatil planı yaparken sürekli bu kelimeyi kullanır.",
+    "phrase": "OpenAI's yearly income is reported to _____ at fifty billion dollars.",
+    "translation": "civarında seyretmek, etrafta dolaşmak",
+    "context": "Bir rakam veya gelir belli bir seviyede sabit kalıp etrafında salındığında bu fiil kullanılır, tam finans ve borsa jargonudur.",
     "options": [
-      "confirm",
-      "smuggle",
-      "convict",
-      "abandon"
+      "hover",
+      "sink",
+      "fly",
+      "sleep"
     ],
-    "correctAnswer": "confirm",
+    "correctAnswer": "hover",
+    "category": "BUSINESS",
+    "variations": [
+      "My expenses hover around five hundred dollars a month.",
+      "The drone likes to hover above the crowded beach."
+    ]
+  },
+  {
+    "id": 126120506,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "El Niño is driving severe weather and heavy _____ across the world.",
+    "translation": "seller",
+    "context": "Hava olayları çılgına dönüp sokakları su bastığında haberlerde bu felaket kelimesini sürekli duyarsın.",
+    "options": [
+      "floods",
+      "breezes",
+      "shadows",
+      "mirages"
+    ],
+    "correctAnswer": "floods",
     "category": "TRAVEL",
     "variations": [
-      "Please _____ your reservation via email.",
-      "I need to _____ my flight details today."
+      "Heavy rains caused sudden floods in the valley.",
+      "The city built walls to protect homes from floods."
     ]
   },
   {
-    "id": 126120406,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Teknoloji CEO'su Jensen Huang'ın Senato oturumunda zor durumda kalmasını ifade eden en uygun deyim hangisidir?",
-    "translation": "İtibarının zedelenmesi / Güvenirliğinin darbe alması",
-    "context": "İş dünyasında skandallar patlak verdiğinde liderlerin itibarı hızla zedelenir. 'Credibility takes a beating' kalıbı tam da bu kaotik anları özetler.",
-    "options": [
-      "Credibility takes a beating",
-      "Making a fortune overnight",
-      "Flying to the moon",
-      "Scoring a brilliant goal"
-    ],
-    "correctAnswer": "Credibility takes a beating",
-    "category": "BUSINESS",
-    "variations": []
-  },
-  {
-    "id": 126120407,
+    "id": 126120507,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "City kids visited a farm to learn how raising cows _____ their food.",
-    "translation": "bağlantılı olmak / ile ilgili olmak",
-    "context": "Günlük sohbetlerde bir şeyin kökenini veya neyle ilgili olduğunu açıklarken 'relates to' veya haberdeki gibi bağlamlar kurulur. Şehirli çocukların doğayla tanışma anını anlatırken harika gider.",
+    "phrase": "Sydney Sixers won the dramatic cricket match and took the _____.",
+    "translation": "şampiyonluk kupası, final maçı",
+    "context": "Spor turnuvalarının en heyecanlı final aşaması için bu kelime kullanılır, kupayı kaldıran kral olur!",
     "options": [
-      "relates to",
-      "smuggles into",
-      "escapes from",
-      "convicts of"
+      "final",
+      "ticket",
+      "snack",
+      "poster"
     ],
-    "correctAnswer": "relates to",
+    "correctAnswer": "final",
     "category": "CASUAL",
     "variations": [
-      "This experiment _____ climate change.",
-      "The news story _____ recent space discoveries."
+      "We watched the exciting basketball final together.",
+      "The team reached the grand final after a hard match."
     ]
   },
   {
-    "id": 126120408,
-    "type": "QUIZ_MULTIPLE_CHOICE",
+    "id": 126120508,
+    "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Haberlerde, yapay zeka çiplerinin Çin'e yasadışı yollarla sokulduğu belirtiliyor. Bu eylemi ifade eden fiil hangisidir?",
-    "translation": "Kaçakçılık yapmak",
-    "context": "Gizli saklı işler çevrilirken veya sınırdan yasaklı ürün geçirilirken kullanılan bu havalı kelime, aksiyon filmlerinden fırlamış gibidir!",
+    "phrase": "Dolphin sightings hit record _____ off the west coast of Scotland.",
+    "translation": "seviyeler, rekorlar",
+    "context": "İstatistikler veya sayılar tepe noktaya ulaştığında bu havalı kelimeyi patlatırsın, rekor kıran her durumda kullanılır.",
     "options": [
-      "Smuggle",
-      "Fund",
-      "Raise",
-      "Convict"
+      "levels",
+      "baskets",
+      "buttons",
+      "tickets"
     ],
-    "correctAnswer": "Smuggle",
+    "correctAnswer": "levels",
     "category": "MIXED",
-    "variations": []
+    "variations": [
+      "Pollution levels are getting higher every single day.",
+      "Water levels in the dam dropped during the summer."
+    ]
   },
   {
-    "id": 126120409,
+    "id": 126120509,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Travelers must always _____ local customs when visiting a new country.",
-    "translation": "saygı göstermek / riayet etmek",
-    "context": "Farklı kültürleri keşfederken yerel kurallara 'adhere' etmek veya saygı göstermek gezginin altın kuralıdır. Sokakta yerliler kibar turistlere bayılır!",
+    "phrase": "TSMC decided to _____ one hundred billion dollars to its factory project.",
+    "translation": "eklemek, fon eklemek",
+    "context": "Dev bir şirket milyarlarca doları yatırıma basmak istediğinde finans raporlarında bu şık ifade yer alır.",
     "options": [
-      "adhere to",
-      "smuggle into",
-      "abandoned by",
-      "raised against"
+      "add",
+      "hide",
+      "lose",
+      "borrow"
     ],
-    "correctAnswer": "adhere to",
+    "correctAnswer": "add",
+    "category": "BUSINESS",
+    "variations": [
+      "They plan to add more servers to the data center.",
+      "Please add your comments to the final report."
+    ]
+  },
+  {
+    "id": 126120510,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The football match is in _____ because angry fans blocked the road.",
+    "translation": "tehlikede, şüpheli durumda",
+    "context": "Planlanan bir etkinlik iptal eşiğine geldiğinde veya pamuk ipliğine bağlı olduğunda bu deyim kullanılır.",
+    "options": [
+      "jeopardy",
+      "harmony",
+      "luxury",
+      "silence"
+    ],
+    "correctAnswer": "jeopardy",
+    "category": "CASUAL",
+    "variations": [
+      "Their vacation plans are in jeopardy due to bad weather.",
+      "His career was in jeopardy after the big mistake."
+    ]
+  },
+  {
+    "id": 126120511,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Drivers must be careful when passing through a long mountain _____.",
+    "translation": "tünel",
+    "context": "Dağların altından geçen o karanlık ve uzun geçitler için kullanılır, yolculuk yaparken ışıkları açma vaktidir!",
+    "options": [
+      "tunnel",
+      "pocket",
+      "market",
+      "castle"
+    ],
+    "correctAnswer": "tunnel",
     "category": "TRAVEL",
     "variations": [
-      "Visitors should _____ the strict rules.",
-      "We must _____ the safety guidelines."
+      "We turned on our car lights inside the dark tunnel.",
+      "The train went through a very long mountain tunnel."
     ]
   },
   {
-    "id": 126120410,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Senato oturumunda teknoloji devlerinin fonlanması ve yasal düzenlemeler tartışılırken milletvekillerinin dile getirdiği ciddi suçlama türü nedir?",
-    "translation": "Yalan söyleme ve Kongreyi yanıltma suçlaması",
-    "context": "Politika koridorlarında ve iş dünyası zirvelerinde CEO'ların kongreye yalan söylediği iddia edildiğinde ortalık toz duman olur. 'Lied to Congress' büyük bir kriz ifadesidir.",
-    "options": [
-      "Lied to Congress and prosecution call",
-      "Winning a free holiday trip",
-      "Funding a music festival",
-      "Scoring a last-minute goal"
-    ],
-    "correctAnswer": "Lied to Congress and prosecution call",
-    "category": "BUSINESS",
-    "variations": []
-  },
-  {
-    "id": 126120411,
+    "id": 126120512,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Severe weather conditions forced authorities to _____ the climate target.",
-    "translation": "askıya almak / vazgeçmek / terk etmek",
-    "context": "Projeler veya hedefler beklenmedik krizler yüzünden iptal edildiğinde 'abandon' fiili kullanılır. Havalı bir toplantıda planı iptal ettiğini söylemek için idealdir.",
+    "phrase": "Three racing teams will fight for the _____ position in the Grand Prix.",
+    "translation": "en öndeki başlangıç pozisyonu",
+    "context": "Yarışlarda en önde başlayıp toz ittirme hakkı veren o efsanevi ilk sırayı kapma mücadelesi!",
     "options": [
-      "abandon",
-      "smuggle",
-      "fund",
-      "convict"
+      "pole",
+      "corner",
+      "wheel",
+      "engine"
     ],
-    "correctAnswer": "abandon",
-    "category": "CASUAL",
-    "variations": [
-      "They had to _____ the old plan due to costs.",
-      "Never _____ your dreams of traveling."
-    ]
-  },
-  {
-    "id": 126120412,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Haberlerde yer alan mahkeme kararında eski eşin ve akrabaların cinayet suçundan hüküm giymesi hangi ifadeyle belirtilmiştir?",
-    "translation": "Suçlu bulunup mahkum edildiler",
-    "context": "Hukuk haberlerinin vazgeçilmez kalıbı olan 'convicted of murder', adalet saraylarında suçluların cezasını bulduğunu anlatan sert ama net bir ifadedir.",
-    "options": [
-      "Convicted of murder",
-      "Raised a huge fund",
-      "Smuggled new tech chips",
-      "Abandoned the climate project"
-    ],
-    "correctAnswer": "Convicted of murder",
+    "correctAnswer": "pole",
     "category": "MIXED",
-    "variations": []
+    "variations": [
+      "He secured the pole position with a fantastic lap time.",
+      "Starting from the pole gives drivers a huge advantage."
+    ]
   }
 ]
