@@ -1,242 +1,224 @@
 [
   {
-    "id": 126120501,
+    "id": 126120601,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The pilot was _____ after the jet crashed into the sea.",
-    "translation": "kurtarıldı",
-    "context": "Tehlikeli durumlardan sağ salim kurtulunduğunda bu harika kelimeyi yapıştırırsın, pilotlar uçaktan atlayınca direkt bu durum yaşanır!",
+    "phrase": "Crowds _____ on Bondi Beach to remember the victims.",
+    "translation": "Toplanmak, kalabalık oluşturmak",
+    "context": "Sahilde veya meydanda yüzlerce insanın bir araya geldiği kalabalık etkinliklerde bu fiili yapıştır gitsin! Sokakta arkadaşlarla buluşurken de gather diyerek havalı bir başlangıç yapabilirsin.",
     "options": [
-      "rescued",
-      "lost",
-      "hidden",
-      "stolen"
+      "gather",
+      "swim",
+      "sleep",
+      "run"
     ],
-    "correctAnswer": "rescued",
+    "correctAnswer": "gather",
     "category": "TRAVEL",
     "variations": [
-      "The hiker was rescued from the cold mountain.",
-      "My cat was rescued from a very high tree."
+      "Large crowds gather in the city center.",
+      "People gather around to watch the street show."
     ]
   },
   {
-    "id": 126120502,
-    "type": "QUIZ_COMPLETION",
+    "id": 126120602,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Nvidia is facing a big _____ as the government checks its business.",
-    "translation": "soruşturma",
-    "context": "Şirketler veya büyük patronlar hakkında resmi bir araştırma başlatıldığında bu havalı kelime kullanılır, tam bir iş dünyası dedikodusu malzemesidir.",
+    "phrase": "Teknoloji dünyasında yapay zeka müziklerinin telif ödemelerinden kesilmesi (kesilmek) hangi deyimle ifade edilir?",
+    "translation": "İlişiği kesmek veya ödemeleri durdurmak",
+    "context": "YouTube yapay zeka şarkılarına para ödemeyi kestiğinde bu deyimi kullandı. İş yerinde kovulursan ya da bir aboneliği iptal edersen cutting off kelimesi tam sana göre!",
     "options": [
-      "probe",
-      "party",
-      "lunch",
-      "joke"
+      "cutting off",
+      "turning on",
+      "picking up",
+      "logging in"
     ],
-    "correctAnswer": "probe",
+    "correctAnswer": "cutting off",
     "category": "BUSINESS",
-    "variations": [
-      "The police started a probe into the money loss.",
-      "A deep probe revealed the hidden software bugs."
-    ]
+    "variations": []
   },
   {
-    "id": 126120503,
+    "id": 126120603,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "That old viral app _____ is back to make us smile again.",
-    "translation": "geri döndü",
-    "context": "Eski ve eğlenceli bir trend veya uygulama yeniden hayatımıza girdiğinde bu klasik kalıbı kullanarak nostalji restoranında yerini alırsın!",
+    "phrase": "Smartphones and compact projectors have impressive _____ quality.",
+    "translation": "Görüntü kalitesi",
+    "context": "Yeni bir telefon veya projektör incelerken ilk baktığımız şeydir. Sosyal medyada fotoğraf paylaşırken kalitenin ne kadar iyi olduğunu vurgulamak için bu ifadeyi hemen kullanabilirsin.",
     "options": [
-      "is back",
-      "is gone",
-      "is sad",
-      "is loud"
+      "picture",
+      "sound",
+      "voice",
+      "smell"
     ],
-    "correctAnswer": "is back",
+    "correctAnswer": "picture",
     "category": "CASUAL",
     "variations": [
-      "My favorite TV show is back for a new season.",
-      "Summer is back and the weather is super hot."
+      "This new camera offers amazing picture quality.",
+      "The projector has great picture quality for movies."
     ]
   },
   {
-    "id": 126120504,
-    "type": "QUIZ_COMPLETION",
+    "id": 126120604,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Fans are blocking the team _____ before the big football match.",
-    "translation": "otobüs",
-    "context": "Taraftarlar maç günü protesto yapmak için takım aracının yolunu kestiğinde bu kelimeyi dilinden düşürmezsin.",
+    "phrase": "Haberlerde geçen 'Goats soft-launching cashmere' ifadesindeki 'soft-launching' ne anlama gelir?",
+    "translation": "Sessizce veya çaktırmadan piyasaya sürmek",
+    "context": "İlişkileri sosyal medyada direkt ilan etmek yerine el ele tutuşma fotoğrafları atarak çaktırmadan duyurmaya soft-launch denir. Keçiler de kaşmir üretimini bu tatlı yöntemle başlatmış!",
     "options": [
-      "bus",
-      "car",
-      "plane",
-      "bike"
+      "Sessizce ve yavaşça duyurmak",
+      "Hızlıca çöpe atmak",
+      "Çok yüksek sesle bağırmak",
+      "Tamamen gizli tutmak"
     ],
-    "correctAnswer": "bus",
+    "correctAnswer": "Sessizce ve yavaşça duyurmak",
     "category": "MIXED",
-    "variations": [
-      "The players got on the team bus very early.",
-      "We missed our bus and waited in the rain."
-    ]
+    "variations": []
   },
   {
-    "id": 126120505,
+    "id": 126120605,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "OpenAI's yearly income is reported to _____ at fifty billion dollars.",
-    "translation": "civarında seyretmek, etrafta dolaşmak",
-    "context": "Bir rakam veya gelir belli bir seviyede sabit kalıp etrafında salındığında bu fiil kullanılır, tam finans ve borsa jargonudur.",
+    "phrase": "Experts say recent crypto vulnerabilities are not an immediate _____.",
+    "translation": "Tehdit, tehlike",
+    "context": "Siber güvenlik açıklarından bahsedilirken sıkça duyarsın. Sokakta bir arkadaşın tehlikeli bir şey yapacak olduğunda 'There is no threat' diyerek onu sakinleştirebilirsin.",
     "options": [
-      "hover",
-      "sink",
-      "fly",
-      "sleep"
+      "threat",
+      "chance",
+      "result",
+      "future"
     ],
-    "correctAnswer": "hover",
+    "correctAnswer": "threat",
     "category": "BUSINESS",
     "variations": [
-      "My expenses hover around five hundred dollars a month.",
-      "The drone likes to hover above the crowded beach."
+      "Hackers pose a major threat to online banking.",
+      "The virus is a serious threat to computers."
     ]
   },
   {
-    "id": 126120506,
+    "id": 126120606,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Premier Lig'deki Manchester City mahkeme kararında sıkça geçen 'guilty verdict' ne demektir?",
+    "translation": "Suçlu bulunma kararı, mahkumiyet hükmü",
+    "context": "Futbol kulüpleri mahkemelik olduğunda hakimin verdiği son karardır. Suçlu bulunduklarını belirten bu resmi terim spor bültenlerinin vazgeçilmezidir.",
+    "options": [
+      "Suçlu bulunma kararı",
+      "Maçın ertelenmesi",
+      "Transfer yasağı",
+      "Stadyum yenilemesi"
+    ],
+    "correctAnswer": "Suçlu bulunma kararı",
+    "category": "MIXED",
+    "variations": []
+  },
+  {
+    "id": 126120607,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "El Niño is driving severe weather and heavy _____ across the world.",
-    "translation": "seller",
-    "context": "Hava olayları çılgına dönüp sokakları su bastığında haberlerde bu felaket kelimesini sürekli duyarsın.",
+    "phrase": "Extreme weather conditions can _____ severe floods around the world.",
+    "translation": "Sebep olmak, tetiklemek",
+    "context": "El Nino gibi doğa olaylarının dünyaya nasıl zarar verdiğini anlatırken bu fiil kullanılır. Trafik sıkışıklığına veya büyük olaylara yol açan durumlar için de idealdir.",
     "options": [
-      "floods",
-      "breezes",
-      "shadows",
-      "mirages"
+      "drive",
+      "sleep",
+      "ignore",
+      "forget"
     ],
-    "correctAnswer": "floods",
+    "correctAnswer": "drive",
     "category": "TRAVEL",
     "variations": [
-      "Heavy rains caused sudden floods in the valley.",
-      "The city built walls to protect homes from floods."
+      "Bad weather can drive up food prices.",
+      "Climate change drives severe storms."
     ]
   },
   {
-    "id": 126120507,
-    "type": "QUIZ_COMPLETION",
+    "id": 126120608,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Sydney Sixers won the dramatic cricket match and took the _____.",
-    "translation": "şampiyonluk kupası, final maçı",
-    "context": "Spor turnuvalarının en heyecanlı final aşaması için bu kelime kullanılır, kupayı kaldıran kral olur!",
+    "phrase": "Teknoloji devi yöneticisinin mahkemede skandal sorulara verdiği efsanevi 'Jensen Huang does not recall' yanıtındaki 'recall' kelimesinin eş anlamlısı hangisidir?",
+    "translation": "Hatırlamak, anımsamak",
+    "context": "Mahkemede köşeye sıkışan patronların en sevdiği kaçış cümlesidir: Hatırlamıyorum! Günlük hayatta da dün ne yediğini unuttuğunda gönül rahatlığıyla kullanabilirsin.",
     "options": [
-      "final",
+      "remember",
+      "forget",
+      "ignore",
+      "predict"
+    ],
+    "correctAnswer": "remember",
+    "category": "CASUAL",
+    "variations": []
+  },
+  {
+    "id": 126120609,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Astronomers advise skywatchers to look _____ for upcoming celestial events.",
+    "translation": "Dikkat etmek, gözlemek",
+    "context": "Kış mevsiminde gökyüzündeki harika olayları kaçırmamak için dışarıyı kollamak gerekir. Bir şeyin farkında olmak ve dikkatle izlemek anlamında sokakta da çok popülerdir.",
+    "options": [
+      "out",
+      "down",
+      "away",
+      "back"
+    ],
+    "correctAnswer": "out",
+    "category": "MIXED",
+    "variations": [
+      "Look out for falling rocks on this road.",
+      "You should look out for great discounts."
+    ]
+  },
+  {
+    "id": 126120610,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Haberlerde öne çıkan 'cryptography vulnerabilities' ifadesindeki 'vulnerabilities' kelimesi ne anlama gelir?",
+    "translation": "Güvenlik açıkları, zayıf noktalar",
+    "context": "Hackerların rüyalarını süsleyen sistem açıklarını belirtir. Sadece siber dünyada değil, insan ilişkilerindeki zayıf ve hassas noktalar için de bu kelimeyi duyabilirsin.",
+    "options": [
+      "Güvenlik açıkları",
+      "Güçlü şifreler",
+      "Hızlı internetler",
+      "Yeni güncellemeler"
+    ],
+    "correctAnswer": "Güvenlik açıkları",
+    "category": "BUSINESS",
+    "variations": []
+  },
+  {
+    "id": 126120611,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The local authorities released an official _____ regarding the stadium incident.",
+    "translation": "Açıklama, demeç",
+    "context": "Futbol kulüpleri veya resmi kurumlar zor durumlarda kamuoyuna bu yazılı açıklamayı sunarlar. İş dünyasında kriz yönetiminin ilk adımıdır.",
+    "options": [
+      "statement",
       "ticket",
-      "snack",
-      "poster"
-    ],
-    "correctAnswer": "final",
-    "category": "CASUAL",
-    "variations": [
-      "We watched the exciting basketball final together.",
-      "The team reached the grand final after a hard match."
-    ]
-  },
-  {
-    "id": 126120508,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Dolphin sightings hit record _____ off the west coast of Scotland.",
-    "translation": "seviyeler, rekorlar",
-    "context": "İstatistikler veya sayılar tepe noktaya ulaştığında bu havalı kelimeyi patlatırsın, rekor kıran her durumda kullanılır.",
-    "options": [
-      "levels",
-      "baskets",
-      "buttons",
-      "tickets"
-    ],
-    "correctAnswer": "levels",
-    "category": "MIXED",
-    "variations": [
-      "Pollution levels are getting higher every single day.",
-      "Water levels in the dam dropped during the summer."
-    ]
-  },
-  {
-    "id": 126120509,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "TSMC decided to _____ one hundred billion dollars to its factory project.",
-    "translation": "eklemek, fon eklemek",
-    "context": "Dev bir şirket milyarlarca doları yatırıma basmak istediğinde finans raporlarında bu şık ifade yer alır.",
-    "options": [
-      "add",
-      "hide",
-      "lose",
-      "borrow"
-    ],
-    "correctAnswer": "add",
-    "category": "BUSINESS",
-    "variations": [
-      "They plan to add more servers to the data center.",
-      "Please add your comments to the final report."
-    ]
-  },
-  {
-    "id": 126120510,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "The football match is in _____ because angry fans blocked the road.",
-    "translation": "tehlikede, şüpheli durumda",
-    "context": "Planlanan bir etkinlik iptal eşiğine geldiğinde veya pamuk ipliğine bağlı olduğunda bu deyim kullanılır.",
-    "options": [
-      "jeopardy",
-      "harmony",
-      "luxury",
-      "silence"
-    ],
-    "correctAnswer": "jeopardy",
-    "category": "CASUAL",
-    "variations": [
-      "Their vacation plans are in jeopardy due to bad weather.",
-      "His career was in jeopardy after the big mistake."
-    ]
-  },
-  {
-    "id": 126120511,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Drivers must be careful when passing through a long mountain _____.",
-    "translation": "tünel",
-    "context": "Dağların altından geçen o karanlık ve uzun geçitler için kullanılır, yolculuk yaparken ışıkları açma vaktidir!",
-    "options": [
-      "tunnel",
-      "pocket",
       "market",
-      "castle"
+      "weather"
     ],
-    "correctAnswer": "tunnel",
-    "category": "TRAVEL",
+    "correctAnswer": "statement",
+    "category": "CASUAL",
     "variations": [
-      "We turned on our car lights inside the dark tunnel.",
-      "The train went through a very long mountain tunnel."
+      "The company released a statement about the hack.",
+      "Make sure your bank statement is correct."
     ]
   },
   {
-    "id": 126120512,
-    "type": "QUIZ_COMPLETION",
+    "id": 126120612,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Three racing teams will fight for the _____ position in the Grand Prix.",
-    "translation": "en öndeki başlangıç pozisyonu",
-    "context": "Yarışlarda en önde başlayıp toz ittirme hakkı veren o efsanevi ilk sırayı kapma mücadelesi!",
+    "phrase": "Avustralya'daki sörf kazası haberinde geçen 'shark attack' olayından kaçınmak için sahillerde kullanılan 'precaution' terimi ne demektir?",
+    "translation": "Önlem, tedbir",
+    "context": "Köpekbalığı tehlikesine karşı denize girmeden önce alınan güvenlik önlemleridir. Seyahat ederken başına iş gelmesin diye aldığın tüm akıllıca tedbirler bu sınıftadır.",
     "options": [
-      "pole",
-      "corner",
-      "wheel",
-      "engine"
+      "Önlem ve tedbir",
+      "Tehlikeli oyun",
+      "Rastgele şans",
+      "Hızlı sörf"
     ],
-    "correctAnswer": "pole",
-    "category": "MIXED",
-    "variations": [
-      "He secured the pole position with a fantastic lap time.",
-      "Starting from the pole gives drivers a huge advantage."
-    ]
+    "correctAnswer": "Önlem ve tedbir",
+    "category": "TRAVEL",
+    "variations": []
   }
 ]
