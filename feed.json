@@ -1,224 +1,224 @@
 [
   {
-    "id": 126120601,
+    "id": 126120901,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Crowds _____ on Bondi Beach to remember the victims.",
-    "translation": "Toplanmak, kalabalık oluşturmak",
-    "context": "Sahilde veya meydanda yüzlerce insanın bir araya geldiği kalabalık etkinliklerde bu fiili yapıştır gitsin! Sokakta arkadaşlarla buluşurken de gather diyerek havalı bir başlangıç yapabilirsin.",
+    "phrase": "I need to _____ my smartphone to download the new messenger app.",
+    "translation": "akıllı telefonumu güncellemek",
+    "context": "Teknoloji dünyasında yeni bir uygulama indirirken telefonunu güncel tutmak şart! Günlük hayatta sıkça kullandığımız bu fiil, yazılım güncellemeleri için vazgeçilmezdir.",
     "options": [
-      "gather",
-      "swim",
-      "sleep",
-      "run"
-    ],
-    "correctAnswer": "gather",
-    "category": "TRAVEL",
-    "variations": [
-      "Large crowds gather in the city center.",
-      "People gather around to watch the street show."
-    ]
-  },
-  {
-    "id": 126120602,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "phrase": "Teknoloji dünyasında yapay zeka müziklerinin telif ödemelerinden kesilmesi (kesilmek) hangi deyimle ifade edilir?",
-    "translation": "İlişiği kesmek veya ödemeleri durdurmak",
-    "context": "YouTube yapay zeka şarkılarına para ödemeyi kestiğinde bu deyimi kullandı. İş yerinde kovulursan ya da bir aboneliği iptal edersen cutting off kelimesi tam sana göre!",
-    "options": [
-      "cutting off",
-      "turning on",
-      "picking up",
-      "logging in"
-    ],
-    "correctAnswer": "cutting off",
-    "category": "BUSINESS",
-    "variations": []
-  },
-  {
-    "id": 126120603,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Smartphones and compact projectors have impressive _____ quality.",
-    "translation": "Görüntü kalitesi",
-    "context": "Yeni bir telefon veya projektör incelerken ilk baktığımız şeydir. Sosyal medyada fotoğraf paylaşırken kalitenin ne kadar iyi olduğunu vurgulamak için bu ifadeyi hemen kullanabilirsin.",
-    "options": [
-      "picture",
-      "sound",
-      "voice",
-      "smell"
-    ],
-    "correctAnswer": "picture",
-    "category": "CASUAL",
-    "variations": [
-      "This new camera offers amazing picture quality.",
-      "The projector has great picture quality for movies."
-    ]
-  },
-  {
-    "id": 126120604,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "phrase": "Haberlerde geçen 'Goats soft-launching cashmere' ifadesindeki 'soft-launching' ne anlama gelir?",
-    "translation": "Sessizce veya çaktırmadan piyasaya sürmek",
-    "context": "İlişkileri sosyal medyada direkt ilan etmek yerine el ele tutuşma fotoğrafları atarak çaktırmadan duyurmaya soft-launch denir. Keçiler de kaşmir üretimini bu tatlı yöntemle başlatmış!",
-    "options": [
-      "Sessizce ve yavaşça duyurmak",
-      "Hızlıca çöpe atmak",
-      "Çok yüksek sesle bağırmak",
-      "Tamamen gizli tutmak"
-    ],
-    "correctAnswer": "Sessizce ve yavaşça duyurmak",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126120605,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Experts say recent crypto vulnerabilities are not an immediate _____.",
-    "translation": "Tehdit, tehlike",
-    "context": "Siber güvenlik açıklarından bahsedilirken sıkça duyarsın. Sokakta bir arkadaşın tehlikeli bir şey yapacak olduğunda 'There is no threat' diyerek onu sakinleştirebilirsin.",
-    "options": [
-      "threat",
-      "chance",
-      "result",
-      "future"
-    ],
-    "correctAnswer": "threat",
-    "category": "BUSINESS",
-    "variations": [
-      "Hackers pose a major threat to online banking.",
-      "The virus is a serious threat to computers."
-    ]
-  },
-  {
-    "id": 126120606,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Premier Lig'deki Manchester City mahkeme kararında sıkça geçen 'guilty verdict' ne demektir?",
-    "translation": "Suçlu bulunma kararı, mahkumiyet hükmü",
-    "context": "Futbol kulüpleri mahkemelik olduğunda hakimin verdiği son karardır. Suçlu bulunduklarını belirten bu resmi terim spor bültenlerinin vazgeçilmezidir.",
-    "options": [
-      "Suçlu bulunma kararı",
-      "Maçın ertelenmesi",
-      "Transfer yasağı",
-      "Stadyum yenilemesi"
-    ],
-    "correctAnswer": "Suçlu bulunma kararı",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126120607,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Extreme weather conditions can _____ severe floods around the world.",
-    "translation": "Sebep olmak, tetiklemek",
-    "context": "El Nino gibi doğa olaylarının dünyaya nasıl zarar verdiğini anlatırken bu fiil kullanılır. Trafik sıkışıklığına veya büyük olaylara yol açan durumlar için de idealdir.",
-    "options": [
-      "drive",
-      "sleep",
-      "ignore",
-      "forget"
-    ],
-    "correctAnswer": "drive",
-    "category": "TRAVEL",
-    "variations": [
-      "Bad weather can drive up food prices.",
-      "Climate change drives severe storms."
-    ]
-  },
-  {
-    "id": 126120608,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Teknoloji devi yöneticisinin mahkemede skandal sorulara verdiği efsanevi 'Jensen Huang does not recall' yanıtındaki 'recall' kelimesinin eş anlamlısı hangisidir?",
-    "translation": "Hatırlamak, anımsamak",
-    "context": "Mahkemede köşeye sıkışan patronların en sevdiği kaçış cümlesidir: Hatırlamıyorum! Günlük hayatta da dün ne yediğini unuttuğunda gönül rahatlığıyla kullanabilirsin.",
-    "options": [
-      "remember",
+      "update",
+      "delete",
       "forget",
-      "ignore",
-      "predict"
+      "lose"
     ],
-    "correctAnswer": "remember",
-    "category": "CASUAL",
-    "variations": []
-  },
-  {
-    "id": 126120609,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Astronomers advise skywatchers to look _____ for upcoming celestial events.",
-    "translation": "Dikkat etmek, gözlemek",
-    "context": "Kış mevsiminde gökyüzündeki harika olayları kaçırmamak için dışarıyı kollamak gerekir. Bir şeyin farkında olmak ve dikkatle izlemek anlamında sokakta da çok popülerdir.",
-    "options": [
-      "out",
-      "down",
-      "away",
-      "back"
-    ],
-    "correctAnswer": "out",
-    "category": "MIXED",
+    "correctAnswer": "update",
+    "category": "TRAVEL",
     "variations": [
-      "Look out for falling rocks on this road.",
-      "You should look out for great discounts."
+      "Please update your app before traveling abroad.",
+      "Don't forget to update your phone system today."
     ]
   },
   {
-    "id": 126120610,
+    "id": 126120902,
     "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Haberlerde öne çıkan 'cryptography vulnerabilities' ifadesindeki 'vulnerabilities' kelimesi ne anlama gelir?",
-    "translation": "Güvenlik açıkları, zayıf noktalar",
-    "context": "Hackerların rüyalarını süsleyen sistem açıklarını belirtir. Sadece siber dünyada değil, insan ilişkilerindeki zayıf ve hassas noktalar için de bu kelimeyi duyabilirsin.",
+    "level": "BEGINNER",
+    "phrase": "Amazon'da şirket satan bir girişimcinin yeni iş modelini tanımlamak için hangi terim kullanılır?",
+    "translation": "vibe coding - sezgisel ve rahat kodlama tarzı",
+    "context": "Yazılım dünyasında son günlerde viral olan bu eğlenceli tabir, aşırı kurallara takılmadan, tamamen hisler ve yaratıcılıkla kod yazmayı ifade eder. Kahveni al ve vibe coding yap!",
     "options": [
-      "Güvenlik açıkları",
-      "Güçlü şifreler",
-      "Hızlı internetler",
-      "Yeni güncellemeler"
+      "vibe coding",
+      "hardcore hacking",
+      "boring typing",
+      "slow coding"
     ],
-    "correctAnswer": "Güvenlik açıkları",
+    "correctAnswer": "vibe coding",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126120611,
+    "id": 126120903,
     "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "The local authorities released an official _____ regarding the stadium incident.",
-    "translation": "Açıklama, demeç",
-    "context": "Futbol kulüpleri veya resmi kurumlar zor durumlarda kamuoyuna bu yazılı açıklamayı sunarlar. İş dünyasında kriz yönetiminin ilk adımıdır.",
+    "level": "BEGINNER",
+    "phrase": "Let's grab a quick coffee _____ the football match starts.",
+    "translation": "maç başlamadan önce",
+    "context": "Spor barlarında veya arkadaş buluşmalarında zamanlamayı ayarlamak için bu bağlacı ezberlemelisin. Heyecanlı maç saatlerinden hemen önce kahve içmek için ideal bir bahane!",
     "options": [
-      "statement",
-      "ticket",
-      "market",
-      "weather"
+      "before",
+      "after",
+      "during",
+      "under"
     ],
-    "correctAnswer": "statement",
+    "correctAnswer": "before",
     "category": "CASUAL",
     "variations": [
-      "The company released a statement about the hack.",
-      "Make sure your bank statement is correct."
+      "We must arrive at the stadium before the game.",
+      "Call me before the match starts tonight."
     ]
   },
   {
-    "id": 126120612,
+    "id": 126120904,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "BEGINNER",
+    "phrase": "Prenses Diana'nın ikonik 'intikam elbisesi' milyonlarca dolara satıldı haberindeki 'revenge dress' ne anlama gelir?",
+    "translation": "eski eşe veya üzüntü yaşatana karşı giyilen göz alıcı kıyafet",
+    "context": "Moda ve magazin dünyasının en popüler terimlerinden biridir. Üzgün görünmek yerine dünyaya muhteşem görünerek yapılan o tatlı intikam hamlesidir!",
+    "options": [
+      "revenge dress",
+      "summer dress",
+      "night gown",
+      "winter coat"
+    ],
+    "correctAnswer": "revenge dress",
+    "category": "MIXED",
+    "variations": []
+  },
+  {
+    "id": 126120905,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The startup managed to _____ $41M to build new business tools.",
+    "translation": "fon toplamak / para bulmak",
+    "context": "Girişimcilik ve iş dünyası haberlerinde sürekli karşımıza çıkan bu kalıp, yatırımcılardan nakit toplama sürecini anlatır. Zengin bir yatırımcı grubundan para koparmak tam da budur!",
+    "options": [
+      "raise",
+      "spend",
+      "lose",
+      "waste"
+    ],
+    "correctAnswer": "raise",
+    "category": "BUSINESS",
+    "variations": [
+      "The tech company plans to raise more funds next year.",
+      "How did they raise so much money in one week?"
+    ]
+  },
+  {
+    "id": 126120906,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Seyahat ederken yabancı ülkelerde kredi kartı kullanırken zorlanan zengin turistlere yardım eden uygulamalar için hangi terim daha uygundur?",
+    "translation": "fintech solutions - finansal teknoloji çözümleri",
+    "context": "Seyahat esnasında para transferi ve kredi kartı kullanımını kolaylaştıran bu akıllı uygulamalar, tatilini cebindeki paranı düşünmeden geçirmeni sağlar.",
+    "options": [
+      "fintech solutions",
+      "paper maps",
+      "local cash only",
+      "heavy wallets"
+    ],
+    "correctAnswer": "fintech solutions",
+    "category": "TRAVEL",
+    "variations": []
+  },
+  {
+    "id": 126120907,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Fans are excited as Arsenal and Real Madrid _____ for the big match.",
+    "translation": "maça hazırlanmakta",
+    "context": "Takımların kritik maçlar öncesi kamp ve taktik çalışmalarını özetleyen harika bir spor terimidir. Maç öncesi heyecan tavan yaparken kullanılır!",
+    "options": [
+      "prepare",
+      "forget",
+      "sleep",
+      "ignore"
+    ],
+    "correctAnswer": "prepare",
+    "category": "CASUAL",
+    "variations": [
+      "Both teams prepare hard for the European final.",
+      "Players prepare their tactics before stepping onto the pitch."
+    ]
+  },
+  {
+    "id": 126120908,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Bilim insanlarının erken insan yaşamına dair ender ipuçları bulduğu 'elephant grave' (fil mezarlığı) keşfi neyi simgeler?",
+    "translation": "tarih öncesi gizemli arkeolojik buluntu",
+    "context": "Uzay ve bilim haberlerinde sıkça geçen bu tür keşifler, geçmişin gizemlerini gün ışığına çıkarır ve bilim dünyasında büyük yankı uyandırır.",
+    "options": [
+      "ancient archaeological discovery",
+      "modern city park",
+      "tech startup office",
+      "sports training ground"
+    ],
+    "correctAnswer": "ancient archaeological discovery",
+    "category": "MIXED",
+    "variations": []
+  },
+  {
+    "id": 126120909,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Climate risks are _____ our current level of preparedness.",
+    "translation": "hızla geçmekte / geride bırakmakta",
+    "context": "Uzmanların iklim krizine karşı yaptığı uyarı haberlerinde geçen bu ifade, tehlikenin alınan önlemlerden çok daha hızlı büyüdüğünü vurgulamak için kullanılır.",
+    "options": [
+      "outpacing",
+      "following",
+      "slowing",
+      "matching"
+    ],
+    "correctAnswer": "outpacing",
+    "category": "TRAVEL",
+    "variations": [
+      "Technology is outpacing government regulations globally.",
+      "The viral trend is outpacing all marketing campaigns."
+    ]
+  },
+  {
+    "id": 126120910,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Avustralya'daki sörf kazası haberinde geçen 'shark attack' olayından kaçınmak için sahillerde kullanılan 'precaution' terimi ne demektir?",
-    "translation": "Önlem, tedbir",
-    "context": "Köpekbalığı tehlikesine karşı denize girmeden önce alınan güvenlik önlemleridir. Seyahat ederken başına iş gelmesin diye aldığın tüm akıllıca tedbirler bu sınıftadır.",
+    "phrase": "İran'daki grip salgını ve gaz kesintileri nedeniyle yaşanan genel hayatı durdurma durumu için hangi kelime kullanılır?",
+    "translation": "shutdown - genel kapatma / faaliyet durdurma",
+    "context": "Haber başlıklarında kriz anlarını ve kamusal hayatın askıya alınmasını ifade etmek için kullanılan güçlü bir kelimedir. Sokağa çıkmadığın o sessiz günleri hayal et.",
     "options": [
-      "Önlem ve tedbir",
-      "Tehlikeli oyun",
-      "Rastgele şans",
-      "Hızlı sörf"
+      "shutdown",
+      "festival",
+      "party",
+      "reopening"
     ],
-    "correctAnswer": "Önlem ve tedbir",
-    "category": "TRAVEL",
+    "correctAnswer": "shutdown",
+    "category": "BUSINESS",
+    "variations": []
+  },
+  {
+    "id": 126120911,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "High E.coli levels in the river _____ doubt on the clean-up claims.",
+    "translation": "şüphe uyandırmak / akıllarda soru işareti bırakmak",
+    "context": "Resmi makamların iddialarını çürüten veya şüpheye düşüren haberlerde kullanılan profesyonel bir kalıptır. Yapılan temizlik çalışmalarına kimse inanmadı demenin en havalı yoludur!",
+    "options": [
+      "cast",
+      "throw",
+      "put",
+      "make"
+    ],
+    "correctAnswer": "cast",
+    "category": "CASUAL",
+    "variations": [
+      "His strange behavior cast doubt on his honest words.",
+      "The new evidence cast doubt on the original theory."
+    ]
+  },
+  {
+    "id": 126120912,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Boks maçındaki ringe çıkış sırasını belirlemek için yapılan yazı tura atışı haberinde geçen 'coin toss' ne anlama gelir?",
+    "translation": "yazı tura atışı / şans belirleme yöntemi",
+    "context": "Spor müsabakalarında veya kritik kararlarda kaderin tamamen bir paranın ucuna bağlı olduğu o gergin anı temsil eder!",
+    "options": [
+      "coin toss",
+      "dice roll",
+      "card draw",
+      "penalty kick"
+    ],
+    "correctAnswer": "coin toss",
+    "category": "MIXED",
     "variations": []
   }
 ]
