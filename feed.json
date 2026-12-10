@@ -1,224 +1,224 @@
 [
   {
-    "id": 126120901,
+    "id": 126121001,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "I need to _____ my smartphone to download the new messenger app.",
-    "translation": "akıllı telefonumu güncellemek",
-    "context": "Teknoloji dünyasında yeni bir uygulama indirirken telefonunu güncel tutmak şart! Günlük hayatta sıkça kullandığımız bu fiil, yazılım güncellemeleri için vazgeçilmezdir.",
+    "phrase": "Elephants join search for a tiger on the _____ for six days.",
+    "translation": "kaçak, firari",
+    "context": "Hint kaplanını arayan filler haberinden! 'On the loose' ifadesi sokakta serbest gezen, kaçmış hayvanlar veya azılı kaçaklar için kullanılır. Kaçan köpeğini ararken komşulara 'My dog is on the loose!' diye bağırmak için birebir.",
     "options": [
-      "update",
-      "delete",
-      "forget",
-      "lose"
+      "loose",
+      "lost",
+      "free",
+      "wild"
     ],
-    "correctAnswer": "update",
+    "correctAnswer": "loose",
     "category": "TRAVEL",
     "variations": [
-      "Please update your app before traveling abroad.",
-      "Don't forget to update your phone system today."
+      "The wild monkey is on the loose.",
+      "A dangerous tiger is on the loose."
     ]
   },
   {
-    "id": 126120902,
+    "id": 126121002,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Amazon'da şirket satan bir girişimcinin yeni iş modelini tanımlamak için hangi terim kullanılır?",
-    "translation": "vibe coding - sezgisel ve rahat kodlama tarzı",
-    "context": "Yazılım dünyasında son günlerde viral olan bu eğlenceli tabir, aşırı kurallara takılmadan, tamamen hisler ve yaratıcılıkla kod yazmayı ifade eder. Kahveni al ve vibe coding yap!",
+    "phrase": "Met office scientists truly shocked by record 2027 heat forecast başlığında geçen 'forecast' kelimesinin Türkçe anlamı nedir?",
+    "translation": "tahmin, hava tahmini",
+    "context": "Hava durumu veya ekonomik beklentiler için kullanılan havalı bir kelime. Kahve falı için değil ama meteoroloji için kesinlikle geçerli!",
     "options": [
-      "vibe coding",
-      "hardcore hacking",
-      "boring typing",
-      "slow coding"
+      "tahmin",
+      "sıcaklık",
+      "gerçek",
+      "rekor"
     ],
-    "correctAnswer": "vibe coding",
+    "correctAnswer": "tahmin",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126120903,
+    "id": 126121003,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Let's grab a quick coffee _____ the football match starts.",
-    "translation": "maç başlamadan önce",
-    "context": "Spor barlarında veya arkadaş buluşmalarında zamanlamayı ayarlamak için bu bağlacı ezberlemelisin. Heyecanlı maç saatlerinden hemen önce kahve içmek için ideal bir bahane!",
+    "phrase": "Fury tries to _____ AJ at the final face-off!",
+    "translation": "kışkırtmak, kızdırmak",
+    "context": "Boks maçları öncesi rakibin sinirini bozmak için yapılan klasik hareket. Arkadaşını gıcık etmek istediğinde de 'Don't try to antagonise me!' diyerek havalı bir atar yapabilirsin.",
     "options": [
-      "before",
-      "after",
-      "during",
-      "under"
+      "antagonise",
+      "support",
+      "help",
+      "greet"
     ],
-    "correctAnswer": "before",
+    "correctAnswer": "antagonise",
     "category": "CASUAL",
     "variations": [
-      "We must arrive at the stadium before the game.",
-      "Call me before the match starts tonight."
+      "He always tries to antagonise his boss.",
+      "Do not antagonise your little brother."
     ]
   },
   {
-    "id": 126120904,
+    "id": 126121004,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Prenses Diana'nın ikonik 'intikam elbisesi' milyonlarca dolara satıldı haberindeki 'revenge dress' ne anlama gelir?",
-    "translation": "eski eşe veya üzüntü yaşatana karşı giyilen göz alıcı kıyafet",
-    "context": "Moda ve magazin dünyasının en popüler terimlerinden biridir. Üzgün görünmek yerine dünyaya muhteşem görünerek yapılan o tatlı intikam hamlesidir!",
+    "phrase": "Google updates its shopping protocol to let users buy directly from YouTube ads cümlesindeki 'directly' kelimesi hangi anlama gelir?",
+    "translation": "doğrudan, aracı olmadan",
+    "context": "Teknoloji dünyasında işleri hızlandırmak için her şey 'directly' yani araya kimseyi sokmadan yapılır. İnternetten alışveriş yaparken hayat kurtaran bir zarftır.",
     "options": [
-      "revenge dress",
-      "summer dress",
-      "night gown",
-      "winter coat"
+      "doğrudan",
+      "yavaşça",
+      "uzaktan",
+      "pahalıya"
     ],
-    "correctAnswer": "revenge dress",
+    "correctAnswer": "doğrudan",
     "category": "MIXED",
     "variations": []
   },
   {
-    "id": 126120905,
+    "id": 126121005,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "The startup managed to _____ $41M to build new business tools.",
-    "translation": "fon toplamak / para bulmak",
-    "context": "Girişimcilik ve iş dünyası haberlerinde sürekli karşımıza çıkan bu kalıp, yatırımcılardan nakit toplama sürecini anlatır. Zengin bir yatırımcı grubundan para koparmak tam da budur!",
+    "phrase": "AI firms want Australia to change copyright laws and artists are crying _____.",
+    "translation": "isyan etmek, feryat etmek, şikayet etmek",
+    "context": "Sanatçıların yapay zeka şirketlerine karşı başlattığı hak arama mücadelesi! 'Cry foul' deyimi bir haksızlık karşısında hemen bağırmaya başlamak anlamına gelir. Sokakta hakkını ararken çok kullanılır.",
     "options": [
-      "raise",
-      "spend",
-      "lose",
-      "waste"
+      "foul",
+      "loud",
+      "help",
+      "tears"
     ],
-    "correctAnswer": "raise",
+    "correctAnswer": "foul",
     "category": "BUSINESS",
     "variations": [
-      "The tech company plans to raise more funds next year.",
-      "How did they raise so much money in one week?"
+      "Local shop owners cried foul over new taxes.",
+      "Users cried foul when prices doubled overnight."
     ]
   },
   {
-    "id": 126120906,
+    "id": 126121006,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Seyahat ederken yabancı ülkelerde kredi kartı kullanırken zorlanan zengin turistlere yardım eden uygulamalar için hangi terim daha uygundur?",
-    "translation": "fintech solutions - finansal teknoloji çözümleri",
-    "context": "Seyahat esnasında para transferi ve kredi kartı kullanımını kolaylaştıran bu akıllı uygulamalar, tatilini cebindeki paranı düşünmeden geçirmeni sağlar.",
+    "phrase": "Subject of real-life Truman Show says TV hoax left him angry and embarrassed haberine göre 'hoax' kelimesi neyi ifade eder?",
+    "translation": "şaşırtmaca, aldatmaca, şaka",
+    "context": "Gerçek hayatı tv şovuna dönüştürülen adamın trajikomik durumu. 'Hoax' kelimesi büyük ve insanları kandıran şakalar veya sahte ihbarlar için kullanılır.",
     "options": [
-      "fintech solutions",
-      "paper maps",
-      "local cash only",
-      "heavy wallets"
+      "aldatmaca",
+      "mutluluk",
+      "başarı",
+      "eğlence"
     ],
-    "correctAnswer": "fintech solutions",
-    "category": "TRAVEL",
+    "correctAnswer": "aldatmaca",
+    "category": "CASUAL",
     "variations": []
   },
   {
-    "id": 126120907,
+    "id": 126121007,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Fans are excited as Arsenal and Real Madrid _____ for the big match.",
-    "translation": "maça hazırlanmakta",
-    "context": "Takımların kritik maçlar öncesi kamp ve taktik çalışmalarını özetleyen harika bir spor terimidir. Maç öncesi heyecan tavan yaparken kullanılır!",
+    "phrase": "Allstates website is down again while agents complain of continued _____.",
+    "translation": "kesinti, hizmet dışı kalma durumu",
+    "context": "Teknoloji dünyasının korkulu rüyası! Web siteleri çökünce yaşanan 'outage' kelimesi ofiste kriz çıktırır. 'Internet outage' kelimesini Wi-Fi koptuğunda coşkuyla kullanabilirsin.",
     "options": [
-      "prepare",
-      "forget",
-      "sleep",
-      "ignore"
+      "outages",
+      "upgrades",
+      "updates",
+      "outputs"
     ],
-    "correctAnswer": "prepare",
-    "category": "CASUAL",
+    "correctAnswer": "outages",
+    "category": "TRAVEL",
     "variations": [
-      "Both teams prepare hard for the European final.",
-      "Players prepare their tactics before stepping onto the pitch."
+      "Power outages affected the whole city.",
+      "We experienced sudden system outages today."
     ]
   },
   {
-    "id": 126120908,
+    "id": 126121008,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Bilim insanlarının erken insan yaşamına dair ender ipuçları bulduğu 'elephant grave' (fil mezarlığı) keşfi neyi simgeler?",
-    "translation": "tarih öncesi gizemli arkeolojik buluntu",
-    "context": "Uzay ve bilim haberlerinde sıkça geçen bu tür keşifler, geçmişin gizemlerini gün ışığına çıkarır ve bilim dünyasında büyük yankı uyandırır.",
+    "phrase": "Canada has been quietly building its first ever foreign spy service haberindeki 'foreign' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+    "translation": "yerli, ulusal, iç",
+    "context": "Casusluk ajansları yabancı ülkelerde iş çevirirken 'foreign' kelimesi havada uçuşur. Bunun zıttı ise ev sahibi olduğumuz 'domestic' veya 'local' kelimeleridir.",
     "options": [
-      "ancient archaeological discovery",
-      "modern city park",
-      "tech startup office",
-      "sports training ground"
+      "domestic",
+      "distant",
+      "secret",
+      "global"
     ],
-    "correctAnswer": "ancient archaeological discovery",
+    "correctAnswer": "domestic",
     "category": "MIXED",
     "variations": []
   },
   {
-    "id": 126120909,
+    "id": 126121009,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Climate risks are _____ our current level of preparedness.",
-    "translation": "hızla geçmekte / geride bırakmakta",
-    "context": "Uzmanların iklim krizine karşı yaptığı uyarı haberlerinde geçen bu ifade, tehlikenin alınan önlemlerden çok daha hızlı büyüdüğünü vurgulamak için kullanılır.",
+    "phrase": "Tax rebates to help councils clear up illegal waste _____.",
+    "translation": "sahalar, bölgeler, yerler",
+    "context": "Belediyelerin kaçak çöp alanlarını temizlemesiyle ilgili haberden. 'Waste sites' ifadesi çöplerin yığıldığı vahşi depolama alanları için kullanılır.",
     "options": [
-      "outpacing",
-      "following",
-      "slowing",
-      "matching"
+      "sites",
+      "sights",
+      "sides",
+      "sizes"
     ],
-    "correctAnswer": "outpacing",
+    "correctAnswer": "sites",
     "category": "TRAVEL",
     "variations": [
-      "Technology is outpacing government regulations globally.",
-      "The viral trend is outpacing all marketing campaigns."
+      "The city cleaned up illegal waste sites.",
+      "New recycling sites opened this week."
     ]
   },
   {
-    "id": 126120910,
+    "id": 126121010,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "İran'daki grip salgını ve gaz kesintileri nedeniyle yaşanan genel hayatı durdurma durumu için hangi kelime kullanılır?",
-    "translation": "shutdown - genel kapatma / faaliyet durdurma",
-    "context": "Haber başlıklarında kriz anlarını ve kamusal hayatın askıya alınmasını ifade etmek için kullanılan güçlü bir kelimedir. Sokağa çıkmadığın o sessiz günleri hayal et.",
+    "phrase": "Aston Martin sign Wheatley as new team boss in Newey reunion cümlesinde geçen 'reunion' kelimesi ne anlama gelir?",
+    "translation": "yeniden birleşme, buluşma",
+    "context": "Formula 1 kulislerinde eski dostların tekrar aynı takbulda buluşması! Lise arkadaşlarını yıllar sonra kafede gördüğünde yaşadığın o an tam olarak bir reunion'dır.",
     "options": [
-      "shutdown",
-      "festival",
-      "party",
-      "reopening"
+      "yeniden birleşme",
+      "istifa etme",
+      "yarışı kazanma",
+      "kaza yapma"
     ],
-    "correctAnswer": "shutdown",
+    "correctAnswer": "yeniden birleşme",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126120911,
+    "id": 126121011,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "High E.coli levels in the river _____ doubt on the clean-up claims.",
-    "translation": "şüphe uyandırmak / akıllarda soru işareti bırakmak",
-    "context": "Resmi makamların iddialarını çürüten veya şüpheye düşüren haberlerde kullanılan profesyonel bir kalıptır. Yapılan temizlik çalışmalarına kimse inanmadı demenin en havalı yoludur!",
+    "phrase": "Ukrainian strike on Russian city of Taganrog _____ 14, authorities say.",
+    "translation": "öldürmek, canına kıymak",
+    "context": "Dünya gündemindeki trajik bir haber başlığından. 'Kill' kelimesinin resmi haber dilindeki karşılığıdır. Haber bültenlerinde can kaybını bildirmek için sürekli kullanılır.",
     "options": [
-      "cast",
-      "throw",
-      "put",
-      "make"
+      "kills",
+      "dies",
+      "dead",
+      "death"
     ],
-    "correctAnswer": "cast",
-    "category": "CASUAL",
+    "correctAnswer": "kills",
+    "category": "MIXED",
     "variations": [
-      "His strange behavior cast doubt on his honest words.",
-      "The new evidence cast doubt on the original theory."
+      "The heavy storm kills power in the town.",
+      "Accidents on roads kills many people."
     ]
   },
   {
-    "id": 126120912,
+    "id": 126121012,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Boks maçındaki ringe çıkış sırasını belirlemek için yapılan yazı tura atışı haberinde geçen 'coin toss' ne anlama gelir?",
-    "translation": "yazı tura atışı / şans belirleme yöntemi",
-    "context": "Spor müsabakalarında veya kritik kararlarda kaderin tamamen bir paranın ucuna bağlı olduğu o gergin anı temsil eder!",
+    "phrase": "Gemini in Chrome can now automatically apply saved AI skills başlığından yola çıkarak 'automatically' zarfının cümleye kattığı anlam nedir?",
+    "translation": "otomatik olarak, insan müdahalesi olmadan",
+    "context": "Yapay zekanın hayatımızı kolaylaştıran sihirli kelimesi. Sen parmağını bile kıpırdatmadan her şeyin kendi kendine hallolmasını ifade eder.",
     "options": [
-      "coin toss",
-      "dice roll",
-      "card draw",
-      "penalty kick"
+      "otomatik olarak",
+      "zorla",
+      "manuel olarak",
+      "hızlıca"
     ],
-    "correctAnswer": "coin toss",
-    "category": "MIXED",
+    "correctAnswer": "otomatik olarak",
+    "category": "CASUAL",
     "variations": []
   }
 ]
