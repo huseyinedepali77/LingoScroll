@@ -1,224 +1,224 @@
 [
   {
-    "id": 126121001,
+    "id": 126121101,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Elephants join search for a tiger on the _____ for six days.",
-    "translation": "kaçak, firari",
-    "context": "Hint kaplanını arayan filler haberinden! 'On the loose' ifadesi sokakta serbest gezen, kaçmış hayvanlar veya azılı kaçaklar için kullanılır. Kaçan köpeğini ararken komşulara 'My dog is on the loose!' diye bağırmak için birebir.",
+    "phrase": "The team needs to _____ a way back into the match.",
+    "translation": "Maça geri dönmenin bir yolunu bulmak",
+    "context": "Futbol veya genel spor maçlarında geri düşüp skoru eşitlemek için strateji kurarken sokakta ve taraftarlar arasında sıkça duyarsın!",
     "options": [
-      "loose",
-      "lost",
-      "free",
-      "wild"
+      "find",
+      "search",
+      "build",
+      "lash"
     ],
-    "correctAnswer": "loose",
+    "correctAnswer": "find",
     "category": "TRAVEL",
     "variations": [
-      "The wild monkey is on the loose.",
-      "A dangerous tiger is on the loose."
+      "We must find a way back home before dark.",
+      "Can you find a way to fix this error?"
     ]
   },
   {
-    "id": 126121002,
+    "id": 126121102,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Met office scientists truly shocked by record 2027 heat forecast başlığında geçen 'forecast' kelimesinin Türkçe anlamı nedir?",
-    "translation": "tahmin, hava tahmini",
-    "context": "Hava durumu veya ekonomik beklentiler için kullanılan havalı bir kelime. Kahve falı için değil ama meteoroloji için kesinlikle geçerli!",
+    "phrase": "Haberlerde geçen 'SpaceX is building a 64-foot wall' ifadesindeki 'wall' kelimesinin Türkçe karşılığı nedir?",
+    "translation": "Duvar",
+    "context": "Teknoloji devlerinin mahremiyet için etraflarına ördüğü devasa engelleri anlatan teknoloji haberlerinin vazgeçilmez kelimesidir.",
     "options": [
-      "tahmin",
-      "sıcaklık",
-      "gerçek",
-      "rekor"
+      "Duvar",
+      "Pencere",
+      "Kapı",
+      "Çatı"
     ],
-    "correctAnswer": "tahmin",
+    "correctAnswer": "Duvar",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126121003,
+    "id": 126121103,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Fury tries to _____ AJ at the final face-off!",
-    "translation": "kışkırtmak, kızdırmak",
-    "context": "Boks maçları öncesi rakibin sinirini bozmak için yapılan klasik hareket. Arkadaşını gıcık etmek istediğinde de 'Don't try to antagonise me!' diyerek havalı bir atar yapabilirsin.",
+    "phrase": "Clear skies are expected for the meteor _____ tonight.",
+    "translation": "Meteor yağmuru",
+    "context": "Gökyüzü olaylarını izlemek için gece dışarı çıkarken arkadaşlarına plan yaparken kullanabileceğin harika bir tabir.",
     "options": [
-      "antagonise",
-      "support",
-      "help",
-      "greet"
+      "shower",
+      "storm",
+      "wind",
+      "rain"
     ],
-    "correctAnswer": "antagonise",
+    "correctAnswer": "shower",
     "category": "CASUAL",
     "variations": [
-      "He always tries to antagonise his boss.",
-      "Do not antagonise your little brother."
+      "The Geminid meteor shower looks amazing this year.",
+      "Did you catch the meteor shower last night?"
     ]
   },
   {
-    "id": 126121004,
+    "id": 126121104,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Google updates its shopping protocol to let users buy directly from YouTube ads cümlesindeki 'directly' kelimesi hangi anlama gelir?",
-    "translation": "doğrudan, aracı olmadan",
-    "context": "Teknoloji dünyasında işleri hızlandırmak için her şey 'directly' yani araya kimseyi sokmadan yapılır. İnternetten alışveriş yaparken hayat kurtaran bir zarftır.",
+    "phrase": "İngilizcede hava durumu için kullanılan 'clear skies' ne anlama gelir?",
+    "translation": "Açık ve bulutsuz gökyüzü",
+    "context": "Uzay ve seyahat planları yaparken bulutsuz, pırıl pırıl bir havayı müjdelemek için günlük hayatta bolca kullanılır.",
     "options": [
-      "doğrudan",
-      "yavaşça",
-      "uzaktan",
-      "pahalıya"
+      "Açık ve bulutsuz gökyüzü",
+      "Şiddetli fırtına",
+      "Kar yağışı",
+      "Koyu sisli hava"
     ],
-    "correctAnswer": "doğrudan",
+    "correctAnswer": "Açık ve bulutsuz gökyüzü",
     "category": "MIXED",
     "variations": []
   },
   {
-    "id": 126121005,
+    "id": 126121105,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "AI firms want Australia to change copyright laws and artists are crying _____.",
-    "translation": "isyan etmek, feryat etmek, şikayet etmek",
-    "context": "Sanatçıların yapay zeka şirketlerine karşı başlattığı hak arama mücadelesi! 'Cry foul' deyimi bir haksızlık karşısında hemen bağırmaya başlamak anlamına gelir. Sokakta hakkını ararken çok kullanılır.",
+    "phrase": "A powerful cyclone _____ the island, causing massive floods.",
+    "translation": "Şiddetle vurmak, kamçılamak",
+    "context": "Hava olayları veya felaketler haberlerinde doğanın gücünü dramatize etmek için kullanılan havalı bir fiildir.",
     "options": [
-      "foul",
-      "loud",
-      "help",
-      "tears"
+      "lashes",
+      "builds",
+      "glows",
+      "warms"
     ],
-    "correctAnswer": "foul",
-    "category": "BUSINESS",
-    "variations": [
-      "Local shop owners cried foul over new taxes.",
-      "Users cried foul when prices doubled overnight."
-    ]
-  },
-  {
-    "id": 126121006,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Subject of real-life Truman Show says TV hoax left him angry and embarrassed haberine göre 'hoax' kelimesi neyi ifade eder?",
-    "translation": "şaşırtmaca, aldatmaca, şaka",
-    "context": "Gerçek hayatı tv şovuna dönüştürülen adamın trajikomik durumu. 'Hoax' kelimesi büyük ve insanları kandıran şakalar veya sahte ihbarlar için kullanılır.",
-    "options": [
-      "aldatmaca",
-      "mutluluk",
-      "başarı",
-      "eğlence"
-    ],
-    "correctAnswer": "aldatmaca",
-    "category": "CASUAL",
-    "variations": []
-  },
-  {
-    "id": 126121007,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Allstates website is down again while agents complain of continued _____.",
-    "translation": "kesinti, hizmet dışı kalma durumu",
-    "context": "Teknoloji dünyasının korkulu rüyası! Web siteleri çökünce yaşanan 'outage' kelimesi ofiste kriz çıktırır. 'Internet outage' kelimesini Wi-Fi koptuğunda coşkuyla kullanabilirsin.",
-    "options": [
-      "outages",
-      "upgrades",
-      "updates",
-      "outputs"
-    ],
-    "correctAnswer": "outages",
+    "correctAnswer": "lashes",
     "category": "TRAVEL",
     "variations": [
-      "Power outages affected the whole city.",
-      "We experienced sudden system outages today."
+      "Heavy rains lash the coastal region every winter.",
+      "The storm lashes against the glass windows."
     ]
   },
   {
-    "id": 126121008,
+    "id": 126121106,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Canada has been quietly building its first ever foreign spy service haberindeki 'foreign' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
-    "translation": "yerli, ulusal, iç",
-    "context": "Casusluk ajansları yabancı ülkelerde iş çevirirken 'foreign' kelimesi havada uçuşur. Bunun zıttı ise ev sahibi olduğumuz 'domestic' veya 'local' kelimeleridir.",
+    "phrase": "Teknoloji dünyasında veri merkezlerini soğutmak için kurulan 'heat pump startup' şirketleri ne amaçlar?",
+    "translation": "Isı pompası sistemleri ile veri merkezlerini soğutmak",
+    "context": "Yapay zeka patlamasıyla birlikte dev sunucuların aşırı ısınmasını önleyen milyar dolarlık yeşil teknoloji yatırımlarında geçer.",
     "options": [
-      "domestic",
-      "distant",
-      "secret",
-      "global"
+      "Isı pompası sistemleri ile veri merkezlerini soğutmak",
+      "Ofisi ısıtmak için kömür yakmak",
+      "Veri merkezlerini ateşe vermek",
+      "Sadece elektrik üretmek"
     ],
-    "correctAnswer": "domestic",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126121009,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Tax rebates to help councils clear up illegal waste _____.",
-    "translation": "sahalar, bölgeler, yerler",
-    "context": "Belediyelerin kaçak çöp alanlarını temizlemesiyle ilgili haberden. 'Waste sites' ifadesi çöplerin yığıldığı vahşi depolama alanları için kullanılır.",
-    "options": [
-      "sites",
-      "sights",
-      "sides",
-      "sizes"
-    ],
-    "correctAnswer": "sites",
-    "category": "TRAVEL",
-    "variations": [
-      "The city cleaned up illegal waste sites.",
-      "New recycling sites opened this week."
-    ]
-  },
-  {
-    "id": 126121010,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Aston Martin sign Wheatley as new team boss in Newey reunion cümlesinde geçen 'reunion' kelimesi ne anlama gelir?",
-    "translation": "yeniden birleşme, buluşma",
-    "context": "Formula 1 kulislerinde eski dostların tekrar aynı takbulda buluşması! Lise arkadaşlarını yıllar sonra kafede gördüğünde yaşadığın o an tam olarak bir reunion'dır.",
-    "options": [
-      "yeniden birleşme",
-      "istifa etme",
-      "yarışı kazanma",
-      "kaza yapma"
-    ],
-    "correctAnswer": "yeniden birleşme",
+    "correctAnswer": "Isı pompası sistemleri ile veri merkezlerini soğutmak",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126121011,
+    "id": 126121107,
     "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Ukrainian strike on Russian city of Taganrog _____ 14, authorities say.",
-    "translation": "öldürmek, canına kıymak",
-    "context": "Dünya gündemindeki trajik bir haber başlığından. 'Kill' kelimesinin resmi haber dilindeki karşılığıdır. Haber bültenlerinde can kaybını bildirmek için sürekli kullanılır.",
+    "level": "INTERMEDIATE",
+    "phrase": "Threads has just got its own version of Instagram's _____ friends.",
+    "translation": "Yakın arkadaşlar",
+    "context": "Sosyal medyada sadece favori kişilerine özel hikaye ve gönderi paylaşırken günlük dilde sıkça kullandığın pratik bir ifadedir.",
     "options": [
-      "kills",
-      "dies",
-      "dead",
-      "death"
+      "close",
+      "near",
+      "tight",
+      "hidden"
     ],
-    "correctAnswer": "kills",
-    "category": "MIXED",
+    "correctAnswer": "close",
+    "category": "CASUAL",
     "variations": [
-      "The heavy storm kills power in the town.",
-      "Accidents on roads kills many people."
+      "I only share my weekend photos with close friends.",
+      "Add me to your close friends list on Instagram."
     ]
   },
   {
-    "id": 126121012,
+    "id": 126121108,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Haberlerde geçen 'Scientists try to solve mystery of skeletons' cümlesinde 'mystery' kelimesi neyi ifade eder?",
+    "translation": "Çözülememiş sır, gizem",
+    "context": "Tarihi kazılarda veya tuhaf olaylarda akıl sır ermeyen durumları açıklamak için hem bilimde hem günlük dedikodularda kullanılır.",
+    "options": [
+      "Çözülememiş sır, gizem",
+      "Basit bir matematik sorusu",
+      "Gelecek planı",
+      "Hızlı bir yarış"
+    ],
+    "correctAnswer": "Çözülememiş sır, gizem",
+    "category": "MIXED",
+    "variations": []
+  },
+  {
+    "id": 126121109,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Met office scientists were truly _____ by the record 2027 heat forecast.",
+    "translation": "Derinden sarsılmış, şoke olmuş",
+    "context": "Beklenmedik ve aşırı durumlarda bireylerin veya uzmanların yaşadığı büyük şaşkınlığı ifade etmek için üst düzey bir kelimedir.",
+    "options": [
+      "shocked",
+      "pleased",
+      "bored",
+      "calm"
+    ],
+    "correctAnswer": "shocked",
+    "category": "TRAVEL",
+    "variations": [
+      "We were truly shocked by the sudden flight cancellation.",
+      "Residents were shocked by the unexpected weather warning."
+    ]
+  },
+  {
+    "id": 126121110,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Gemini in Chrome can now automatically apply saved AI skills başlığından yola çıkarak 'automatically' zarfının cümleye kattığı anlam nedir?",
-    "translation": "otomatik olarak, insan müdahalesi olmadan",
-    "context": "Yapay zekanın hayatımızı kolaylaştıran sihirli kelimesi. Sen parmağını bile kıpırdatmadan her şeyin kendi kendine hallolmasını ifade eder.",
+    "phrase": "Eritreans flee to the mountains as military call-up intensifies haberindeki 'intensifies' fiili hangi anlama gelir?",
+    "translation": "Şiddetlenmek, yoğunlaşmak",
+    "context": "Krizlerin, çatışmaların veya hava olaylarının giderek kontrolden çıkıp tırmandığını anlatmak için haber dilinde çok yaygındır.",
     "options": [
-      "otomatik olarak",
-      "zorla",
-      "manuel olarak",
-      "hızlıca"
+      "Şiddetlenmek, yoğunlaşmak",
+      "Yavaşlamak, durma noktasına gelmek",
+      "Barışçıl bir şekilde çözülmek",
+      "Tamamen unutulmak"
     ],
-    "correctAnswer": "otomatik olarak",
+    "correctAnswer": "Şiddetlenmek, yoğunlaşmak",
+    "category": "BUSINESS",
+    "variations": []
+  },
+  {
+    "id": 126121111,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "World Darts Championship matches often _____ large crowds of fans.",
+    "translation": "Cezbetmek, kendine çekmek",
+    "context": "Popüler spor etkinliklerinin veya viral olayların insanları mıknatıs gibi kendine çektiğini belirtmek için harika bir kelimedir.",
+    "options": [
+      "attract",
+      "distract",
+      "prevent",
+      "reject"
+    ],
+    "correctAnswer": "attract",
     "category": "CASUAL",
+    "variations": [
+      "Viral videos always attract millions of views overnight.",
+      "Great tech startups attract heavy venture capital."
+    ]
+  },
+  {
+    "id": 126121112,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Dünya gündemindeki 'Zelensky condemns insane Russian strike' başlığındaki 'condemn' fiili ne anlama gelir?",
+    "translation": "Şiddetle kınamak, suçlamak",
+    "context": "Uluslararası siyasette haksız veya kabul edilemez olaylar karşısında resmi makamların gösterdiği sert tepkiyi belirtir.",
+    "options": [
+      "Şiddetle kınamak, suçlamak",
+      "Tebrik etmek, kutlamak",
+      "Desteklemek, sponsor olmak",
+      "Görmezden gelmek, onaylamak"
+    ],
+    "correctAnswer": "Şiddetle kınamak, suçlamak",
+    "category": "MIXED",
     "variations": []
   }
 ]
