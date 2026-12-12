@@ -1,223 +1,223 @@
 [
   {
-    "id": 126121101,
+    "id": 126121201,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The team needs to _____ a way back into the match.",
-    "translation": "Maça geri dönmenin bir yolunu bulmak",
-    "context": "Futbol veya genel spor maçlarında geri düşüp skoru eşitlemek için strateji kurarken sokakta ve taraftarlar arasında sıkça duyarsın!",
+    "phrase": "The severe storm _____ significant damage to the coastal town.",
+    "translation": "Fırtına kıyı kasabasına büyük zarar verdi.",
+    "context": "Haberlerde ve günlük dilde 'cause damage' veya benzeri fiiller bir felaketin etkilerini anlatırken sürekli kullanılır. Sokakta bir kazayı veya kötü durumu anlatırken havalı bir kelime seçmek istersen bunu kap.",
     "options": [
-      "find",
-      "search",
-      "build",
-      "lash"
+      "caused",
+      "made",
+      "did",
+      "built"
     ],
-    "correctAnswer": "find",
+    "correctAnswer": "caused",
     "category": "TRAVEL",
     "variations": [
-      "We must find a way back home before dark.",
-      "Can you find a way to fix this error?"
+      "The heavy rain _____ many problems on the road.",
+      "The big fire _____ a lot of damage downtown."
     ]
   },
   {
-    "id": 126121102,
+    "id": 126121202,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Haberlerde geçen 'SpaceX is building a 64-foot wall' ifadesindeki 'wall' kelimesinin Türkçe karşılığı nedir?",
-    "translation": "Duvar",
-    "context": "Teknoloji devlerinin mahremiyet için etraflarına ördüğü devasa engelleri anlatan teknoloji haberlerinin vazgeçilmez kelimesidir.",
+    "phrase": "Sırbistan'daki patlama haberinde geçen 'factory' kelimesinin Türkçe karşılığı nedir?",
+    "translation": "Fabrika",
+    "context": "Günlük hayatta iş yeri veya üretim alanlarından bahsederken sıkça duyarsın. Bir enerji veya endüstri merkezini gezerken tabelalarda hemen gözüne çarpar!",
     "options": [
-      "Duvar",
-      "Pencere",
-      "Kapı",
-      "Çatı"
+      "Fabrika",
+      "Okul",
+      "Hastane",
+      "Park"
     ],
-    "correctAnswer": "Duvar",
+    "correctAnswer": "Fabrika",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126121103,
+    "id": 126121203,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Clear skies are expected for the meteor _____ tonight.",
-    "translation": "Meteor yağmuru",
-    "context": "Gökyüzü olaylarını izlemek için gece dışarı çıkarken arkadaşlarına plan yaparken kullanabileceğin harika bir tabir.",
+    "phrase": "We need to _____ a new plan before the meeting starts.",
+    "translation": "Toplantı başlamadan önce yeni bir plan bulmamız/yapmamız gerekiyor.",
+    "context": "İş hayatında ve günlük planlamalarda fikir üretirken veya çözüm ararken en çok kullanılan pratik kalıplardan biridir.",
     "options": [
-      "shower",
-      "storm",
-      "wind",
-      "rain"
+      "come up with",
+      "run away",
+      "look down",
+      "take off"
     ],
-    "correctAnswer": "shower",
+    "correctAnswer": "come up with",
     "category": "CASUAL",
     "variations": [
-      "The Geminid meteor shower looks amazing this year.",
-      "Did you catch the meteor shower last night?"
+      "Can you _____ a better idea for the party?",
+      "She always _____ creative solutions to problems."
     ]
   },
   {
-    "id": 126121104,
+    "id": 126121204,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "İngilizcede hava durumu için kullanılan 'clear skies' ne anlama gelir?",
-    "translation": "Açık ve bulutsuz gökyüzü",
-    "context": "Uzay ve seyahat planları yaparken bulutsuz, pırıl pırıl bir havayı müjdelemek için günlük hayatta bolca kullanılır.",
+    "phrase": "Spotify Wrapped listelerini paylaşma çılgınlığı için kullanılan 'obsessing' kelimesi hangi anlama gelir?",
+    "translation": "Takıntı haline getirmek, kafayı takmak",
+    "context": "Sosyal medyada bir şeye kafayı taktığımızda veya saatlerce aynı şeyi düşündüğümüzde arkadaşlarımıza takılmak için harika bir kelimedir.",
     "options": [
-      "Açık ve bulutsuz gökyüzü",
-      "Şiddetli fırtına",
-      "Kar yağışı",
-      "Koyu sisli hava"
+      "Takıntı haline getirmek",
+      "Nefret etmek",
+      "Unutmak",
+      "Hafife almak"
     ],
-    "correctAnswer": "Açık ve bulutsuz gökyüzü",
+    "correctAnswer": "Takıntı haline getirmek",
     "category": "MIXED",
     "variations": []
   },
   {
-    "id": 126121105,
+    "id": 126121205,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "A powerful cyclone _____ the island, causing massive floods.",
-    "translation": "Şiddetle vurmak, kamçılamak",
-    "context": "Hava olayları veya felaketler haberlerinde doğanın gücünü dramatize etmek için kullanılan havalı bir fiildir.",
+    "phrase": "The government faced a major crisis after the budget negotiations _____.",
+    "translation": "Bütçe müzakereleri başarısız olduktan sonra hükümet büyük bir krizle karşı karşıya kaldı.",
+    "context": "Politika ve iş dünyası haberlerinde anlaşmaların veya müzakerelerin suya düştüğünü anlatmak için bu harika phrasal verb kullanılır.",
     "options": [
-      "lashes",
-      "builds",
-      "glows",
-      "warms"
+      "fell through",
+      "went on",
+      "stood up",
+      "looked after"
     ],
-    "correctAnswer": "lashes",
-    "category": "TRAVEL",
+    "correctAnswer": "fell through",
+    "category": "BUSINESS",
     "variations": [
-      "Heavy rains lash the coastal region every winter.",
-      "The storm lashes against the glass windows."
+      "Our summer holiday plans unfortunately _____.",
+      "The business deal _____ at the very last minute."
     ]
   },
   {
-    "id": 126121106,
+    "id": 126121206,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Teknoloji dünyasında veri merkezlerini soğutmak için kurulan 'heat pump startup' şirketleri ne amaçlar?",
-    "translation": "Isı pompası sistemleri ile veri merkezlerini soğutmak",
-    "context": "Yapay zeka patlamasıyla birlikte dev sunucuların aşırı ısınmasını önleyen milyar dolarlık yeşil teknoloji yatırımlarında geçer.",
+    "phrase": "Haberlerde geçen 'prime minister' terimi Türkçede ne anlama gelir?",
+    "translation": "Başbakan",
+    "context": "Dünya siyasetini takip ederken veya ülkelerin yönetim şekillerinden konuşurken en sık karşılaştığın unvanlardan biridir.",
     "options": [
-      "Isı pompası sistemleri ile veri merkezlerini soğutmak",
-      "Ofisi ısıtmak için kömür yakmak",
-      "Veri merkezlerini ateşe vermek",
-      "Sadece elektrik üretmek"
+      "Başbakan",
+      "Bakan",
+      "Belediye Başkanı",
+      "Elçi"
     ],
-    "correctAnswer": "Isı pompası sistemleri ile veri merkezlerini soğutmak",
-    "category": "BUSINESS",
+    "correctAnswer": "Başbakan",
+    "category": "TRAVEL",
     "variations": []
   },
   {
-    "id": 126121107,
+    "id": 126121207,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Threads has just got its own version of Instagram's _____ friends.",
-    "translation": "Yakın arkadaşlar",
-    "context": "Sosyal medyada sadece favori kişilerine özel hikaye ve gönderi paylaşırken günlük dilde sıkça kullandığın pratik bir ifadedir.",
+    "phrase": "Scientists are trying to _____ the mystery of the ancient skeletons.",
+    "translation": "Bilim insanları eski iskeletlerin gizemini çözmeye çalışıyor.",
+    "context": "Uzay ve bilim haberlerinde karmaşık durumları veya sırları aydınlatmak için bu fiil kalıbı başroldedir.",
     "options": [
-      "close",
-      "near",
-      "tight",
-      "hidden"
+      "solve",
+      "create",
+      "ignore",
+      "forget"
     ],
-    "correctAnswer": "close",
+    "correctAnswer": "solve",
     "category": "CASUAL",
     "variations": [
-      "I only share my weekend photos with close friends.",
-      "Add me to your close friends list on Instagram."
+      "It is hard to _____ this difficult math puzzle.",
+      "Detectives worked hard to _____ the crime."
     ]
   },
   {
-    "id": 126121108,
+    "id": 126121208,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Haberlerde geçen 'Scientists try to solve mystery of skeletons' cümlesinde 'mystery' kelimesi neyi ifade eder?",
-    "translation": "Çözülememiş sır, gizem",
-    "context": "Tarihi kazılarda veya tuhaf olaylarda akıl sır ermeyen durumları açıklamak için hem bilimde hem günlük dedikodularda kullanılır.",
+    "phrase": "Futbol maçındaki 'draw' sonucu hangi durumu ifade eder?",
+    "translation": "Beraberlik",
+    "context": "Spor bültenlerinde favori takımın ne kazandığı ne de kaybettiği, ortada bittiği anları özetleyen en kısa kelimedir.",
     "options": [
-      "Çözülememiş sır, gizem",
-      "Basit bir matematik sorusu",
-      "Gelecek planı",
-      "Hızlı bir yarış"
+      "Beraberlik",
+      "Galibiyet",
+      "Uzatma",
+      "Kırmızı kart"
     ],
-    "correctAnswer": "Çözülememiş sır, gizem",
+    "correctAnswer": "Beraberlik",
     "category": "MIXED",
     "variations": []
   },
   {
-    "id": 126121109,
+    "id": 126121209,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Met office scientists were truly _____ by the record 2027 heat forecast.",
-    "translation": "Derinden sarsılmış, şoke olmuş",
-    "context": "Beklenmedik ve aşırı durumlarda bireylerin veya uzmanların yaşadığı büyük şaşkınlığı ifade etmek için üst düzey bir kelimedir.",
+    "phrase": "Safety insiders decided to _____ lawmakers to regulate AI companies.",
+    "translation": "Güvenlik uzmanları yapay zeka şirketlerini düzenlemek için milletvekillerine başvurmaya karar verdi.",
+    "context": "Siyaset ve teknoloji dünyasında üst düzey kulis faaliyetlerini ve resmi başvuruları ifade etmek için kullanılan sofistike bir ifadedir.",
     "options": [
-      "shocked",
-      "pleased",
-      "bored",
-      "calm"
+      "turn to",
+      "run over",
+      "break down",
+      "fall apart"
     ],
-    "correctAnswer": "shocked",
-    "category": "TRAVEL",
+    "correctAnswer": "turn to",
+    "category": "BUSINESS",
     "variations": [
-      "We were truly shocked by the sudden flight cancellation.",
-      "Residents were shocked by the unexpected weather warning."
+      "When he had problems, he had to _____ his friends.",
+      "You can always _____ experts for technical help."
     ]
   },
   {
-    "id": 126121110,
+    "id": 126121210,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Eritreans flee to the mountains as military call-up intensifies haberindeki 'intensifies' fiili hangi anlama gelir?",
-    "translation": "Şiddetlenmek, yoğunlaşmak",
-    "context": "Krizlerin, çatışmaların veya hava olaylarının giderek kontrolden çıkıp tırmandığını anlatmak için haber dilinde çok yaygındır.",
+    "phrase": "Teknoloji haberlerinde geçen 'revenue slowdown' ifadesi tam olarak neyi belirtir?",
+    "translation": "Gelir artışında yavaşlama",
+    "context": "Şirketlerin finansal raporlarında kazançların eski hızında artmadığını, bıçak gibi kesilmese de bir fren yaptığını gösteren borsa terimidir.",
     "options": [
-      "Şiddetlenmek, yoğunlaşmak",
-      "Yavaşlamak, durma noktasına gelmek",
-      "Barışçıl bir şekilde çözülmek",
-      "Tamamen unutulmak"
+      "Gelir artışında yavaşlama",
+      "Maliyetlerin sıfırlanması",
+      "Çalışan sayısının artması",
+      "Reklam bütçesinin büyümesi"
     ],
-    "correctAnswer": "Şiddetlenmek, yoğunlaşmak",
-    "category": "BUSINESS",
+    "correctAnswer": "Gelir artışında yavaşlama",
+    "category": "TRAVEL",
     "variations": []
   },
   {
-    "id": 126121111,
+    "id": 126121211,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "World Darts Championship matches often _____ large crowds of fans.",
-    "translation": "Cezbetmek, kendine çekmek",
-    "context": "Popüler spor etkinliklerinin veya viral olayların insanları mıknatıs gibi kendine çektiğini belirtmek için harika bir kelimedir.",
+    "phrase": "The rare bats needed a special home renovation to _____ their natural habitat.",
+    "translation": "Nadir yarasaların doğal yaşam alanlarını korumak için özel bir ev tadilatına ihtiyacı vardı.",
+    "context": "Çevre ve uzay bilim haberlerinde doğayı ve nesli tükenen canlıları koruma projelerinden bahsederken bu fiil mutlaka kullanılır.",
     "options": [
-      "attract",
-      "distract",
-      "prevent",
-      "reject"
+      "protect",
+      "destroy",
+      "abandon",
+      "neglect"
     ],
-    "correctAnswer": "attract",
+    "correctAnswer": "protect",
     "category": "CASUAL",
     "variations": [
-      "Viral videos always attract millions of views overnight.",
-      "Great tech startups attract heavy venture capital."
+      "We must wear helmets to _____ our heads.",
+      "Laws are made to _____ citizens from crime."
     ]
   },
   {
-    "id": 126121112,
+    "id": 126121212,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Dünya gündemindeki 'Zelensky condemns insane Russian strike' başlığındaki 'condemn' fiili ne anlama gelir?",
-    "translation": "Şiddetle kınamak, suçlamak",
-    "context": "Uluslararası siyasette haksız veya kabul edilemez olaylar karşısında resmi makamların gösterdiği sert tepkiyi belirtir.",
+    "phrase": "Geminid göktaşı yağmuru haberinde geçen 'meteor shower' ne anlama gelir?",
+    "translation": "Göktaşı yağmuru",
+    "context": "Uzay gözlemcilerinin gece gökyüzünde kayan yıldızları izlemek için sabırsızlandığı o büyüleyici doğa olayıdır.",
     "options": [
-      "Şiddetle kınamak, suçlamak",
-      "Tebrik etmek, kutlamak",
-      "Desteklemek, sponsor olmak",
-      "Görmezden gelmek, onaylamak"
+      "Göktaşı yağmuru",
+      "Güneş tutulması",
+      "Kutup ışıkları",
+      "Meteorolojik fırtına"
     ],
-    "correctAnswer": "Şiddetle kınamak, suçlamak",
+    "correctAnswer": "Göktaşı yağmuru",
     "category": "MIXED",
     "variations": []
   }
