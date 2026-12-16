@@ -1,224 +1,242 @@
 [
   {
-    "id": 126121201,
+    "id": 126121601,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The severe storm _____ significant damage to the coastal town.",
-    "translation": "Fırtına kıyı kasabasına büyük zarar verdi.",
-    "context": "Haberlerde ve günlük dilde 'cause damage' veya benzeri fiiller bir felaketin etkilerini anlatırken sürekli kullanılır. Sokakta bir kazayı veya kötü durumu anlatırken havalı bir kelime seçmek istersen bunu kap.",
+    "phrase": "The Ursid meteor shower will _____ up the night sky this week.",
+    "translation": "aydınlatmak",
+    "context": "Gökyüzü olaylarından konuşurken harika bir fiil! Sadece yıldızları değil, karanlık bir ortamda dikkat çeken her şeyi aydınlatmak için sokakta ve sosyal medyada bolca kullanırsın.",
     "options": [
-      "caused",
-      "made",
-      "did",
-      "built"
+      "light",
+      "turn",
+      "make",
+      "take"
     ],
-    "correctAnswer": "caused",
-    "category": "TRAVEL",
-    "variations": [
-      "The heavy rain _____ many problems on the road.",
-      "The big fire _____ a lot of damage downtown."
-    ]
-  },
-  {
-    "id": 126121202,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "phrase": "Sırbistan'daki patlama haberinde geçen 'factory' kelimesinin Türkçe karşılığı nedir?",
-    "translation": "Fabrika",
-    "context": "Günlük hayatta iş yeri veya üretim alanlarından bahsederken sıkça duyarsın. Bir enerji veya endüstri merkezini gezerken tabelalarda hemen gözüne çarpar!",
-    "options": [
-      "Fabrika",
-      "Okul",
-      "Hastane",
-      "Park"
-    ],
-    "correctAnswer": "Fabrika",
-    "category": "BUSINESS",
-    "variations": []
-  },
-  {
-    "id": 126121203,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "We need to _____ a new plan before the meeting starts.",
-    "translation": "Toplantı başlamadan önce yeni bir plan bulmamız/yapmamız gerekiyor.",
-    "context": "İş hayatında ve günlük planlamalarda fikir üretirken veya çözüm ararken en çok kullanılan pratik kalıplardan biridir.",
-    "options": [
-      "come up with",
-      "run away",
-      "look down",
-      "take off"
-    ],
-    "correctAnswer": "come up with",
+    "correctAnswer": "light",
     "category": "CASUAL",
     "variations": [
-      "Can you _____ a better idea for the party?",
-      "She always _____ creative solutions to problems."
+      "Bright stars light up the dark sky.",
+      "Neon signs light up the city at night."
     ]
   },
   {
-    "id": 126121204,
-    "type": "QUIZ_MULTIPLE_CHOICE",
+    "id": 126121602,
+    "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Spotify Wrapped listelerini paylaşma çılgınlığı için kullanılan 'obsessing' kelimesi hangi anlama gelir?",
-    "translation": "Takıntı haline getirmek, kafayı takmak",
-    "context": "Sosyal medyada bir şeye kafayı taktığımızda veya saatlerce aynı şeyi düşündüğümüzde arkadaşlarımıza takılmak için harika bir kelimedir.",
+    "phrase": "Russia and Ukraine begin the largest _____ exchange of the war.",
+    "translation": "mahkum, tutuklu",
+    "context": "Dünya gündemini takip ederken haber bültenlerinde en sık duyduğun kelimelerden biridir. Siyasi veya hukuki durumlarda sıkça karşına çıkar.",
     "options": [
-      "Takıntı haline getirmek",
-      "Nefret etmek",
-      "Unutmak",
-      "Hafife almak"
+      "prisoner",
+      "visitor",
+      "player",
+      "worker"
     ],
-    "correctAnswer": "Takıntı haline getirmek",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126121205,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The government faced a major crisis after the budget negotiations _____.",
-    "translation": "Bütçe müzakereleri başarısız olduktan sonra hükümet büyük bir krizle karşı karşıya kaldı.",
-    "context": "Politika ve iş dünyası haberlerinde anlaşmaların veya müzakerelerin suya düştüğünü anlatmak için bu harika phrasal verb kullanılır.",
-    "options": [
-      "fell through",
-      "went on",
-      "stood up",
-      "looked after"
-    ],
-    "correctAnswer": "fell through",
+    "correctAnswer": "prisoner",
     "category": "BUSINESS",
     "variations": [
-      "Our summer holiday plans unfortunately _____.",
-      "The business deal _____ at the very last minute."
+      "The prisoner was released this morning.",
+      "Guards watched every prisoner in the yard."
     ]
   },
   {
-    "id": 126121206,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Haberlerde geçen 'prime minister' terimi Türkçede ne anlama gelir?",
-    "translation": "Başbakan",
-    "context": "Dünya siyasetini takip ederken veya ülkelerin yönetim şekillerinden konuşurken en sık karşılaştığın unvanlardan biridir.",
+    "id": 126121603,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "Manchester City _____ Bradford to reach the semi-finals.",
+    "translation": "ezici bir üstünlükle yenmek, vurmak",
+    "context": "Spor haberlerinde favori takımın rakibini darmadağın ettiğini söylerken bu fiili kullanırsın. Hem maçlarda hem de günlük hayatta birini tamamen yenmek anlamında çok havalıdır!",
     "options": [
-      "Başbakan",
-      "Bakan",
-      "Belediye Başkanı",
-      "Elçi"
+      "hammer",
+      "build",
+      "catch",
+      "bring"
     ],
-    "correctAnswer": "Başbakan",
+    "correctAnswer": "hammer",
     "category": "TRAVEL",
-    "variations": []
-  },
-  {
-    "id": 126121207,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Scientists are trying to _____ the mystery of the ancient skeletons.",
-    "translation": "Bilim insanları eski iskeletlerin gizemini çözmeye çalışıyor.",
-    "context": "Uzay ve bilim haberlerinde karmaşık durumları veya sırları aydınlatmak için bu fiil kalıbı başroldedir.",
-    "options": [
-      "solve",
-      "create",
-      "ignore",
-      "forget"
-    ],
-    "correctAnswer": "solve",
-    "category": "CASUAL",
     "variations": [
-      "It is hard to _____ this difficult math puzzle.",
-      "Detectives worked hard to _____ the crime."
+      "Our team will hammer their rivals tonight.",
+      "They hammered the opposing team in the match."
     ]
   },
   {
-    "id": 126121208,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Futbol maçındaki 'draw' sonucu hangi durumu ifade eder?",
-    "translation": "Beraberlik",
-    "context": "Spor bültenlerinde favori takımın ne kazandığı ne de kaybettiği, ortada bittiği anları özetleyen en kısa kelimedir.",
+    "id": 126121604,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "Water firms plan to _____ bills due to poor performance.",
+    "translation": "düşürmek, azaltmak",
+    "context": "Fiyatlar veya faturalar azaldığında haberlerde hemen bu fiili görürsün. Alışveriş yaparken indirim beklerken de diline dolayabilirsin!",
     "options": [
-      "Beraberlik",
-      "Galibiyet",
-      "Uzatma",
-      "Kırmızı kart"
+      "cut",
+      "grow",
+      "hold",
+      "push"
     ],
-    "correctAnswer": "Beraberlik",
+    "correctAnswer": "cut",
     "category": "MIXED",
-    "variations": []
+    "variations": [
+      "Supermarkets cut prices on fresh fruit.",
+      "We need to cut our daily coffee expenses."
+    ]
   },
   {
-    "id": 126121209,
+    "id": 126121605,
     "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Safety insiders decided to _____ lawmakers to regulate AI companies.",
-    "translation": "Güvenlik uzmanları yapay zeka şirketlerini düzenlemek için milletvekillerine başvurmaya karar verdi.",
-    "context": "Siyaset ve teknoloji dünyasında üst düzey kulis faaliyetlerini ve resmi başvuruları ifade etmek için kullanılan sofistike bir ifadedir.",
+    "level": "INTERMEDIATE",
+    "phrase": "Smart collars have the company _____ at a massive 5.3 billion dollars.",
+    "translation": "değer biçmek, değerinde olmak",
+    "context": "Girişim dünyasında ve iş konuşmalarında bir şirketin ne kadar zengin olduğunu söylerken bu kelimeye bayılırsın. Startup ekosisteminin en popüler fiilidir!",
     "options": [
-      "turn to",
-      "run over",
-      "break down",
-      "fall apart"
+      "valued",
+      "painted",
+      "cooked",
+      "washed"
     ],
-    "correctAnswer": "turn to",
+    "correctAnswer": "valued",
     "category": "BUSINESS",
     "variations": [
-      "When he had problems, he had to _____ his friends.",
-      "You can always _____ experts for technical help."
+      "The startup was valued at two million dollars.",
+      "Experts valued the old painting very highly."
     ]
   },
   {
-    "id": 126121210,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Teknoloji haberlerinde geçen 'revenue slowdown' ifadesi tam olarak neyi belirtir?",
-    "translation": "Gelir artışında yavaşlama",
-    "context": "Şirketlerin finansal raporlarında kazançların eski hızında artmadığını, bıçak gibi kesilmese de bir fren yaptığını gösteren borsa terimidir.",
-    "options": [
-      "Gelir artışında yavaşlama",
-      "Maliyetlerin sıfırlanması",
-      "Çalışan sayısının artması",
-      "Reklam bütçesinin büyümesi"
-    ],
-    "correctAnswer": "Gelir artışında yavaşlama",
-    "category": "TRAVEL",
-    "variations": []
-  },
-  {
-    "id": 126121211,
+    "id": 126121606,
     "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "The rare bats needed a special home renovation to _____ their natural habitat.",
-    "translation": "Nadir yarasaların doğal yaşam alanlarını korumak için özel bir ev tadilatına ihtiyacı vardı.",
-    "context": "Çevre ve uzay bilim haberlerinde doğayı ve nesli tükenen canlıları koruma projelerinden bahsederken bu fiil mutlaka kullanılır.",
+    "level": "INTERMEDIATE",
+    "phrase": "Anthropic says humans can no longer keep _____ with fast-moving AI.",
+    "translation": "ayak uydurmak",
+    "context": "Teknolojiye veya hızlı değişen moda akımlarına yetişmeye çalışırken tam bu kalıbı kullanırsın. Arkadaş grubunda 'Aga ben bu hıza yetişemiyorum' demek için birebir!",
     "options": [
-      "protect",
-      "destroy",
-      "abandon",
-      "neglect"
+      "pace",
+      "step",
+      "walk",
+      "run"
     ],
-    "correctAnswer": "protect",
+    "correctAnswer": "pace",
     "category": "CASUAL",
     "variations": [
-      "We must wear helmets to _____ our heads.",
-      "Laws are made to _____ citizens from crime."
+      "It is hard to keep pace with modern tech.",
+      "She walks fast and I cannot keep pace."
     ]
   },
   {
-    "id": 126121212,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Geminid göktaşı yağmuru haberinde geçen 'meteor shower' ne anlama gelir?",
-    "translation": "Göktaşı yağmuru",
-    "context": "Uzay gözlemcilerinin gece gökyüzünde kayan yıldızları izlemek için sabırsızlandığı o büyüleyici doğa olayıdır.",
+    "id": 126121607,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Europe votes to develop an _____ astronaut programme.",
+    "translation": "bağımsız",
+    "context": "Kimseden yardım almadan kendi işini kendi yapan havalı projeleri ve insanları tanımlarken bu kelimeyi yapıştırırsın. Seyahat ederken bağımsız gezginler için de sık kullanılır.",
     "options": [
-      "Göktaşı yağmuru",
-      "Güneş tutulması",
-      "Kutup ışıkları",
-      "Meteorolojik fırtına"
+      "independent",
+      "crowded",
+      "silent",
+      "broken"
     ],
-    "correctAnswer": "Göktaşı yağmuru",
+    "correctAnswer": "independent",
+    "category": "TRAVEL",
+    "variations": [
+      "She prefers an independent style of travel.",
+      "They formed an independent committee for space."
+    ]
+  },
+  {
+    "id": 126121608,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Allstate admits the tech outage was caused by AI-driven _____ attacks.",
+    "translation": "siber",
+    "context": "İnternet dünyasının karanlık yüzünden veya hacker'lardan bahsedilirken hep bu sıfat kullanılır. Dijital çağın en popüler ön ekidir!",
+    "options": [
+      "cyber",
+      "solar",
+      "lunar",
+      "ocean"
+    ],
+    "correctAnswer": "cyber",
     "category": "MIXED",
-    "variations": []
+    "variations": [
+      "Companies must protect themselves from cyber threats.",
+      "He works as an expert in cyber security."
+    ]
+  },
+  {
+    "id": 126121609,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Trump agrees to answer questions under _____ in the lawsuit.",
+    "translation": "yemin altında",
+    "context": "Hukuk dizilerinde veya mahkeme haberlerinde hakikati söylemek üzere yapılan yeminleri belirtmek için bu kalıp kullanılır. Suçluların korkulu rüyasıdır!",
+    "options": [
+      "oath",
+      "roof",
+      "line",
+      "fire"
+    ],
+    "correctAnswer": "oath",
+    "category": "BUSINESS",
+    "variations": [
+      "The witness spoke under oath in court.",
+      "He promised under oath to tell the absolute truth."
+    ]
+  },
+  {
+    "id": 126121610,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The premier plans an office to organize the _____ from the state.",
+    "translation": "yeniden göç ettirme, sınır dışı etme",
+    "context": "Güncel politik tartışmalarda ve göçmen haberlerinde son dönemde en çok duyduğun ağır siyasi terimlerden biridir.",
+    "options": [
+      "remigration",
+      "relaxation",
+      "realization",
+      "reputation"
+    ],
+    "correctAnswer": "remigration",
+    "category": "TRAVEL",
+    "variations": [
+      "Politicians debated new policies on remigration.",
+      "The government report focused on remigration trends."
+    ]
+  },
+  {
+    "id": 126121611,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Goodfire acts as a safety _____ for OpenAI to check models.",
+    "translation": "denetçi, denetmen",
+    "context": "Şirketlerin hesaplarını veya yapay zeka modellerini inceleyip açık arayan uzmanlar için kullanılan resmi ve havalı bir meslek unvanıdır.",
+    "options": [
+      "auditor",
+      "creator",
+      "director",
+      "sponsor"
+    ],
+    "correctAnswer": "auditor",
+    "category": "CASUAL",
+    "variations": [
+      "The financial auditor checked the company books.",
+      "An independent auditor arrived at the office today."
+    ]
+  },
+  {
+    "id": 126121612,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The net zero plan shows the true scale of the _____ for Wales.",
+    "translation": "zorluk, meydan okuma",
+    "context": "Büyük bir projeye başlarken karşına çıkan devasa engelleri ve zorlukları ifade etmek için bu havalı kelimeyi kullanırsın.",
+    "options": [
+      "challenge",
+      "comfort",
+      "championship",
+      "charity"
+    ],
+    "correctAnswer": "challenge",
+    "category": "MIXED",
+    "variations": [
+      "Learning a new language is a fun challenge.",
+      "The team is ready for any challenge ahead."
+    ]
   }
 ]
