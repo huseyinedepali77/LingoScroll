@@ -1,242 +1,224 @@
 [
   {
-    "id": 126121601,
+    "id": 126121701,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The Ursid meteor shower will _____ up the night sky this week.",
-    "translation": "aydınlatmak",
-    "context": "Gökyüzü olaylarından konuşurken harika bir fiil! Sadece yıldızları değil, karanlık bir ortamda dikkat çeken her şeyi aydınlatmak için sokakta ve sosyal medyada bolca kullanırsın.",
+    "phrase": "Apple's Vision Pro feels like a _____ product to its retail staff.",
+    "translation": "Ölü ürün",
+    "context": "Teknoloji mağazalarında satılmayan veya ilgi görmeyen ürünler için 'dead product' tabiri havalı bir şekilde kullanılır. Arkadaş ortamında 'Bu proje tamamen ölü doğdu' derken aynen bu kalıbı yapıştırabilirsin!",
     "options": [
-      "light",
-      "turn",
-      "make",
-      "take"
+      "dead",
+      "live",
+      "fast",
+      "hot"
     ],
-    "correctAnswer": "light",
-    "category": "CASUAL",
-    "variations": [
-      "Bright stars light up the dark sky.",
-      "Neon signs light up the city at night."
-    ]
-  },
-  {
-    "id": 126121602,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Russia and Ukraine begin the largest _____ exchange of the war.",
-    "translation": "mahkum, tutuklu",
-    "context": "Dünya gündemini takip ederken haber bültenlerinde en sık duyduğun kelimelerden biridir. Siyasi veya hukuki durumlarda sıkça karşına çıkar.",
-    "options": [
-      "prisoner",
-      "visitor",
-      "player",
-      "worker"
-    ],
-    "correctAnswer": "prisoner",
+    "correctAnswer": "dead",
     "category": "BUSINESS",
     "variations": [
-      "The prisoner was released this morning.",
-      "Guards watched every prisoner in the yard."
+      "This old phone feels like a dead product now.",
+      "Nobody wants to buy a dead product."
     ]
   },
   {
-    "id": 126121603,
+    "id": 126121702,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "BEGINNER",
+    "phrase": "2026 yılı Birleşik Krallık için neyin en sıcak yılı olacak?",
+    "translation": "Kayıtlara geçen en sıcak yıl",
+    "context": "Hava durumu raporlarında veya haber başlıklarında sıkça duyduğun 'on record' ifadesi, resmi kayıtlara geçmiş en büyük olaylar için sokakta da çok havalı durur.",
+    "options": [
+      "Kayıtlara geçen en sıcak yıl",
+      "En soğuk kış sezonu",
+      "En kurak yaz dönemi",
+      "En yağmurlubahar"
+    ],
+    "correctAnswer": "Kayıtlara geçen en sıcak yıl",
+    "category": "TRAVEL",
+    "variations": []
+  },
+  {
+    "id": 126121703,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Manchester City _____ Bradford to reach the semi-finals.",
-    "translation": "ezici bir üstünlükle yenmek, vurmak",
-    "context": "Spor haberlerinde favori takımın rakibini darmadağın ettiğini söylerken bu fiili kullanırsın. Hem maçlarda hem de günlük hayatta birini tamamen yenmek anlamında çok havalıdır!",
+    "phrase": "Rory almost makes a hole in one with his _____ off the tee!",
+    "translation": "Sopa, putter",
+    "context": "Golf sporunda topu deliğe yuvarlamak için kullanılan o özel sopaya 'putter' denir. Spora ilgi duymasan bile şaşırtıcı bir vuruş anında bu terimi duymak çok eğlencelidir.",
     "options": [
-      "hammer",
-      "build",
-      "catch",
-      "bring"
+      "putter",
+      "ball",
+      "tee",
+      "hole"
     ],
-    "correctAnswer": "hammer",
-    "category": "TRAVEL",
+    "correctAnswer": "putter",
+    "category": "CASUAL",
     "variations": [
-      "Our team will hammer their rivals tonight.",
-      "They hammered the opposing team in the match."
+      "He hit the ball with his putter.",
+      "She lost her favorite golf putter."
     ]
   },
   {
-    "id": 126121604,
-    "type": "QUIZ_COMPLETION",
+    "id": 126121704,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Water firms plan to _____ bills due to poor performance.",
-    "translation": "düşürmek, azaltmak",
-    "context": "Fiyatlar veya faturalar azaldığında haberlerde hemen bu fiili görürsün. Alışveriş yaparken indirim beklerken de diline dolayabilirsin!",
+    "phrase": "Güncel bir haberde geçen 'Deepfake' kelimesi tam olarak neyi ifade eder?",
+    "translation": "Yapay zeka ile üretilmiş sahte video ve görseller",
+    "context": "Günümüzde internette gördüğün her şeye inanmaman gerektiğini anlatan en popüler teknoloji terimidir. Yapay zekanın çıkardığı bu çılgınlığı kaçırmamak lazım!",
     "options": [
-      "cut",
-      "grow",
-      "hold",
-      "push"
+      "Yapay zeka ile üretilmiş sahte video ve görseller",
+      "Derin deniz dalgıçlığı terimi",
+      "Eski bir bilgisayar oyunu",
+      "Güvenli internet protokolü"
     ],
-    "correctAnswer": "cut",
-    "category": "MIXED",
-    "variations": [
-      "Supermarkets cut prices on fresh fruit.",
-      "We need to cut our daily coffee expenses."
-    ]
+    "correctAnswer": "Yapay zeka ile üretilmiş sahte video ve görseller",
+    "category": "MIXED/GENERAL",
+    "variations": []
   },
   {
-    "id": 126121605,
+    "id": 126121705,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Smart collars have the company _____ at a massive 5.3 billion dollars.",
-    "translation": "değer biçmek, değerinde olmak",
-    "context": "Girişim dünyasında ve iş konuşmalarında bir şirketin ne kadar zengin olduğunu söylerken bu kelimeye bayılırsın. Startup ekosisteminin en popüler fiilidir!",
+    "phrase": "India and EU signed the mother of all _____ after trade changes.",
+    "translation": "Anlaşmalar, ticaret",
+    "context": "Bir şeyin boyutunu abartmak ve en büyüğü olduğunu vurgulamak için 'mother of all' kalıbı kullanılır. 'Mother of all deals' dersen devasa bir anlaşmadan bahsediyorsun demektir.",
     "options": [
-      "valued",
-      "painted",
-      "cooked",
-      "washed"
+      "deals",
+      "storms",
+      "parties",
+      "mistakes"
     ],
-    "correctAnswer": "valued",
+    "correctAnswer": "deals",
     "category": "BUSINESS",
     "variations": [
-      "The startup was valued at two million dollars.",
-      "Experts valued the old painting very highly."
+      "They signed the mother of all deals yesterday.",
+      "This contract is the mother of all deals."
     ]
   },
   {
-    "id": 126121606,
-    "type": "QUIZ_COMPLETION",
+    "id": 126121706,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Anthropic says humans can no longer keep _____ with fast-moving AI.",
-    "translation": "ayak uydurmak",
-    "context": "Teknolojiye veya hızlı değişen moda akımlarına yetişmeye çalışırken tam bu kalıbı kullanırsın. Arkadaş grubunda 'Aga ben bu hıza yetişemiyorum' demek için birebir!",
+    "phrase": "Spor haberlerinde sıkça geçen 'hit rock bottom' deyimi ne anlama gelir?",
+    "translation": "En dip noktayı görmek, dibe vurmak",
+    "context": "Sporcuların kötü sezondan sonra formunu bulmasını anlatırken kullanılır. Günlük hayatta işler sarpa sardığında 'I hit rock bottom' diyerek dramatik bir giriş yapabilirsin.",
     "options": [
-      "pace",
-      "step",
-      "walk",
-      "run"
+      "En dip noktayı görmek, dibe vurmak",
+      "Kaya tırmanışı yapmak",
+      "Zirveye ulaşmak",
+      "Derin bir kuyu kazmak"
     ],
-    "correctAnswer": "pace",
+    "correctAnswer": "En dip noktayı görmek, dibe vurmak",
     "category": "CASUAL",
+    "variations": []
+  },
+  {
+    "id": 126121707,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Meta released a new AI tool, so brace for holiday AI _____.",
+    "translation": "Düşük kaliteli yapay zeka içerikleri",
+    "context": "İnterneti dolduran kalitesiz ve yapay zeka ürünü garip görsellere yabancı internet kültürü 'AI slop' adını taktı. Sosyal medyada bolca göreceğin bu terimi cebine at!",
+    "options": [
+      "slop",
+      "speed",
+      "sleep",
+      "storm"
+    ],
+    "correctAnswer": "slop",
+    "category": "MIXED/GENERAL",
     "variations": [
-      "It is hard to keep pace with modern tech.",
-      "She walks fast and I cannot keep pace."
+      "Social media is full of holiday AI slop.",
+      "Nobody wants to see more AI slop online."
     ]
   },
   {
-    "id": 126121607,
-    "type": "QUIZ_COMPLETION",
+    "id": 126121708,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Europe votes to develop an _____ astronaut programme.",
-    "translation": "bağımsız",
-    "context": "Kimseden yardım almadan kendi işini kendi yapan havalı projeleri ve insanları tanımlarken bu kelimeyi yapıştırırsın. Seyahat ederken bağımsız gezginler için de sık kullanılır.",
+    "phrase": "Zelenskyy, barış anlaşması hakkındaki Trump'ın sözlerini nasıl nitelendirdi?",
+    "translation": "Saçmalık",
+    "context": "Siyasi tartışmalarda ve günlük hayatta mantıksız gelen iddialara karşı 'It is nonsense' diyerek tepki gösterebilirsin. Sokakta kendini ifade ederken oldukça işine yarar.",
     "options": [
-      "independent",
-      "crowded",
-      "silent",
-      "broken"
+      "Saçmalık",
+      "Harika bir fikir",
+      "Gizli plan",
+      "Büyük başarı"
     ],
-    "correctAnswer": "independent",
+    "correctAnswer": "Saçmalık",
     "category": "TRAVEL",
-    "variations": [
-      "She prefers an independent style of travel.",
-      "They formed an independent committee for space."
-    ]
+    "variations": []
   },
   {
-    "id": 126121608,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Allstate admits the tech outage was caused by AI-driven _____ attacks.",
-    "translation": "siber",
-    "context": "İnternet dünyasının karanlık yüzünden veya hacker'lardan bahsedilirken hep bu sıfat kullanılır. Dijital çağın en popüler ön ekidir!",
-    "options": [
-      "cyber",
-      "solar",
-      "lunar",
-      "ocean"
-    ],
-    "correctAnswer": "cyber",
-    "category": "MIXED",
-    "variations": [
-      "Companies must protect themselves from cyber threats.",
-      "He works as an expert in cyber security."
-    ]
-  },
-  {
-    "id": 126121609,
+    "id": 126121709,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Trump agrees to answer questions under _____ in the lawsuit.",
-    "translation": "yemin altında",
-    "context": "Hukuk dizilerinde veya mahkeme haberlerinde hakikati söylemek üzere yapılan yeminleri belirtmek için bu kalıp kullanılır. Suçluların korkulu rüyasıdır!",
+    "phrase": "Sara Duterte was _____ as Philippines Vice-President.",
+    "translation": "Görevden uzaklaştırılan, koltuğundan edilen",
+    "context": "Siyasi figürlerin ani bir hareketle görevden alınması durumunda 'oust' fiili haber dilinde patlar. Büyük çaplı güç değişimlerini takip ederken bu kelimeyi hemen fark edersin.",
     "options": [
-      "oath",
-      "roof",
-      "line",
-      "fire"
+      "ousted",
+      "boosted",
+      "trusted",
+      "roasted"
     ],
-    "correctAnswer": "oath",
+    "correctAnswer": "ousted",
     "category": "BUSINESS",
     "variations": [
-      "The witness spoke under oath in court.",
-      "He promised under oath to tell the absolute truth."
+      "The corrupt leader was ousted last night.",
+      "She was unexpectedly ousted from power."
     ]
   },
   {
-    "id": 126121610,
+    "id": 126121710,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Yapay zeka şirketlerinin rekabet uğruna güvenlik kurallarını esnetmesi haberi için kullanılan ifade hangisidir?",
+    "translation": "Güvenlik standartlarını esnetmek / bükmek",
+    "context": "Kuralların katı bir şekilde uygulanmayıp esnetildiğini anlatmak için 'bend standards' kalıbı kullanılır. Kurumsal dünyada işlerin nasıl döndüğünü özetleyen harika bir deyimdir.",
+    "options": [
+      "Güvenlik standartlarını esnetmek / bükmek",
+      "Standartları tamamen yok etmek",
+      "Güvenlik testlerini geçmek",
+      "Yeni kurallar inşa etmek"
+    ],
+    "correctAnswer": "Güvenlik standartlarını esnetmek / bükmek",
+    "category": "MIXED/GENERAL",
+    "variations": []
+  },
+  {
+    "id": 126121711,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "The premier plans an office to organize the _____ from the state.",
-    "translation": "yeniden göç ettirme, sınır dışı etme",
-    "context": "Güncel politik tartışmalarda ve göçmen haberlerinde son dönemde en çok duyduğun ağır siyasi terimlerden biridir.",
+    "phrase": "Trump decided to _____ the Epstein files bill minutes before the deadline.",
+    "translation": "Veto etmek, resmi olarak reddetmek",
+    "context": "Siyasette bir yasa tasarısını veya kararı tek kalemde reddetmek için 'veto' kelimesi fiil olarak kullanılır. Siyaset ve dünya gündemi haberlerinde sürekli karşına çıkar.",
     "options": [
-      "remigration",
-      "relaxation",
-      "realization",
-      "reputation"
+      "veto",
+      "promote",
+      "accept",
+      "launch"
     ],
-    "correctAnswer": "remigration",
+    "correctAnswer": "veto",
     "category": "TRAVEL",
     "variations": [
-      "Politicians debated new policies on remigration.",
-      "The government report focused on remigration trends."
+      "The president will veto the new law.",
+      "She decided to veto the proposal."
     ]
   },
   {
-    "id": 126121611,
-    "type": "QUIZ_COMPLETION",
+    "id": 126121712,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Goodfire acts as a safety _____ for OpenAI to check models.",
-    "translation": "denetçi, denetmen",
-    "context": "Şirketlerin hesaplarını veya yapay zeka modellerini inceleyip açık arayan uzmanlar için kullanılan resmi ve havalı bir meslek unvanıdır.",
+    "phrase": "Wright'ın Dünya Şampiyonasında rakiplerine karşı tutumu neyi hedefliyor?",
+    "translation": "Şüphe edenleri yanıltmak, haksız çıkarmak",
+    "context": "Sana inanmayan insanlara karşı başarı kazanıp kapak takmak istiyorsan 'prove doubters wrong' kalıbını hayat felsefesi yapabilirsin!",
     "options": [
-      "auditor",
-      "creator",
-      "director",
-      "sponsor"
+      "Şüphe edenleri yanıltmak, haksız çıkarmak",
+      "Rakiplerine şans tanımak",
+      "Şüphecileri kendine hayran bırakmak",
+      "Turnuvadan çekilmek"
     ],
-    "correctAnswer": "auditor",
+    "correctAnswer": "Şüphe edenleri yanıltmak, haksız çıkarmak",
     "category": "CASUAL",
-    "variations": [
-      "The financial auditor checked the company books.",
-      "An independent auditor arrived at the office today."
-    ]
-  },
-  {
-    "id": 126121612,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "The net zero plan shows the true scale of the _____ for Wales.",
-    "translation": "zorluk, meydan okuma",
-    "context": "Büyük bir projeye başlarken karşına çıkan devasa engelleri ve zorlukları ifade etmek için bu havalı kelimeyi kullanırsın.",
-    "options": [
-      "challenge",
-      "comfort",
-      "championship",
-      "charity"
-    ],
-    "correctAnswer": "challenge",
-    "category": "MIXED",
-    "variations": [
-      "Learning a new language is a fun challenge.",
-      "The team is ready for any challenge ahead."
-    ]
+    "variations": []
   }
 ]
