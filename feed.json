@@ -1,224 +1,242 @@
 [
   {
-    "id": 126121701,
+    "id": 126121901,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Apple's Vision Pro feels like a _____ product to its retail staff.",
-    "translation": "Ölü ürün",
-    "context": "Teknoloji mağazalarında satılmayan veya ilgi görmeyen ürünler için 'dead product' tabiri havalı bir şekilde kullanılır. Arkadaş ortamında 'Bu proje tamamen ölü doğdu' derken aynen bu kalıbı yapıştırabilirsin!",
+    "phrase": "The heavy rain caused a major _____ in the city center.",
+    "translation": "Şiddetli yağmur şehir merkezinde büyük bir sele neden oldu.",
+    "context": "Haberlerde geçen sel felaketlerinden esinlendik! Sokakta ani bir su baskını veya yağmur olduğunda flood kelimesini bolca duyarsın.",
     "options": [
-      "dead",
-      "live",
-      "fast",
-      "hot"
+      "flood",
+      "bridge",
+      "prison",
+      "meteor"
     ],
-    "correctAnswer": "dead",
-    "category": "BUSINESS",
-    "variations": [
-      "This old phone feels like a dead product now.",
-      "Nobody wants to buy a dead product."
-    ]
-  },
-  {
-    "id": 126121702,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "phrase": "2026 yılı Birleşik Krallık için neyin en sıcak yılı olacak?",
-    "translation": "Kayıtlara geçen en sıcak yıl",
-    "context": "Hava durumu raporlarında veya haber başlıklarında sıkça duyduğun 'on record' ifadesi, resmi kayıtlara geçmiş en büyük olaylar için sokakta da çok havalı durur.",
-    "options": [
-      "Kayıtlara geçen en sıcak yıl",
-      "En soğuk kış sezonu",
-      "En kurak yaz dönemi",
-      "En yağmurlubahar"
-    ],
-    "correctAnswer": "Kayıtlara geçen en sıcak yıl",
-    "category": "TRAVEL",
-    "variations": []
-  },
-  {
-    "id": 126121703,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Rory almost makes a hole in one with his _____ off the tee!",
-    "translation": "Sopa, putter",
-    "context": "Golf sporunda topu deliğe yuvarlamak için kullanılan o özel sopaya 'putter' denir. Spora ilgi duymasan bile şaşırtıcı bir vuruş anında bu terimi duymak çok eğlencelidir.",
-    "options": [
-      "putter",
-      "ball",
-      "tee",
-      "hole"
-    ],
-    "correctAnswer": "putter",
-    "category": "CASUAL",
-    "variations": [
-      "He hit the ball with his putter.",
-      "She lost her favorite golf putter."
-    ]
-  },
-  {
-    "id": 126121704,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "phrase": "Güncel bir haberde geçen 'Deepfake' kelimesi tam olarak neyi ifade eder?",
-    "translation": "Yapay zeka ile üretilmiş sahte video ve görseller",
-    "context": "Günümüzde internette gördüğün her şeye inanmaman gerektiğini anlatan en popüler teknoloji terimidir. Yapay zekanın çıkardığı bu çılgınlığı kaçırmamak lazım!",
-    "options": [
-      "Yapay zeka ile üretilmiş sahte video ve görseller",
-      "Derin deniz dalgıçlığı terimi",
-      "Eski bir bilgisayar oyunu",
-      "Güvenli internet protokolü"
-    ],
-    "correctAnswer": "Yapay zeka ile üretilmiş sahte video ve görseller",
-    "category": "MIXED/GENERAL",
-    "variations": []
-  },
-  {
-    "id": 126121705,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "India and EU signed the mother of all _____ after trade changes.",
-    "translation": "Anlaşmalar, ticaret",
-    "context": "Bir şeyin boyutunu abartmak ve en büyüğü olduğunu vurgulamak için 'mother of all' kalıbı kullanılır. 'Mother of all deals' dersen devasa bir anlaşmadan bahsediyorsun demektir.",
-    "options": [
-      "deals",
-      "storms",
-      "parties",
-      "mistakes"
-    ],
-    "correctAnswer": "deals",
-    "category": "BUSINESS",
-    "variations": [
-      "They signed the mother of all deals yesterday.",
-      "This contract is the mother of all deals."
-    ]
-  },
-  {
-    "id": 126121706,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Spor haberlerinde sıkça geçen 'hit rock bottom' deyimi ne anlama gelir?",
-    "translation": "En dip noktayı görmek, dibe vurmak",
-    "context": "Sporcuların kötü sezondan sonra formunu bulmasını anlatırken kullanılır. Günlük hayatta işler sarpa sardığında 'I hit rock bottom' diyerek dramatik bir giriş yapabilirsin.",
-    "options": [
-      "En dip noktayı görmek, dibe vurmak",
-      "Kaya tırmanışı yapmak",
-      "Zirveye ulaşmak",
-      "Derin bir kuyu kazmak"
-    ],
-    "correctAnswer": "En dip noktayı görmek, dibe vurmak",
-    "category": "CASUAL",
-    "variations": []
-  },
-  {
-    "id": 126121707,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Meta released a new AI tool, so brace for holiday AI _____.",
-    "translation": "Düşük kaliteli yapay zeka içerikleri",
-    "context": "İnterneti dolduran kalitesiz ve yapay zeka ürünü garip görsellere yabancı internet kültürü 'AI slop' adını taktı. Sosyal medyada bolca göreceğin bu terimi cebine at!",
-    "options": [
-      "slop",
-      "speed",
-      "sleep",
-      "storm"
-    ],
-    "correctAnswer": "slop",
-    "category": "MIXED/GENERAL",
-    "variations": [
-      "Social media is full of holiday AI slop.",
-      "Nobody wants to see more AI slop online."
-    ]
-  },
-  {
-    "id": 126121708,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Zelenskyy, barış anlaşması hakkındaki Trump'ın sözlerini nasıl nitelendirdi?",
-    "translation": "Saçmalık",
-    "context": "Siyasi tartışmalarda ve günlük hayatta mantıksız gelen iddialara karşı 'It is nonsense' diyerek tepki gösterebilirsin. Sokakta kendini ifade ederken oldukça işine yarar.",
-    "options": [
-      "Saçmalık",
-      "Harika bir fikir",
-      "Gizli plan",
-      "Büyük başarı"
-    ],
-    "correctAnswer": "Saçmalık",
-    "category": "TRAVEL",
-    "variations": []
-  },
-  {
-    "id": 126121709,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Sara Duterte was _____ as Philippines Vice-President.",
-    "translation": "Görevden uzaklaştırılan, koltuğundan edilen",
-    "context": "Siyasi figürlerin ani bir hareketle görevden alınması durumunda 'oust' fiili haber dilinde patlar. Büyük çaplı güç değişimlerini takip ederken bu kelimeyi hemen fark edersin.",
-    "options": [
-      "ousted",
-      "boosted",
-      "trusted",
-      "roasted"
-    ],
-    "correctAnswer": "ousted",
-    "category": "BUSINESS",
-    "variations": [
-      "The corrupt leader was ousted last night.",
-      "She was unexpectedly ousted from power."
-    ]
-  },
-  {
-    "id": 126121710,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Yapay zeka şirketlerinin rekabet uğruna güvenlik kurallarını esnetmesi haberi için kullanılan ifade hangisidir?",
-    "translation": "Güvenlik standartlarını esnetmek / bükmek",
-    "context": "Kuralların katı bir şekilde uygulanmayıp esnetildiğini anlatmak için 'bend standards' kalıbı kullanılır. Kurumsal dünyada işlerin nasıl döndüğünü özetleyen harika bir deyimdir.",
-    "options": [
-      "Güvenlik standartlarını esnetmek / bükmek",
-      "Standartları tamamen yok etmek",
-      "Güvenlik testlerini geçmek",
-      "Yeni kurallar inşa etmek"
-    ],
-    "correctAnswer": "Güvenlik standartlarını esnetmek / bükmek",
-    "category": "MIXED/GENERAL",
-    "variations": []
-  },
-  {
-    "id": 126121711,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Trump decided to _____ the Epstein files bill minutes before the deadline.",
-    "translation": "Veto etmek, resmi olarak reddetmek",
-    "context": "Siyasette bir yasa tasarısını veya kararı tek kalemde reddetmek için 'veto' kelimesi fiil olarak kullanılır. Siyaset ve dünya gündemi haberlerinde sürekli karşına çıkar.",
-    "options": [
-      "veto",
-      "promote",
-      "accept",
-      "launch"
-    ],
-    "correctAnswer": "veto",
+    "correctAnswer": "flood",
     "category": "TRAVEL",
     "variations": [
-      "The president will veto the new law.",
-      "She decided to veto the proposal."
+      "Heavy rains can cause a sudden flood.",
+      "The street became a river after the flood."
     ]
   },
   {
-    "id": 126121712,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Wright'ın Dünya Şampiyonasında rakiplerine karşı tutumu neyi hedefliyor?",
-    "translation": "Şüphe edenleri yanıltmak, haksız çıkarmak",
-    "context": "Sana inanmayan insanlara karşı başarı kazanıp kapak takmak istiyorsan 'prove doubters wrong' kalıbını hayat felsefesi yapabilirsin!",
+    "id": 126121902,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "We are ready to _____ a new business deal right now.",
+    "translation": "Şu anda yeni bir iş anlaşması müzakere etmeye hazırız.",
+    "context": "İş dünyasında veya markette fiyat indirimi yaparken negotiate kelimesi hayat kurtarır. Pazarlık yapmanın en kibar yoludur!",
     "options": [
-      "Şüphe edenleri yanıltmak, haksız çıkarmak",
-      "Rakiplerine şans tanımak",
-      "Şüphecileri kendine hayran bırakmak",
-      "Turnuvadan çekilmek"
+      "negotiate",
+      "strike",
+      "deport",
+      "cancel"
     ],
-    "correctAnswer": "Şüphe edenleri yanıltmak, haksız çıkarmak",
+    "correctAnswer": "negotiate",
+    "category": "BUSINESS",
+    "variations": [
+      "I want to negotiate the price.",
+      "They refused to negotiate further."
+    ]
+  },
+  {
+    "id": 126121903,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "Look at the night sky to see the bright _____.",
+    "translation": "Parlak meteor yağmurunu görmek için gece gökyüzüne bak.",
+    "context": "Uzay haberlerinden ilham aldık! Gökyüzünde kayan bir yıldız gördüğünde dostlarına meteor diyerek havalı bir giriş yapabilirsin.",
+    "options": [
+      "meteor",
+      "mudslide",
+      "ceof",
+      "wolf"
+    ],
+    "correctAnswer": "meteor",
     "category": "CASUAL",
-    "variations": []
+    "variations": [
+      "A bright meteor lit up the sky.",
+      "We watched the meteor shower together."
+    ]
+  },
+  {
+    "id": 126121904,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "Australia and New Zealand played a historic cricket _____.",
+    "translation": "Avustralya ve Yeni Zelanda tarihi bir kriket maçı oynadı.",
+    "context": "Spor karşılaşmalarında test veya maç anlamında kullanılır. Sosyal medyada takımların mücadelesini anlatırken favori kelimendir.",
+    "options": [
+      "test",
+      "cefo",
+      "wipe",
+      "return"
+    ],
+    "correctAnswer": "test",
+    "category": "MIXED",
+    "variations": [
+      "The second test was very exciting.",
+      "England won the cricket test."
+    ]
+  },
+  {
+    "id": 126121905,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The Chinese premiere of the sci-fi movie was _____.",
+    "translation": "Bilim kurgu filminin Çin'deki galası iptal edildi.",
+    "context": "Planlanan bir etkinlik veya uçuş son anda iptal edildiğinde cancelled kelimesini basar geçersin. Günlük hayatta vazgeçilen planlar için vazgeçilmezdir.",
+    "options": [
+      "cancelled",
+      "striking",
+      "negotiated",
+      "returning"
+    ],
+    "correctAnswer": "cancelled",
+    "category": "TRAVEL",
+    "variations": [
+      "My flight was suddenly cancelled.",
+      "The concert got cancelled due to rain."
+    ]
+  },
+  {
+    "id": 126121906,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Cybersecurity leaders warn that digital systems are not _____.",
+    "translation": "Siber güvenlik liderleri dijital sistemlerin güvende olmadığını uyarıyor.",
+    "context": "Teknoloji dünyasında işler sarpa sardığında ve her şey yolunda görünmediğinde alright kelimesi rahatlatıcı bir hava katar.",
+    "options": [
+      "alright",
+      "dire",
+      "historic",
+      "ready"
+    ],
+    "correctAnswer": "alright",
+    "category": "BUSINESS",
+    "variations": [
+      "Everything will be alright soon.",
+      "The network security is not alright."
+    ]
+  },
+  {
+    "id": 126121907,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Scientists shared surprising facts about dire _____.",
+    "translation": "Bilim insanları korkunç kurtlar hakkında şaşırtıcı gerçekler paylaştı.",
+    "context": "Genetik projeler ve vahşi doğa haberlerinde geçen kurtlar! Gizemli ve vahşi doğa hikayeleri anlatırken diline dolanır.",
+    "options": [
+      "wolves",
+      "bridges",
+      "ceos",
+      "showers"
+    ],
+    "correctAnswer": "wolves",
+    "category": "CASUAL",
+    "variations": [
+      "Dire wolves lived thousands of years ago.",
+      "We saw wild wolves in the mountains."
+    ]
+  },
+  {
+    "id": 126121908,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The new law brings a complete ban on plastic wet _____.",
+    "translation": "Yeni yasa plastik ıslak mendillere tam bir yasak getiriyor.",
+    "context": "Çevre dostu haberlerden! Temizlik yaparken veya kafede ellerini silerken kullandığın mendiller için harika bir kelime.",
+    "options": [
+      "wipes",
+      "tests",
+      "floods",
+      "returns"
+    ],
+    "correctAnswer": "wipes",
+    "category": "MIXED",
+    "variations": [
+      "Always use eco-friendly wipes.",
+      "The ban on wet wipes started today."
+    ]
+  },
+  {
+    "id": 126121909,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Thousands of refugees could face imminent _____.",
+    "translation": "Binlerce mülteci yakın bir sınır dışı edilme tehlikesiyle karşı karşıya kalabilir.",
+    "context": "Dünya siyasetinde ve göçmen haberlerinde sıkça duyulan resmi bir terim. Hukuki metinlerde ve haber bültenlerinde mutlaka karşına çıkar.",
+    "options": [
+      "deportation",
+      "negotiation",
+      "security",
+      "premiere"
+    ],
+    "correctAnswer": "deportation",
+    "category": "TRAVEL",
+    "variations": [
+      "The country avoided strict deportation laws.",
+      "His deportation was announced yesterday."
+    ]
+  },
+  {
+    "id": 126121910,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Venture capital firms analyze portfolio _____ carefully.",
+    "translation": "Girişim sermayesi şirketleri portföy getirilerini dikkatle analiz eder.",
+    "context": "Finans ve borsa dünyasında yatırımların meyvesini toplarken returns kelimesi kullanılır. Zengin iş insanı havası katar!",
+    "options": [
+      "returns",
+      "strikes",
+      "cancels",
+      "wolves"
+    ],
+    "correctAnswer": "returns",
+    "category": "BUSINESS",
+    "variations": [
+      "High returns require careful risk analysis.",
+      "The fund posted strong quarterly returns."
+    ]
+  },
+  {
+    "id": 126121911,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Experts discussed the potential risks of an AI security _____.",
+    "translation": "Uzmanlar bir yapay zeka güvenlik kıyametinin potansiyel risklerini tartıştılar.",
+    "context": "Teknoloji dünyasında felaket senaryoları konuşulurken apocalypse kelimesi kullanılır. Bilim kurgu filmlerinden fırlamış gibidir!",
+    "options": [
+      "apocalypse",
+      "mudslide",
+      "meteor",
+      "bridge"
+    ],
+    "correctAnswer": "apocalypse",
+    "category": "CASUAL",
+    "variations": [
+      "People joke about a zombie apocalypse.",
+      "AI security apocalypse is a trending topic."
+    ]
+  },
+  {
+    "id": 126121912,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The military forces executed a sudden drone _____.",
+    "translation": "Askeri güçler ani bir dron saldırısı gerçekleştirdi.",
+    "context": "Savaş ve dış politika haberlerinin vazgeçilmez fiili/ismi. Hem işçi grevi hem de askeri darbe/saldırı anlamında ortalığı sallar.",
+    "options": [
+      "strike",
+      "wipe",
+      "test",
+      "flood"
+    ],
+    "correctAnswer": "strike",
+    "category": "MIXED",
+    "variations": [
+      "The bridge was damaged in the strike.",
+      "Workers announced a general strike today."
+    ]
   }
 ]
