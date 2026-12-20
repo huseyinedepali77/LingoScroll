@@ -1,242 +1,224 @@
 [
   {
-    "id": 126121901,
+    "id": 126122001,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The heavy rain caused a major _____ in the city center.",
-    "translation": "Şiddetli yağmur şehir merkezinde büyük bir sele neden oldu.",
-    "context": "Haberlerde geçen sel felaketlerinden esinlendik! Sokakta ani bir su baskını veya yağmur olduğunda flood kelimesini bolca duyarsın.",
+    "phrase": "The severe drought finally came to an _____ after twenty long years.",
+    "translation": "Sona ermek, bitmek",
+    "context": "Haberlerde uzun süren kuraklıkların bitişini duyururken sıkça kullanılır. Günlük hayatta ise bir toplantının veya dizinin bitişini coşkuyla duyururken birebir!",
     "options": [
-      "flood",
-      "bridge",
-      "prison",
-      "meteor"
+      "end",
+      "start",
+      "begin",
+      "open"
     ],
-    "correctAnswer": "flood",
+    "correctAnswer": "end",
     "category": "TRAVEL",
     "variations": [
-      "Heavy rains can cause a sudden flood.",
-      "The street became a river after the flood."
+      "The heavy rain brought the long drought to an end.",
+      "Our summer holiday unfortunately had to come to an end."
     ]
   },
   {
-    "id": 126121902,
+    "id": 126122002,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "BEGINNER",
+    "phrase": "Serbest bir seyahat veya günlük plan yaparken hava durumunun yağmurlu veya güneşli olacağını öğrenmek için hangi kelimeyi kullanırsınız?",
+    "translation": "Hava durumu, kuraklık veya yağış",
+    "context": "Seyahat planı yaparken meteoroloji raporlarına bakmak şarttır. Tatil çantanızı hazırlarken kuraklık veya sel gibi durumlara karşı bu kelimeleri bilmek hayat kurtarır!",
+    "options": [
+      "drought",
+      "ticket",
+      "hotel",
+      "luggage"
+    ],
+    "correctAnswer": "drought",
+    "category": "BUSINESS",
+    "variations": []
+  },
+  {
+    "id": 126122003,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "We are ready to _____ a new business deal right now.",
-    "translation": "Şu anda yeni bir iş anlaşması müzakere etmeye hazırız.",
-    "context": "İş dünyasında veya markette fiyat indirimi yaparken negotiate kelimesi hayat kurtarır. Pazarlık yapmanın en kibar yoludur!",
+    "phrase": "Fans cheered loudly when their favorite team won the _____.",
+    "translation": "Şampiyonluk unvanı, maç",
+    "context": "Spor barlarında veya maç sonu kutlamalarında en çok duyduğun kelimelerdendir. Şampiyonluk unvanını korumak veya kazanmak için sokakta heyecanla kullanılır!",
     "options": [
-      "negotiate",
-      "strike",
-      "deport",
-      "cancel"
+      "title",
+      "table",
+      "chair",
+      "wall"
     ],
-    "correctAnswer": "negotiate",
+    "correctAnswer": "title",
+    "category": "CASUAL",
+    "variations": [
+      "The boxer successfully defended his world title.",
+      "She won the championship title after an amazing match."
+    ]
+  },
+  {
+    "id": 126122004,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "BEGINNER",
+    "phrase": "Bir restoranda veya kafede sipariş verirken garsona hesap yerine ne istersiniz?",
+    "translation": "Hesap, fiş",
+    "context": "Seyahat ederken en çok işine yarayacak pratik kelimelerden biridir. Yurt dışında yemek yedikten sonra bu kelimeyi kullanarak kolayca hesabı isteyebilirsin.",
+    "options": [
+      "bill",
+      "ball",
+      "bell",
+      "bull"
+    ],
+    "correctAnswer": "bill",
+    "category": "MIXED",
+    "variations": []
+  },
+  {
+    "id": 126122005,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The government announced that they will not _____ to any violent protests.",
+    "translation": "Teslim olmak",
+    "context": "Politikacıların basın açıklamalarında ve kriz yönetiminde sıkça geçen iddialı bir ifadedir. Günlük hayatta ise asla pes etmemek ve boyun eğmemek anlamında kullanılır!",
+    "options": [
+      "surrender",
+      "escape",
+      "travel",
+      "wander"
+    ],
+    "correctAnswer": "surrender",
     "category": "BUSINESS",
     "variations": [
-      "I want to negotiate the price.",
-      "They refused to negotiate further."
+      "The team refused to surrender despite losing the game.",
+      "Never surrender your dreams to temporary obstacles."
     ]
   },
   {
-    "id": 126121903,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Look at the night sky to see the bright _____.",
-    "translation": "Parlak meteor yağmurunu görmek için gece gökyüzüne bak.",
-    "context": "Uzay haberlerinden ilham aldık! Gökyüzünde kayan bir yıldız gördüğünde dostlarına meteor diyerek havalı bir giriş yapabilirsin.",
+    "id": 126122006,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Havalimanında veya otelde işlemler sırasında görevli size pasaportunuzu sorduğunda hangi terim güvenli geçişi ifade eder?",
+    "translation": "Uluslararası yardım veya destek",
+    "context": "Uluslararası krizlerde devletlerin dışişleri bakanlıklarının en çok dillendirdiği resmi ifadedir. Seyahatlerde acil bir durumla karşılaştığında konsolosluktan talep edeceğin destektir.",
     "options": [
-      "meteor",
+      "international help",
+      "local traffic",
+      "fast food",
+      "free parking"
+    ],
+    "correctAnswer": "international help",
+    "category": "TRAVEL",
+    "variations": []
+  },
+  {
+    "id": 126122007,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The latest wave of _____ attacks targeted several government databases.",
+    "translation": "Siber saldırı",
+    "context": "Teknoloji dünyasının korkulu rüyası! Şirketlerin sunucuları hacklendiğinde veya kişisel veriler sızdırıldığında haber başlıklarından düşmeyen modern çağ terimidir.",
+    "options": [
+      "cyber",
+      "water",
+      "paper",
+      "silver"
+    ],
+    "correctAnswer": "cyber",
+    "category": "CASUAL",
+    "variations": [
+      "Companies must protect their systems against cyber threats.",
+      "He works as an expert in cyber security."
+    ]
+  },
+  {
+    "id": 126122008,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Bir teknoloji konferansında yapay zeka sistemlerinin insanları şaşkınlık içinde bıraktığını ifade etmek için hangi kelime kullanılır?",
+    "translation": "Kafası karışmış ve hayal kırıklığına uğramış",
+    "context": "Yeni bir teknolojik arayüze alışmaya çalışırken ya da hava trafik kontrol sistemleri hata verdiğinde teknisyenlerin hissettiği o klasik duygu durumudur.",
+    "options": [
+      "confused and frustrated",
+      "happy and relaxed",
+      "bored and sleepy",
+      "calm and peaceful"
+    ],
+    "correctAnswer": "confused and frustrated",
+    "category": "MIXED",
+    "variations": []
+  },
+  {
+    "id": 126122009,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Rival companies often try to _____ their competitors by launching aggressive pricing.",
+    "translation": "Rakibini baltalamak, etkisiz hale getirmek",
+    "context": "Yapay zeka devlerinin pazar savaşlarında kapalı kapılar ardında birbirlerinin önünü kesme hamlelerini anlatırken gazetecilerin favori fiilidir!",
+    "options": [
+      "kneecap",
+      "elevate",
+      "support",
+      "welcome"
+    ],
+    "correctAnswer": "kneecap",
+    "category": "BUSINESS",
+    "variations": [
+      "The new regulation was designed to kneecap monopoly firms.",
+      "They tried to kneecap our startup project with fake news."
+    ]
+  },
+  {
+    "id": 126122010,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Bir siyasetçinin konferans sırasında arkadan bağırarak laf atan kişilere verdiği tepkiyi anlatan en uygun ifade hangisidir?",
+    "translation": "Laf atanları susturmak, tepki göstermek",
+    "context": "Siyasi mitinglerde veya canlı yayın tartışmalarında muhaliflerin protestolarına karşı sahnedekilerin gösterdiği anlık ve keskin reaksiyonlar için kullanılır.",
+    "options": [
+      "calling out hecklers",
+      "welcoming guests",
+      "ordering coffee",
+      "booking tickets"
+    ],
+    "correctAnswer": "calling out hecklers",
+    "category": "CASUAL",
+    "variations": []
+  },
+  {
+    "id": 126122011,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Heavy rains triggered a massive _____ in the mountains, blocking all roads.",
+    "translation": "Çamur kayması, heyelan",
+    "context": "Doğa olayları haberlerinde en korkutucu kelimelerden biridir. Dağlık bölgelerde seyahat ederken aşırı yağışlar sonucu yolların kapanmasına yol açan felakettir.",
+    "options": [
       "mudslide",
-      "ceof",
-      "wolf"
+      "sunshine",
+      "breeze",
+      "rainbow"
     ],
-    "correctAnswer": "meteor",
-    "category": "CASUAL",
-    "variations": [
-      "A bright meteor lit up the sky.",
-      "We watched the meteor shower together."
-    ]
-  },
-  {
-    "id": 126121904,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Australia and New Zealand played a historic cricket _____.",
-    "translation": "Avustralya ve Yeni Zelanda tarihi bir kriket maçı oynadı.",
-    "context": "Spor karşılaşmalarında test veya maç anlamında kullanılır. Sosyal medyada takımların mücadelesini anlatırken favori kelimendir.",
-    "options": [
-      "test",
-      "cefo",
-      "wipe",
-      "return"
-    ],
-    "correctAnswer": "test",
-    "category": "MIXED",
-    "variations": [
-      "The second test was very exciting.",
-      "England won the cricket test."
-    ]
-  },
-  {
-    "id": 126121905,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The Chinese premiere of the sci-fi movie was _____.",
-    "translation": "Bilim kurgu filminin Çin'deki galası iptal edildi.",
-    "context": "Planlanan bir etkinlik veya uçuş son anda iptal edildiğinde cancelled kelimesini basar geçersin. Günlük hayatta vazgeçilen planlar için vazgeçilmezdir.",
-    "options": [
-      "cancelled",
-      "striking",
-      "negotiated",
-      "returning"
-    ],
-    "correctAnswer": "cancelled",
+    "correctAnswer": "mudslide",
     "category": "TRAVEL",
     "variations": [
-      "My flight was suddenly cancelled.",
-      "The concert got cancelled due to rain."
+      "Rescue teams searched for survivors after the deadly mudslide.",
+      "The recent mudslide destroyed several mountain villages."
     ]
   },
   {
-    "id": 126121906,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Cybersecurity leaders warn that digital systems are not _____.",
-    "translation": "Siber güvenlik liderleri dijital sistemlerin güvende olmadığını uyarıyor.",
-    "context": "Teknoloji dünyasında işler sarpa sardığında ve her şey yolunda görünmediğinde alright kelimesi rahatlatıcı bir hava katar.",
+    "id": 126122012,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Teknoloji dünyasında e-okuyucu cihazların tamamen dikkat dağıtıcı unsurlardan arındırılmış olmadığını belirtmek için hangi deyim kullanılır?",
+    "translation": "Gerçek anlamda dikkat dağıtıcı unsurlardan uzak",
+    "context": "Bildirimlerden kaçıp sadece kitap okumak isteyen teknoloji meraklılarının cihaz incelemelerinde aradığı en önemli kriterdir.",
     "options": [
-      "alright",
-      "dire",
-      "historic",
-      "ready"
+      "truly distraction-free",
+      "totally noisy",
+      "completely broken",
+      "heavily discounted"
     ],
-    "correctAnswer": "alright",
-    "category": "BUSINESS",
-    "variations": [
-      "Everything will be alright soon.",
-      "The network security is not alright."
-    ]
-  },
-  {
-    "id": 126121907,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Scientists shared surprising facts about dire _____.",
-    "translation": "Bilim insanları korkunç kurtlar hakkında şaşırtıcı gerçekler paylaştı.",
-    "context": "Genetik projeler ve vahşi doğa haberlerinde geçen kurtlar! Gizemli ve vahşi doğa hikayeleri anlatırken diline dolanır.",
-    "options": [
-      "wolves",
-      "bridges",
-      "ceos",
-      "showers"
-    ],
-    "correctAnswer": "wolves",
-    "category": "CASUAL",
-    "variations": [
-      "Dire wolves lived thousands of years ago.",
-      "We saw wild wolves in the mountains."
-    ]
-  },
-  {
-    "id": 126121908,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The new law brings a complete ban on plastic wet _____.",
-    "translation": "Yeni yasa plastik ıslak mendillere tam bir yasak getiriyor.",
-    "context": "Çevre dostu haberlerden! Temizlik yaparken veya kafede ellerini silerken kullandığın mendiller için harika bir kelime.",
-    "options": [
-      "wipes",
-      "tests",
-      "floods",
-      "returns"
-    ],
-    "correctAnswer": "wipes",
+    "correctAnswer": "truly distraction-free",
     "category": "MIXED",
-    "variations": [
-      "Always use eco-friendly wipes.",
-      "The ban on wet wipes started today."
-    ]
-  },
-  {
-    "id": 126121909,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Thousands of refugees could face imminent _____.",
-    "translation": "Binlerce mülteci yakın bir sınır dışı edilme tehlikesiyle karşı karşıya kalabilir.",
-    "context": "Dünya siyasetinde ve göçmen haberlerinde sıkça duyulan resmi bir terim. Hukuki metinlerde ve haber bültenlerinde mutlaka karşına çıkar.",
-    "options": [
-      "deportation",
-      "negotiation",
-      "security",
-      "premiere"
-    ],
-    "correctAnswer": "deportation",
-    "category": "TRAVEL",
-    "variations": [
-      "The country avoided strict deportation laws.",
-      "His deportation was announced yesterday."
-    ]
-  },
-  {
-    "id": 126121910,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Venture capital firms analyze portfolio _____ carefully.",
-    "translation": "Girişim sermayesi şirketleri portföy getirilerini dikkatle analiz eder.",
-    "context": "Finans ve borsa dünyasında yatırımların meyvesini toplarken returns kelimesi kullanılır. Zengin iş insanı havası katar!",
-    "options": [
-      "returns",
-      "strikes",
-      "cancels",
-      "wolves"
-    ],
-    "correctAnswer": "returns",
-    "category": "BUSINESS",
-    "variations": [
-      "High returns require careful risk analysis.",
-      "The fund posted strong quarterly returns."
-    ]
-  },
-  {
-    "id": 126121911,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Experts discussed the potential risks of an AI security _____.",
-    "translation": "Uzmanlar bir yapay zeka güvenlik kıyametinin potansiyel risklerini tartıştılar.",
-    "context": "Teknoloji dünyasında felaket senaryoları konuşulurken apocalypse kelimesi kullanılır. Bilim kurgu filmlerinden fırlamış gibidir!",
-    "options": [
-      "apocalypse",
-      "mudslide",
-      "meteor",
-      "bridge"
-    ],
-    "correctAnswer": "apocalypse",
-    "category": "CASUAL",
-    "variations": [
-      "People joke about a zombie apocalypse.",
-      "AI security apocalypse is a trending topic."
-    ]
-  },
-  {
-    "id": 126121912,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "The military forces executed a sudden drone _____.",
-    "translation": "Askeri güçler ani bir dron saldırısı gerçekleştirdi.",
-    "context": "Savaş ve dış politika haberlerinin vazgeçilmez fiili/ismi. Hem işçi grevi hem de askeri darbe/saldırı anlamında ortalığı sallar.",
-    "options": [
-      "strike",
-      "wipe",
-      "test",
-      "flood"
-    ],
-    "correctAnswer": "strike",
-    "category": "MIXED",
-    "variations": [
-      "The bridge was damaged in the strike.",
-      "Workers announced a general strike today."
-    ]
+    "variations": []
   }
 ]
