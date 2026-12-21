@@ -1,224 +1,242 @@
 [
   {
-    "id": 126122001,
+    "id": 126122101,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The severe drought finally came to an _____ after twenty long years.",
-    "translation": "Sona ermek, bitmek",
-    "context": "Haberlerde uzun süren kuraklıkların bitişini duyururken sıkça kullanılır. Günlük hayatta ise bir toplantının veya dizinin bitişini coşkuyla duyururken birebir!",
+    "phrase": "The flight was delayed because of a massive _____ in the US.",
+    "translation": "Fırtına, kasırga",
+    "context": "Havaalanında uçuşun ertelendiğini duyduğunda bu kelimeyi mutlaka duyarsın! Seyahat ederken 'fırtına' yüzünden planların suya düşerse şaşırma.",
     "options": [
-      "end",
-      "start",
-      "begin",
-      "open"
+      "storm",
+      "chip",
+      "song",
+      "tooth"
     ],
-    "correctAnswer": "end",
+    "correctAnswer": "storm",
     "category": "TRAVEL",
     "variations": [
-      "The heavy rain brought the long drought to an end.",
-      "Our summer holiday unfortunately had to come to an end."
+      "A big storm is coming tonight.",
+      "The storm stopped our travel."
     ]
   },
   {
-    "id": 126122002,
-    "type": "QUIZ_MULTIPLE_CHOICE",
+    "id": 126122102,
+    "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Serbest bir seyahat veya günlük plan yaparken hava durumunun yağmurlu veya güneşli olacağını öğrenmek için hangi kelimeyi kullanırsınız?",
-    "translation": "Hava durumu, kuraklık veya yağış",
-    "context": "Seyahat planı yaparken meteoroloji raporlarına bakmak şarttır. Tatil çantanızı hazırlarken kuraklık veya sel gibi durumlara karşı bu kelimeleri bilmek hayat kurtarır!",
+    "phrase": "Tech companies are launching new _____ to boost sales.",
+    "translation": "İş dünyasında teknolojik çip veya mikroçip ihracatı",
+    "context": "Teknoloji devi şirketlerin başını döndüren 'chip' (çip) krizleri tam bir iş dünyası (business) meselesidir. Ofiste veya borsa haberlerinde sürekli karşına çıkar!",
+    "options": [
+      "chip",
+      "song",
+      "bridge",
+      "tooth"
+    ],
+    "correctAnswer": "chip",
+    "category": "BUSINESS",
+    "variations": [
+      "New chip exports started today.",
+      "The factory produces a new chip."
+    ]
+  },
+  {
+    "id": 126122103,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "I love listening to music on an old internet _____.",
+    "translation": "İnternet radyosu",
+    "context": "Günlük hayatta nostalji yaparken ya da evde temizlik yaparken internet radyosu açmak gibisi yoktur. Tam bir 'casual' (günlük yaşam) favorisidir!",
+    "options": [
+      "radio",
+      "bridge",
+      "storm",
+      "chip"
+    ],
+    "correctAnswer": "radio",
+    "category": "CASUAL",
+    "variations": [
+      "Turn on the radio please.",
+      "This internet radio sounds great."
+    ]
+  },
+  {
+    "id": 126122104,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "The angry player lost his front _____ in the game.",
+    "translation": "Ön diş",
+    "context": "Sokakta veya spor maçlarında sert bir mücadele sonrası dişini kaybeden birini görürsen sakın gülme, adamcağız Noel için sadece dişini istiyor!",
+    "options": [
+      "tooth",
+      "song",
+      "storm",
+      "radio"
+    ],
+    "correctAnswer": "tooth",
+    "category": "MIXED",
+    "variations": [
+      "He broke his tooth during the match.",
+      "Show me your tooth."
+    ]
+  },
+  {
+    "id": 126122105,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "We need to book a hotel before the Christmas travel _____ begins.",
+    "translation": "Aksama, kesinti, seyahat karmaşası",
+    "context": "Tatil sezonunda yola çıkarken fırtınanın getirdiği seyahat aksaklıkları tam bir kabustur. Seyahat planı yaparken bu kelimeyi daima akılda tutmalısın.",
+    "options": [
+      "disruption",
+      "export",
+      "bridge",
+      "drought"
+    ],
+    "correctAnswer": "disruption",
+    "category": "TRAVEL",
+    "variations": [
+      "The storm caused major traffic disruption.",
+      "Expect a travel disruption on Friday."
+    ]
+  },
+  {
+    "id": 126122106,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The government announced new _____ controls on technology.",
+    "translation": "İhracat, dış satım",
+    "context": "Ticaret odalarında ve küresel pazarlarda en çok konuşulan konulardan biri de ihracat yasaklarıdır. Şirketler arası krizlerde sıkça kullanılır.",
+    "options": [
+      "export",
+      "drought",
+      "bridge",
+      "disruption"
+    ],
+    "correctAnswer": "export",
+    "category": "BUSINESS",
+    "variations": [
+      "They banned the export of AI chips.",
+      "Export numbers are growing fast."
+    ]
+  },
+  {
+    "id": 126122107,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "In India, people use dating apps less than astrology apps for _____ guidance.",
+    "translation": "Aşk, flört, romantik ilişki",
+    "context": "İnternette flört uygulamaları yerine yıldız falı uygulamalarının popüler olması tam günümüzün viral ve eğlenceli bir konusudur!",
+    "options": [
+      "dating",
+      "drought",
+      "bridge",
+      "disruption"
+    ],
+    "correctAnswer": "dating",
+    "category": "CASUAL",
+    "variations": [
+      "He hates using dating apps.",
+      "Dating culture is changing fast."
+    ]
+  },
+  {
+    "id": 126122108,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Wales finally saw the end of its longest _____ in twenty years.",
+    "translation": "Kuraklık",
+    "context": "Doğa olaylarından bahsederken aylarca yağmur yağmaması durumunu anlatmak için bu kelimeye başvurulur. Bilim ve çevre haberlerinin vazgeçilmezidir.",
     "options": [
       "drought",
-      "ticket",
-      "hotel",
-      "luggage"
+      "export",
+      "disruption",
+      "dating"
     ],
     "correctAnswer": "drought",
-    "category": "BUSINESS",
-    "variations": []
-  },
-  {
-    "id": 126122003,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Fans cheered loudly when their favorite team won the _____.",
-    "translation": "Şampiyonluk unvanı, maç",
-    "context": "Spor barlarında veya maç sonu kutlamalarında en çok duyduğun kelimelerdendir. Şampiyonluk unvanını korumak veya kazanmak için sokakta heyecanla kullanılır!",
-    "options": [
-      "title",
-      "table",
-      "chair",
-      "wall"
-    ],
-    "correctAnswer": "title",
-    "category": "CASUAL",
-    "variations": [
-      "The boxer successfully defended his world title.",
-      "She won the championship title after an amazing match."
-    ]
-  },
-  {
-    "id": 126122004,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "phrase": "Bir restoranda veya kafede sipariş verirken garsona hesap yerine ne istersiniz?",
-    "translation": "Hesap, fiş",
-    "context": "Seyahat ederken en çok işine yarayacak pratik kelimelerden biridir. Yurt dışında yemek yedikten sonra bu kelimeyi kullanarak kolayca hesabı isteyebilirsin.",
-    "options": [
-      "bill",
-      "ball",
-      "bell",
-      "bull"
-    ],
-    "correctAnswer": "bill",
     "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126122005,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The government announced that they will not _____ to any violent protests.",
-    "translation": "Teslim olmak",
-    "context": "Politikacıların basın açıklamalarında ve kriz yönetiminde sıkça geçen iddialı bir ifadedir. Günlük hayatta ise asla pes etmemek ve boyun eğmemek anlamında kullanılır!",
-    "options": [
-      "surrender",
-      "escape",
-      "travel",
-      "wander"
-    ],
-    "correctAnswer": "surrender",
-    "category": "BUSINESS",
     "variations": [
-      "The team refused to surrender despite losing the game.",
-      "Never surrender your dreams to temporary obstacles."
+      "The drought ruined all the farms.",
+      "We survived a very long drought."
     ]
   },
   {
-    "id": 126122006,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Havalimanında veya otelde işlemler sırasında görevli size pasaportunuzu sorduğunda hangi terim güvenli geçişi ifade eder?",
-    "translation": "Uluslararası yardım veya destek",
-    "context": "Uluslararası krizlerde devletlerin dışişleri bakanlıklarının en çok dillendirdiği resmi ifadedir. Seyahatlerde acil bir durumla karşılaştığında konsolosluktan talep edeceğin destektir.",
-    "options": [
-      "international help",
-      "local traffic",
-      "fast food",
-      "free parking"
-    ],
-    "correctAnswer": "international help",
-    "category": "TRAVEL",
-    "variations": []
-  },
-  {
-    "id": 126122007,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The latest wave of _____ attacks targeted several government databases.",
-    "translation": "Siber saldırı",
-    "context": "Teknoloji dünyasının korkulu rüyası! Şirketlerin sunucuları hacklendiğinde veya kişisel veriler sızdırıldığında haber başlıklarından düşmeyen modern çağ terimidir.",
-    "options": [
-      "cyber",
-      "water",
-      "paper",
-      "silver"
-    ],
-    "correctAnswer": "cyber",
-    "category": "CASUAL",
-    "variations": [
-      "Companies must protect their systems against cyber threats.",
-      "He works as an expert in cyber security."
-    ]
-  },
-  {
-    "id": 126122008,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Bir teknoloji konferansında yapay zeka sistemlerinin insanları şaşkınlık içinde bıraktığını ifade etmek için hangi kelime kullanılır?",
-    "translation": "Kafası karışmış ve hayal kırıklığına uğramış",
-    "context": "Yeni bir teknolojik arayüze alışmaya çalışırken ya da hava trafik kontrol sistemleri hata verdiğinde teknisyenlerin hissettiği o klasik duygu durumudur.",
-    "options": [
-      "confused and frustrated",
-      "happy and relaxed",
-      "bored and sleepy",
-      "calm and peaceful"
-    ],
-    "correctAnswer": "confused and frustrated",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126122009,
+    "id": 126122109,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Rival companies often try to _____ their competitors by launching aggressive pricing.",
-    "translation": "Rakibini baltalamak, etkisiz hale getirmek",
-    "context": "Yapay zeka devlerinin pazar savaşlarında kapalı kapılar ardında birbirlerinin önünü kesme hamlelerini anlatırken gazetecilerin favori fiilidir!",
+    "phrase": "European investigators are working to find the cause of the deadly _____ in Serbia.",
+    "translation": "Patlama",
+    "context": "Uluslararası haber ajanslarında acil son dakika koduyla geçen olaylarda patlama haberlerini okurken bu kelimeyle sıkça karşılaşacaksın.",
     "options": [
-      "kneecap",
-      "elevate",
-      "support",
-      "welcome"
+      "explosion",
+      "export",
+      "disruption",
+      "drought"
     ],
-    "correctAnswer": "kneecap",
-    "category": "BUSINESS",
-    "variations": [
-      "The new regulation was designed to kneecap monopoly firms.",
-      "They tried to kneecap our startup project with fake news."
-    ]
-  },
-  {
-    "id": 126122010,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Bir siyasetçinin konferans sırasında arkadan bağırarak laf atan kişilere verdiği tepkiyi anlatan en uygun ifade hangisidir?",
-    "translation": "Laf atanları susturmak, tepki göstermek",
-    "context": "Siyasi mitinglerde veya canlı yayın tartışmalarında muhaliflerin protestolarına karşı sahnedekilerin gösterdiği anlık ve keskin reaksiyonlar için kullanılır.",
-    "options": [
-      "calling out hecklers",
-      "welcoming guests",
-      "ordering coffee",
-      "booking tickets"
-    ],
-    "correctAnswer": "calling out hecklers",
-    "category": "CASUAL",
-    "variations": []
-  },
-  {
-    "id": 126122011,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Heavy rains triggered a massive _____ in the mountains, blocking all roads.",
-    "translation": "Çamur kayması, heyelan",
-    "context": "Doğa olayları haberlerinde en korkutucu kelimelerden biridir. Dağlık bölgelerde seyahat ederken aşırı yağışlar sonucu yolların kapanmasına yol açan felakettir.",
-    "options": [
-      "mudslide",
-      "sunshine",
-      "breeze",
-      "rainbow"
-    ],
-    "correctAnswer": "mudslide",
+    "correctAnswer": "explosion",
     "category": "TRAVEL",
     "variations": [
-      "Rescue teams searched for survivors after the deadly mudslide.",
-      "The recent mudslide destroyed several mountain villages."
+      "The explosion halted the train lines.",
+      "Investigating the cause of the explosion."
     ]
   },
   {
-    "id": 126122012,
-    "type": "QUIZ_MULTIPLE_CHOICE",
+    "id": 126122110,
+    "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Teknoloji dünyasında e-okuyucu cihazların tamamen dikkat dağıtıcı unsurlardan arındırılmış olmadığını belirtmek için hangi deyim kullanılır?",
-    "translation": "Gerçek anlamda dikkat dağıtıcı unsurlardan uzak",
-    "context": "Bildirimlerden kaçıp sadece kitap okumak isteyen teknoloji meraklılarının cihaz incelemelerinde aradığı en önemli kriterdir.",
+    "phrase": "China threatened strict _____ against foreign laws restricting AI chips.",
+    "translation": "Önlemler, tedbirler",
+    "context": "Devletler arası ekonomik savaşlarda ve iş dünyası pazarlıklarında yaptırımlar ve karşı önlemler (measures) büyük yankı uyandırır.",
     "options": [
-      "truly distraction-free",
-      "totally noisy",
-      "completely broken",
-      "heavily discounted"
+      "measures",
+      "explosions",
+      "droughts",
+      "disruptions"
     ],
-    "correctAnswer": "truly distraction-free",
+    "correctAnswer": "measures",
+    "category": "BUSINESS",
+    "variations": [
+      "We must take strict safety measures.",
+      "The company announced new measures."
+    ]
+  },
+  {
+    "id": 126122111,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The movie director strongly denied that there was any _____ used in the film.",
+    "translation": "Yapay zeka",
+    "context": "Sinema dünyasında yapay zeka tartışmaları hız kesmezken, yönetmenler filmlerinde bu teknolojinin olmadığını kanıtlamak için çırpınıyor.",
+    "options": [
+      "AI",
+      "bridge",
+      "tooth",
+      "song"
+    ],
+    "correctAnswer": "AI",
+    "category": "CASUAL",
+    "variations": [
+      "AI is changing Hollywood completely.",
+      "Can we create a movie without AI?"
+    ]
+  },
+  {
+    "id": 126122112,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Strikes on the Crimean _____ have temporarily halted all railway traffic.",
+    "translation": "Köprü",
+    "context": "Ulaşım hatlarının tam kalbinde yer alan stratejik köprülerin vurulması dünya gündemini derinden sarsan kritik bir olaydır.",
+    "options": [
+      "bridge",
+      "explosion",
+      "drought",
+      "storm"
+    ],
+    "correctAnswer": "bridge",
     "category": "MIXED",
-    "variations": []
+    "variations": [
+      "They crossed the old bridge safely.",
+      "The bridge connects two major cities."
+    ]
   }
 ]
