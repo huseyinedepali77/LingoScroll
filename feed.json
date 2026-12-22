@@ -1,242 +1,224 @@
 [
   {
-    "id": 126122101,
+    "id": 126122201,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The flight was delayed because of a massive _____ in the US.",
-    "translation": "Fırtına, kasırga",
-    "context": "Havaalanında uçuşun ertelendiğini duyduğunda bu kelimeyi mutlaka duyarsın! Seyahat ederken 'fırtına' yüzünden planların suya düşerse şaşırma.",
+    "phrase": "SpaceX successfully managed to _____ the booster after the launch.",
+    "translation": "Roket fırlatıldıktan sonra iticiyi yakalamak",
+    "context": "SpaceX uzay maceralarında fırlatılan roketleri havada yakalamak havalı bir iş! Sokakta veya teknoloji sohbetlerinde 'yakalamak' demek için bu fiili kullanırsın.",
     "options": [
-      "storm",
-      "chip",
-      "song",
-      "tooth"
+      "catch",
+      "throw",
+      "miss",
+      "drop"
     ],
-    "correctAnswer": "storm",
+    "correctAnswer": "catch",
     "category": "TRAVEL",
     "variations": [
-      "A big storm is coming tonight.",
-      "The storm stopped our travel."
+      "Can you catch the ball?",
+      "They tried to catch the fast train."
     ]
   },
   {
-    "id": 126122102,
-    "type": "QUIZ_COMPLETION",
+    "id": 126122202,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Tech companies are launching new _____ to boost sales.",
-    "translation": "İş dünyasında teknolojik çip veya mikroçip ihracatı",
-    "context": "Teknoloji devi şirketlerin başını döndüren 'chip' (çip) krizleri tam bir iş dünyası (business) meselesidir. Ofiste veya borsa haberlerinde sürekli karşına çıkar!",
+    "phrase": "Haberlerde sıkça geçen 'chip export restrictions' ne anlama gelir?",
+    "translation": "Çip ihracat kısıtlamaları",
+    "context": "Dünya ticaret savaşlarında teknoloji devlerinin eli kolu bağlanıyor. 'Export' kelimesi dışarıya mal satmak, yani ihracat yapmaktır.",
     "options": [
-      "chip",
-      "song",
-      "bridge",
-      "tooth"
+      "Çip ihracat kısıtlamaları",
+      "Çip fiyatlarının düşmesi",
+      "Yeni çip üretimi",
+      "Bedava çip dağıtımı"
     ],
-    "correctAnswer": "chip",
+    "correctAnswer": "Çip ihracat kısıtlamaları",
     "category": "BUSINESS",
-    "variations": [
-      "New chip exports started today.",
-      "The factory produces a new chip."
-    ]
+    "variations": []
   },
   {
-    "id": 126122103,
+    "id": 126122203,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "I love listening to music on an old internet _____.",
-    "translation": "İnternet radyosu",
-    "context": "Günlük hayatta nostalji yaparken ya da evde temizlik yaparken internet radyosu açmak gibisi yoktur. Tam bir 'casual' (günlük yaşam) favorisidir!",
+    "phrase": "Microsoft CEO strongly criticized AI labs for creating a cybersecurity _____.",
+    "translation": "Siber güvenlik krizi",
+    "context": "Yapay zeka geliştikçe ortalık karışıyor ve teknoloji patronları birbirini suçluyor. 'Crisis' kelimesi tam da bu kaotik anları özetler.",
     "options": [
-      "radio",
-      "bridge",
-      "storm",
-      "chip"
+      "crisis",
+      "party",
+      "success",
+      "game"
     ],
-    "correctAnswer": "radio",
+    "correctAnswer": "crisis",
     "category": "CASUAL",
     "variations": [
-      "Turn on the radio please.",
-      "This internet radio sounds great."
+      "We need to solve this crisis quickly.",
+      "The financial crisis shocked everyone."
     ]
   },
   {
-    "id": 126122104,
-    "type": "QUIZ_COMPLETION",
+    "id": 126122204,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "The angry player lost his front _____ in the game.",
-    "translation": "Ön diş",
-    "context": "Sokakta veya spor maçlarında sert bir mücadele sonrası dişini kaybeden birini görürsen sakın gülme, adamcağız Noel için sadece dişini istiyor!",
+    "phrase": "Spor haberlerinde sıkça duyduğumuz 'Transfer Centre LIVE' ifadesi neyi ifade eder?",
+    "translation": "Canlı transfer merkezi",
+    "context": "Futbol takımları oyuncu alıp satarken taraftarlar ekran başından ayrılmaz. Canlı transfer haberleri tam anlamıyla budur!",
     "options": [
-      "tooth",
-      "song",
-      "storm",
-      "radio"
+      "Canlı transfer merkezi",
+      "Stadyum turu",
+      "Bilet satış noktası",
+      "Antrenman sahası"
     ],
-    "correctAnswer": "tooth",
+    "correctAnswer": "Canlı transfer merkezi",
     "category": "MIXED",
-    "variations": [
-      "He broke his tooth during the match.",
-      "Show me your tooth."
-    ]
+    "variations": []
   },
   {
-    "id": 126122105,
+    "id": 126122205,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "We need to book a hotel before the Christmas travel _____ begins.",
-    "translation": "Aksama, kesinti, seyahat karmaşası",
-    "context": "Tatil sezonunda yola çıkarken fırtınanın getirdiği seyahat aksaklıkları tam bir kabustur. Seyahat planı yaparken bu kelimeyi daima akılda tutmalısın.",
+    "phrase": "Winning my fourth world title is my absolute _____.",
+    "translation": "Kaderim / Alın yazım",
+    "context": "Dart şampiyonu Michael van Gerwen kupayı kaldırmanın kendi kaderi olduğunu söylüyor. Büyük hedeflerden bahsederken bu havalı kelimeyi seçersin.",
     "options": [
-      "disruption",
-      "export",
-      "bridge",
-      "drought"
+      "destiny",
+      "mistake",
+      "hobby",
+      "failure"
     ],
-    "correctAnswer": "disruption",
+    "correctAnswer": "destiny",
+    "category": "CASUAL",
+    "variations": [
+      "It was my destiny to meet you.",
+      "She believes destiny brought them together."
+    ]
+  },
+  {
+    "id": 126122206,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Teknoloji dünyasında VC fonlarının 'less diligence' yapması ne anlama gelir?",
+    "translation": "Girişim sermayesinin daha az inceleme/araştırma yapması",
+    "context": "Risk sermayesi (VC) dünyasında paralar hızlı saçılırken detaylı incelemeler atlanabiliyor. İş dünyası İngilizcesinde 'diligence' titiz araştırma demektir.",
+    "options": [
+      "Girişim sermayesinin daha az inceleme yapması",
+      "Daha fazla vergi ödemesi",
+      "Şirketleri mahkemeye vermesi",
+      "Ofisleri kapatması"
+    ],
+    "correctAnswer": "Girişim sermayesinin daha az inceleme yapması",
+    "category": "BUSINESS",
+    "variations": []
+  },
+  {
+    "id": 126122207,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "A new hydropower project threatens a rich biodiversity _____ in India.",
+    "translation": "Biyoçeşitlilik sıcak noktası / merkezi",
+    "context": "Doğa haberlerinde kritik alanlar için 'hotspot' terimi kullanılır. Sadece coğrafyada değil, popüler mekanlar için de bu kelime çok popülerdir.",
+    "options": [
+      "hotspot",
+      "market",
+      "airport",
+      "factory"
+    ],
+    "correctAnswer": "hotspot",
     "category": "TRAVEL",
     "variations": [
-      "The storm caused major traffic disruption.",
-      "Expect a travel disruption on Friday."
+      "This cafe is a popular hotspot for students.",
+      "The city center is a tourist hotspot."
     ]
   },
   {
-    "id": 126122106,
-    "type": "QUIZ_COMPLETION",
+    "id": 126122208,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "The government announced new _____ controls on technology.",
-    "translation": "İhracat, dış satım",
-    "context": "Ticaret odalarında ve küresel pazarlarda en çok konuşulan konulardan biri de ihracat yasaklarıdır. Şirketler arası krizlerde sıkça kullanılır.",
+    "phrase": "Haberlerde geçen 'anti-government protests' ifadesinin Türkçe karşılığı nedir?",
+    "translation": "Hükümet karşıtı protestolar",
+    "context": "Dünya gündemindeki toplumsal hareketleri takip ederken bu kalıp sıkça karşına çıkar. 'Protest' kelimesi hak arama yürüyüşleridir.",
     "options": [
-      "export",
-      "drought",
-      "bridge",
-      "disruption"
+      "Hükümet karşıtı protestolar",
+      "Barışçıl festivaller",
+      "Spor müsabakaları",
+      "Sanat sergileri"
     ],
-    "correctAnswer": "export",
-    "category": "BUSINESS",
-    "variations": [
-      "They banned the export of AI chips.",
-      "Export numbers are growing fast."
-    ]
-  },
-  {
-    "id": 126122107,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "In India, people use dating apps less than astrology apps for _____ guidance.",
-    "translation": "Aşk, flört, romantik ilişki",
-    "context": "İnternette flört uygulamaları yerine yıldız falı uygulamalarının popüler olması tam günümüzün viral ve eğlenceli bir konusudur!",
-    "options": [
-      "dating",
-      "drought",
-      "bridge",
-      "disruption"
-    ],
-    "correctAnswer": "dating",
-    "category": "CASUAL",
-    "variations": [
-      "He hates using dating apps.",
-      "Dating culture is changing fast."
-    ]
-  },
-  {
-    "id": 126122108,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Wales finally saw the end of its longest _____ in twenty years.",
-    "translation": "Kuraklık",
-    "context": "Doğa olaylarından bahsederken aylarca yağmur yağmaması durumunu anlatmak için bu kelimeye başvurulur. Bilim ve çevre haberlerinin vazgeçilmezidir.",
-    "options": [
-      "drought",
-      "export",
-      "disruption",
-      "dating"
-    ],
-    "correctAnswer": "drought",
+    "correctAnswer": "Hükümet karşıtı protestolar",
     "category": "MIXED",
-    "variations": [
-      "The drought ruined all the farms.",
-      "We survived a very long drought."
-    ]
+    "variations": []
   },
   {
-    "id": 126122109,
+    "id": 126122209,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "European investigators are working to find the cause of the deadly _____ in Serbia.",
-    "translation": "Patlama",
-    "context": "Uluslararası haber ajanslarında acil son dakika koduyla geçen olaylarda patlama haberlerini okurken bu kelimeyle sıkça karşılaşacaksın.",
+    "phrase": "OpenAI is starting to _____ restrictions on its models for cybersecurity pros.",
+    "translation": "Kısıtlamaları esnetmek / hafifletmek",
+    "context": "Katı kuralların biraz yumuşatıldığını anlatmak için 'loosen' fiili kullanılır. Sıkı bir kavanoz kapağını açar gibi düşün!",
     "options": [
-      "explosion",
-      "export",
-      "disruption",
-      "drought"
+      "loosen",
+      "tighten",
+      "ignore",
+      "forget"
     ],
-    "correctAnswer": "explosion",
+    "correctAnswer": "loosen",
+    "category": "BUSINESS",
+    "variations": [
+      "You need to loosen your grip on the rope.",
+      "The government decided to loosen travel rules."
+    ]
+  },
+  {
+    "id": 126122210,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Ukrayna'daki çatışma haberlerinde geçen 'tormented city' tanımı neyi vurgular?",
+    "translation": "Istırap çeken, eziyet gören şehri",
+    "context": "Savaşın ve yıkımın ortasındaki yerleşim yerlerinin yaşadığı psikolojik ve fiziksel acıyı anlatmak için 'torment' kelimesi kullanılır.",
+    "options": [
+      "Istırap çeken şehri",
+      "Turistik ve kalabalık şehri",
+      "Zengin ve modern şehri",
+      "Terk edilmiş sessiz şehri"
+    ],
+    "correctAnswer": "Istırap çeken şehri",
     "category": "TRAVEL",
-    "variations": [
-      "The explosion halted the train lines.",
-      "Investigating the cause of the explosion."
-    ]
+    "variations": []
   },
   {
-    "id": 126122110,
+    "id": 126122211,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "China threatened strict _____ against foreign laws restricting AI chips.",
-    "translation": "Önlemler, tedbirler",
-    "context": "Devletler arası ekonomik savaşlarda ve iş dünyası pazarlıklarında yaptırımlar ve karşı önlemler (measures) büyük yankı uyandırır.",
+    "phrase": "Activists warn that authoritarian regimes want to _____ a whole generation.",
+    "translation": "Travmatize etmek, ruhsal travma yaşatmak",
+    "context": "İnsan hakları ihlallerini anlatan haberlerde nesillerin nasıl yaralandığını ifade etmek için bu güçlü fiil tercih edilir.",
     "options": [
-      "measures",
-      "explosions",
-      "droughts",
-      "disruptions"
+      "traumatise",
+      "entertain",
+      "motivate",
+      "educate"
     ],
-    "correctAnswer": "measures",
-    "category": "BUSINESS",
-    "variations": [
-      "We must take strict safety measures.",
-      "The company announced new measures."
-    ]
-  },
-  {
-    "id": 126122111,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "The movie director strongly denied that there was any _____ used in the film.",
-    "translation": "Yapay zeka",
-    "context": "Sinema dünyasında yapay zeka tartışmaları hız kesmezken, yönetmenler filmlerinde bu teknolojinin olmadığını kanıtlamak için çırpınıyor.",
-    "options": [
-      "AI",
-      "bridge",
-      "tooth",
-      "song"
-    ],
-    "correctAnswer": "AI",
+    "correctAnswer": "traumatise",
     "category": "CASUAL",
     "variations": [
-      "AI is changing Hollywood completely.",
-      "Can we create a movie without AI?"
+      "Horrible accidents can traumatise young children.",
+      "She did not want to traumatise her pet."
     ]
   },
   {
-    "id": 126122112,
-    "type": "QUIZ_COMPLETION",
+    "id": 126122212,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Strikes on the Crimean _____ have temporarily halted all railway traffic.",
-    "translation": "Köprü",
-    "context": "Ulaşım hatlarının tam kalbinde yer alan stratejik köprülerin vurulması dünya gündemini derinden sarsan kritik bir olaydır.",
+    "phrase": "Tarihi bir malikaneyi kurtarmak için toplanan bağış haberindeki 'extraordinary response' ne anlama gelir?",
+    "translation": "Olağanüstü / fevkalade tepki ve katılım",
+    "context": "Halkın bir kampanyaya beklenenin çok üzerinde destek vermesini ve coşkuyla tepki göstermesini ifade eden harika bir haber kalıbıdır.",
     "options": [
-      "bridge",
-      "explosion",
-      "drought",
-      "storm"
+      "Olağanüstü tepki ve katılım",
+      "Sıradan bir reddetme durumu",
+      "Yavaş ve ilgisiz bir yaklaşım",
+      "Kötü niyetli bir protesto"
     ],
-    "correctAnswer": "bridge",
+    "correctAnswer": "Olağanüstü tepki ve katılım",
     "category": "MIXED",
-    "variations": [
-      "They crossed the old bridge safely.",
-      "The bridge connects two major cities."
-    ]
+    "variations": []
   }
 ]
