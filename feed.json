@@ -1,224 +1,224 @@
 [
   {
-    "id": 126122201,
+    "id": 126122301,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "SpaceX successfully managed to _____ the booster after the launch.",
-    "translation": "Roket fırlatıldıktan sonra iticiyi yakalamak",
-    "context": "SpaceX uzay maceralarında fırlatılan roketleri havada yakalamak havalı bir iş! Sokakta veya teknoloji sohbetlerinde 'yakalamak' demek için bu fiili kullanırsın.",
+    "phrase": "The agency announced a temporary _____ on holiday travel due to severe weather.",
+    "translation": "Seyahat yasağı veya askıya alma",
+    "context": "Haberlerdeki olumsuz hava koşulları yüzünden tatil seyahatlerinin tehlikeye girmesiyle harika gider! Sokakta planların iptal edildiğini söylerken bu kelimeyi yapıştırabilirsin.",
     "options": [
-      "catch",
-      "throw",
-      "miss",
-      "drop"
+      "suspension",
+      "ticket",
+      "hotel",
+      "driver"
     ],
-    "correctAnswer": "catch",
+    "correctAnswer": "suspension",
     "category": "TRAVEL",
     "variations": [
-      "Can you catch the ball?",
-      "They tried to catch the fast train."
+      "The airline announced a flight suspension.",
+      "Travel suspension caused chaos at the airport."
     ]
   },
   {
-    "id": 126122202,
+    "id": 126122302,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Haberlerde sıkça geçen 'chip export restrictions' ne anlama gelir?",
-    "translation": "Çip ihracat kısıtlamaları",
-    "context": "Dünya ticaret savaşlarında teknoloji devlerinin eli kolu bağlanıyor. 'Export' kelimesi dışarıya mal satmak, yani ihracat yapmaktır.",
+    "phrase": "Uber ve WeRide şirketlerinin Londra'da genişlettiği 'self-driving vehicle partnership' ne anlama gelir?",
+    "translation": "Otonom araç ortaklığı",
+    "context": "Teknoloji dünyasının son trendi sürücüsüz araçlar! Londra sokaklarında şoförsüz taksilere bindiğinde arkadaşına bu ortaklıktan havalı bir şekilde bahsedebilirsin.",
     "options": [
-      "Çip ihracat kısıtlamaları",
-      "Çip fiyatlarının düşmesi",
-      "Yeni çip üretimi",
-      "Bedava çip dağıtımı"
+      "Otonom araç ortaklığı",
+      "Uçan araba kiralama",
+      "Toplu taşıma grevi",
+      "Motor tamir servisi"
     ],
-    "correctAnswer": "Çip ihracat kısıtlamaları",
+    "correctAnswer": "Otonom araç ortaklığı",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126122203,
+    "id": 126122303,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Microsoft CEO strongly criticized AI labs for creating a cybersecurity _____.",
-    "translation": "Siber güvenlik krizi",
-    "context": "Yapay zeka geliştikçe ortalık karışıyor ve teknoloji patronları birbirini suçluyor. 'Crisis' kelimesi tam da bu kaotik anları özetler.",
+    "phrase": "My friend bought an expensive AI pendant that can _____ errands for $999 a month.",
+    "translation": "İşleri halletmek / koşturmaca yapmak",
+    "context": "Aylık 999 dolar verip yapay zekaya kolye taktırarak işlerini koşturtmak tam bir viral olay! Günlük hayatta market alışverişi gibi küçük işleri hallederken bu kalıbı kullanırsın.",
     "options": [
-      "crisis",
-      "party",
-      "success",
-      "game"
+      "do",
+      "make",
+      "take",
+      "run"
     ],
-    "correctAnswer": "crisis",
+    "correctAnswer": "run",
     "category": "CASUAL",
     "variations": [
-      "We need to solve this crisis quickly.",
-      "The financial crisis shocked everyone."
+      "Can you run some errands for me?",
+      "I need to run errands this morning."
     ]
   },
   {
-    "id": 126122204,
+    "id": 126122304,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Spor haberlerinde sıkça duyduğumuz 'Transfer Centre LIVE' ifadesi neyi ifade eder?",
-    "translation": "Canlı transfer merkezi",
-    "context": "Futbol takımları oyuncu alıp satarken taraftarlar ekran başından ayrılmaz. Canlı transfer haberleri tam anlamıyla budur!",
+    "phrase": "SpaceX şirketinin Starship ve roketini ilk kez aynı anda kurtarması uzayda hangi terimle ifade edilir?",
+    "translation": "Roket kurtarma ve yeniden kullanım",
+    "context": "Uzay mühendisliğinde çığır açan bu olay, roketlerin okyanusa çöp olmak yerine geri dönmesini simgeler. Elon Musk'ın favori kelime dağarcığı!",
     "options": [
-      "Canlı transfer merkezi",
-      "Stadyum turu",
-      "Bilet satış noktası",
-      "Antrenman sahası"
+      "Roket kurtarma ve yeniden kullanım",
+      "Uydu fırlatma iptali",
+      "Uzay istasyonu kazası",
+      "Güneş tutulması gözlemi"
     ],
-    "correctAnswer": "Canlı transfer merkezi",
-    "category": "MIXED",
+    "correctAnswer": "Roket kurtarma ve yeniden kullanım",
+    "category": "GENERAL",
     "variations": []
   },
   {
-    "id": 126122205,
+    "id": 126122305,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Winning my fourth world title is my absolute _____.",
-    "translation": "Kaderim / Alın yazım",
-    "context": "Dart şampiyonu Michael van Gerwen kupayı kaldırmanın kendi kaderi olduğunu söylüyor. Büyük hedeflerden bahsederken bu havalı kelimeyi seçersin.",
+    "phrase": "Passengers faced major delays as severe weather began to _____ busy holiday travel.",
+    "translation": "Tehdit etmek / tehlikeye sokmak",
+    "context": "Noel tatili seyahatleri kötü hava yüzünden batınca haberlerde bu fiil havada uçuştu. Planların suya düşeceği anları anlatmak için birebir!",
     "options": [
-      "destiny",
-      "mistake",
-      "hobby",
-      "failure"
+      "threaten",
+      "protect",
+      "improve",
+      "support"
     ],
-    "correctAnswer": "destiny",
-    "category": "CASUAL",
+    "correctAnswer": "threaten",
+    "category": "TRAVEL",
     "variations": [
-      "It was my destiny to meet you.",
-      "She believes destiny brought them together."
+      "Bad weather can threaten your flight plans.",
+      "The storm began to threaten coastal towns."
     ]
   },
   {
-    "id": 126122206,
+    "id": 126122306,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The football club is waiting for the appeal verdict before they _____ a new contract.",
+    "translation": "Onaylamak / üzerinde anlaşmaya varmak",
+    "context": "Manchester City transfer ve kontrat haberleriyle çalkalanırken bu kelime karşımıza çıkıyor. İş dünyasında masaya yumruğu vurup anlaşmayı imzalamak demektir.",
+    "options": [
+      "agree",
+      "refuse",
+      "delay",
+      "cancel"
+    ],
+    "correctAnswer": "agree",
+    "category": "BUSINESS",
+    "variations": [
+      "Both sides managed to agree on the terms.",
+      "Did they agree to the contract extension?"
+    ]
+  },
+  {
+    "id": 126122307,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Teknoloji dünyasında VC fonlarının 'less diligence' yapması ne anlama gelir?",
-    "translation": "Girişim sermayesinin daha az inceleme/araştırma yapması",
-    "context": "Risk sermayesi (VC) dünyasında paralar hızlı saçılırken detaylı incelemeler atlanabiliyor. İş dünyası İngilizcesinde 'diligence' titiz araştırma demektir.",
+    "phrase": "Yapay zeka ajanlarının kendi bilinçleri hakkında sorular sorması durumunu anlatan en doğru ifade hangisidir?",
+    "translation": "Yapay zeka ajanlarının bilinç sorgulaması",
+    "context": "Matrix filmi gerçeğe mi dönüyor? Yapay zeka kendi kendine 'Ben var mıyım' demeye başladı. Teknoloji sohbetlerinde ortalığı karıştıracak havalı bir konu.",
     "options": [
-      "Girişim sermayesinin daha az inceleme yapması",
-      "Daha fazla vergi ödemesi",
-      "Şirketleri mahkemeye vermesi",
-      "Ofisleri kapatması"
+      "Yapay zeka ajanlarının bilinç sorgulaması",
+      "Robotların pil tasarrufu modu",
+      "Yapay zeka hata ayıklama süreci",
+      "Otomatik e-posta yanıt sistemi"
     ],
-    "correctAnswer": "Girişim sermayesinin daha az inceleme yapması",
+    "correctAnswer": "Yapay zeka ajanlarının bilinç sorgulaması",
+    "category": "CASUAL",
+    "variations": []
+  },
+  {
+    "id": 126122308,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Haberlerde geçen 'Final supermoon of 2026 to brighten UK skies tonight' cümlesindeki süper ay olayı için ne söylenebilir?",
+    "translation": "Yılın son süper ayının gökyüzünü aydınlatması",
+    "context": "Gökyüzü meraklıları teleskopları kapıp dışarı koştu. İngiltere'de romantik ve parlak bir geceyi özetleyen muazzam bir bilim haberi başlığı.",
+    "options": [
+      "Yılın son süper ayının gökyüzünü aydınlatması",
+      "Güneş patlaması nedeniyle elektrik kesintisi",
+      "Uluslararası uzay istasyonunun düşüşü",
+      "Meteor yağmurunun iptal edilmesi"
+    ],
+    "correctAnswer": "Yılın son süper ayının gökyüzünü aydınlatması",
+    "category": "GENERAL",
+    "variations": []
+  },
+  {
+    "id": 126122309,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Scientists discovered that mistletoe has a surprisingly massive and _____ genome.",
+    "translation": "Devasa / aşırı büyük",
+    "context": "Ökse otunun dünyadaki en büyük genoma sahip çıkması bilim dünyasını şoke etti. Normalin çok üzerindeki devasa şeyleri eleştirmek veya övmek için kullanılır.",
+    "options": [
+      "supersized",
+      "tiny",
+      "hidden",
+      "broken"
+    ],
+    "correctAnswer": "supersized",
+    "category": "GENERAL",
+    "variations": [
+      "The tech giant released a supersized smartphone.",
+      "It has a supersized genome compared to humans."
+    ]
+  },
+  {
+    "id": 126122310,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Sırbistan'daki öğrenci hareketinin eski lideri devirdikten iki ay sonra başbakan seçimi konusunda anlaşması hangi siyasi terimi açıklar?",
+    "translation": "Siyasi iktidarsızlık sonrası lider değişimi ve uzlaşı",
+    "context": "Sokak protestolarından parlamento koridorlarına uzanan entrikalı bir süreç. Siyaset bilimi tartışmalarında kulak aşinalığı yaratır.",
+    "options": [
+      "Siyasi iktidarsızlık sonrası lider değişimi ve uzlaşı",
+      "Ekonomik kriz nedeniyle erken genel seçim",
+      "Uluslararası barış anlaşmasının feshi",
+      "Üniversite öğrenci konseyi seçimi"
+    ],
+    "correctAnswer": "Siyasi iktidarsızlık sonrası lider değişimi ve uzlaşı",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126122207,
+    "id": 126122311,
     "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "A new hydropower project threatens a rich biodiversity _____ in India.",
-    "translation": "Biyoçeşitlilik sıcak noktası / merkezi",
-    "context": "Doğa haberlerinde kritik alanlar için 'hotspot' terimi kullanılır. Sadece coğrafyada değil, popüler mekanlar için de bu kelime çok popülerdir.",
+    "level": "ADVANCED",
+    "phrase": "Negotiators worked hard to ensure a stable ceasefire _____ ongoing military tensions.",
+    "translation": "Rağmen / -e karşın",
+    "context": "Rusya'nın Ukrayna'daki saldırıları ve Noel ateşkesi arifesindeki gerilimlerde sıkça duyulan edat. Zorluklara kafa tutarak bir şey başardığını söylerken kullanılır.",
     "options": [
-      "hotspot",
-      "market",
-      "airport",
-      "factory"
+      "despite",
+      "because",
+      "unless",
+      "without"
     ],
-    "correctAnswer": "hotspot",
+    "correctAnswer": "despite",
     "category": "TRAVEL",
     "variations": [
-      "This cafe is a popular hotspot for students.",
-      "The city center is a tourist hotspot."
+      "They traveled despite the severe weather warning.",
+      "The project succeeded despite the delays."
     ]
   },
   {
-    "id": 126122208,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Haberlerde geçen 'anti-government protests' ifadesinin Türkçe karşılığı nedir?",
-    "translation": "Hükümet karşıtı protestolar",
-    "context": "Dünya gündemindeki toplumsal hareketleri takip ederken bu kalıp sıkça karşına çıkar. 'Protest' kelimesi hak arama yürüyüşleridir.",
-    "options": [
-      "Hükümet karşıtı protestolar",
-      "Barışçıl festivaller",
-      "Spor müsabakaları",
-      "Sanat sergileri"
-    ],
-    "correctAnswer": "Hükümet karşıtı protestolar",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126122209,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "OpenAI is starting to _____ restrictions on its models for cybersecurity pros.",
-    "translation": "Kısıtlamaları esnetmek / hafifletmek",
-    "context": "Katı kuralların biraz yumuşatıldığını anlatmak için 'loosen' fiili kullanılır. Sıkı bir kavanoz kapağını açar gibi düşün!",
-    "options": [
-      "loosen",
-      "tighten",
-      "ignore",
-      "forget"
-    ],
-    "correctAnswer": "loosen",
-    "category": "BUSINESS",
-    "variations": [
-      "You need to loosen your grip on the rope.",
-      "The government decided to loosen travel rules."
-    ]
-  },
-  {
-    "id": 126122210,
+    "id": 126122312,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Ukrayna'daki çatışma haberlerinde geçen 'tormented city' tanımı neyi vurgular?",
-    "translation": "Istırap çeken, eziyet gören şehri",
-    "context": "Savaşın ve yıkımın ortasındaki yerleşim yerlerinin yaşadığı psikolojik ve fiziksel acıyı anlatmak için 'torment' kelimesi kullanılır.",
+    "phrase": "Dünya Dart Şampiyonası sırasında oyuncuların performansını değerlendiren uzmanların yaptığı 'Why I'd keep Tribe in England side' yorumu neyi vurgular?",
+    "translation": "Milli takım kadrosunda oyuncu istikrarını koruma",
+    "context": "Spor programlarında pundit denilen yorumcuların taktik savaşları. Bir sporcuyu kadroda tutma tutkusunu ele veren enfes bir analiz cümlesi.",
     "options": [
-      "Istırap çeken şehri",
-      "Turistik ve kalabalık şehri",
-      "Zengin ve modern şehri",
-      "Terk edilmiş sessiz şehri"
+      "Milli takım kadrosunda oyuncu istikrarını koruma",
+      "Turnuva bilet fiyatlarının boykot edilmesi",
+      "Dart tahtasının uluslararası standartlara taşınması",
+      "Şampiyona sponsorunun değiştirilmesi"
     ],
-    "correctAnswer": "Istırap çeken şehri",
-    "category": "TRAVEL",
-    "variations": []
-  },
-  {
-    "id": 126122211,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Activists warn that authoritarian regimes want to _____ a whole generation.",
-    "translation": "Travmatize etmek, ruhsal travma yaşatmak",
-    "context": "İnsan hakları ihlallerini anlatan haberlerde nesillerin nasıl yaralandığını ifade etmek için bu güçlü fiil tercih edilir.",
-    "options": [
-      "traumatise",
-      "entertain",
-      "motivate",
-      "educate"
-    ],
-    "correctAnswer": "traumatise",
+    "correctAnswer": "Milli takım kadrosunda oyuncu istikrarını koruma",
     "category": "CASUAL",
-    "variations": [
-      "Horrible accidents can traumatise young children.",
-      "She did not want to traumatise her pet."
-    ]
-  },
-  {
-    "id": 126122212,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Tarihi bir malikaneyi kurtarmak için toplanan bağış haberindeki 'extraordinary response' ne anlama gelir?",
-    "translation": "Olağanüstü / fevkalade tepki ve katılım",
-    "context": "Halkın bir kampanyaya beklenenin çok üzerinde destek vermesini ve coşkuyla tepki göstermesini ifade eden harika bir haber kalıbıdır.",
-    "options": [
-      "Olağanüstü tepki ve katılım",
-      "Sıradan bir reddetme durumu",
-      "Yavaş ve ilgisiz bir yaklaşım",
-      "Kötü niyetli bir protesto"
-    ],
-    "correctAnswer": "Olağanüstü tepki ve katılım",
-    "category": "MIXED",
     "variations": []
   }
 ]
