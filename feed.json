@@ -1,223 +1,223 @@
 [
   {
-    "id": 126122301,
+    "id": 126122401,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The agency announced a temporary _____ on holiday travel due to severe weather.",
-    "translation": "Seyahat yasağı veya askıya alma",
-    "context": "Haberlerdeki olumsuz hava koşulları yüzünden tatil seyahatlerinin tehlikeye girmesiyle harika gider! Sokakta planların iptal edildiğini söylerken bu kelimeyi yapıştırabilirsin.",
+    "phrase": "A stormy Christmas Eve will _____ travel for millions.",
+    "translation": "Seyahati aksatmak, seyahat kesintisine neden olmak",
+    "context": "Noel aramasında uçak biletin yanarsa veya tatil yolunda kar fırtınasına yakalanırsan havalimanında bu kelimeyi sıkça duyarsın. Kötü hava şartlarının planlarını altüst ettiği anların favori kelimesidir.",
     "options": [
-      "suspension",
-      "ticket",
-      "hotel",
-      "driver"
+      "disrupt",
+      "travel",
+      "extend",
+      "agree"
     ],
-    "correctAnswer": "suspension",
+    "correctAnswer": "disrupt",
     "category": "TRAVEL",
     "variations": [
-      "The airline announced a flight suspension.",
-      "Travel suspension caused chaos at the airport."
+      "Bad weather can disrupt your weekend holiday plans.",
+      "The storm will disrupt flights across the country."
     ]
   },
   {
-    "id": 126122302,
+    "id": 126122402,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Uber ve WeRide şirketlerinin Londra'da genişlettiği 'self-driving vehicle partnership' ne anlama gelir?",
-    "translation": "Otonom araç ortaklığı",
-    "context": "Teknoloji dünyasının son trendi sürücüsüz araçlar! Londra sokaklarında şoförsüz taksilere bindiğinde arkadaşına bu ortaklıktan havalı bir şekilde bahsedebilirsin.",
+    "phrase": "Elon Musk's SpaceX şirketi Ukrayna'da drone savaşları nedeniyle neyi kısıtladı?",
+    "translation": "Uydu hızları",
+    "context": "Teknoloji haberlerinde SpaceX ve Starlink gibi uzay devlerinin hız sınırlandırmaları yapması sıkça gündeme gelir. İnternetin yavaşladığı o sinir bozucu anları anlatırken bu terimi hatırlayabilirsin.",
     "options": [
-      "Otonom araç ortaklığı",
-      "Uçan araba kiralama",
-      "Toplu taşıma grevi",
-      "Motor tamir servisi"
+      "Uydu hızları",
+      "Uçuş biletleri",
+      "Süper ay görüntüleri",
+      "Futbol transferleri"
     ],
-    "correctAnswer": "Otonom araç ortaklığı",
+    "correctAnswer": "Uydu hızları",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126122303,
+    "id": 126122403,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "My friend bought an expensive AI pendant that can _____ errands for $999 a month.",
-    "translation": "İşleri halletmek / koşturmaca yapmak",
-    "context": "Aylık 999 dolar verip yapay zekaya kolye taktırarak işlerini koşturtmak tam bir viral olay! Günlük hayatta market alışverişi gibi küçük işleri hallederken bu kalıbı kullanırsın.",
+    "phrase": "The final supermoon of 2026 will _____ the night sky.",
+    "translation": "Gökyüzünü aydınlatmak",
+    "context": "Doğa kamplarında veya gece yürüyüşlerinde gökyüzündeki devasa dolunayı görünce hayran kalırsın. İşte bu büyüleyici anları kafede arkadaşına anlatırken bu fiili tam yerinde kullanırsın.",
     "options": [
-      "do",
-      "make",
-      "take",
-      "run"
+      "brighten",
+      "disrupt",
+      "transfer",
+      "acquire"
     ],
-    "correctAnswer": "run",
+    "correctAnswer": "brighten",
     "category": "CASUAL",
     "variations": [
-      "Can you run some errands for me?",
-      "I need to run errands this morning."
+      "The full moon will brighten the dark night.",
+      "Neon lights brighten the city streets at night."
     ]
   },
   {
-    "id": 126122304,
+    "id": 126122404,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "SpaceX şirketinin Starship ve roketini ilk kez aynı anda kurtarması uzayda hangi terimle ifade edilir?",
-    "translation": "Roket kurtarma ve yeniden kullanım",
-    "context": "Uzay mühendisliğinde çığır açan bu olay, roketlerin okyanusa çöp olmak yerine geri dönmesini simgeler. Elon Musk'ın favori kelime dağarcığı!",
+    "phrase": "Futbol dünyasında bir kulübün başka bir takımdan oyuncu satın alması veya kiralamasına ne denir?",
+    "translation": "Transfer",
+    "context": "Futbol pazarında takımlar yıldız oyuncuları kadrosuna katmak için milyonlar harcar. Transfer döneminde televizyon başından kalkmayanların en iyi bildiği kelimedir.",
     "options": [
-      "Roket kurtarma ve yeniden kullanım",
-      "Uydu fırlatma iptali",
-      "Uzay istasyonu kazası",
-      "Güneş tutulması gözlemi"
+      "Transfer",
+      "Cybercab",
+      "Supermoon",
+      "Truce"
     ],
-    "correctAnswer": "Roket kurtarma ve yeniden kullanım",
-    "category": "GENERAL",
+    "correctAnswer": "Transfer",
+    "category": "MIXED",
     "variations": []
   },
   {
-    "id": 126122305,
+    "id": 126122405,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Passengers faced major delays as severe weather began to _____ busy holiday travel.",
-    "translation": "Tehdit etmek / tehlikeye sokmak",
-    "context": "Noel tatili seyahatleri kötü hava yüzünden batınca haberlerde bu fiil havada uçuştu. Planların suya düşeceği anları anlatmak için birebir!",
+    "phrase": "US and China agreed to _____ their trade deal for six months.",
+    "translation": "Anlaşmayı veya süreyi uzatmak",
+    "context": "İş dünyasında veya günlük hayatta süre yetmediğinde kullanılan havalı bir ifadedir. Kafede oturma süreni uzatmak istediğinde veya şirketler sözleşme yenilediğinde bu kelime havada uçuşur.",
     "options": [
-      "threaten",
-      "protect",
-      "improve",
-      "support"
+      "extend",
+      "disrupt",
+      "restrict",
+      "acquire"
     ],
-    "correctAnswer": "threaten",
-    "category": "TRAVEL",
-    "variations": [
-      "Bad weather can threaten your flight plans.",
-      "The storm began to threaten coastal towns."
-    ]
-  },
-  {
-    "id": 126122306,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The football club is waiting for the appeal verdict before they _____ a new contract.",
-    "translation": "Onaylamak / üzerinde anlaşmaya varmak",
-    "context": "Manchester City transfer ve kontrat haberleriyle çalkalanırken bu kelime karşımıza çıkıyor. İş dünyasında masaya yumruğu vurup anlaşmayı imzalamak demektir.",
-    "options": [
-      "agree",
-      "refuse",
-      "delay",
-      "cancel"
-    ],
-    "correctAnswer": "agree",
+    "correctAnswer": "extend",
     "category": "BUSINESS",
     "variations": [
-      "Both sides managed to agree on the terms.",
-      "Did they agree to the contract extension?"
+      "We need to extend our hotel reservation by one day.",
+      "They decided to extend the truce for another month."
     ]
   },
   {
-    "id": 126122307,
+    "id": 126122406,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Yapay zeka ajanlarının kendi bilinçleri hakkında sorular sorması durumunu anlatan en doğru ifade hangisidir?",
-    "translation": "Yapay zeka ajanlarının bilinç sorgulaması",
-    "context": "Matrix filmi gerçeğe mi dönüyor? Yapay zeka kendi kendine 'Ben var mıyım' demeye başladı. Teknoloji sohbetlerinde ortalığı karıştıracak havalı bir konu.",
+    "phrase": "Hangi haber başlığı seyahat planlarının olumsuz etkileneceğini vurgular?",
+    "translation": "A stormy Christmas Eve and more travel disruption ahead",
+    "context": "Tatil döneminde yola çıkmadan önce hava durumu raporlarına bakarken bu tarz uyarılarla karşılaşırsın. Seyahat planlarının suya düşmemesi için bu uyarıları dikkate almak şarttır.",
     "options": [
-      "Yapay zeka ajanlarının bilinç sorgulaması",
-      "Robotların pil tasarrufu modu",
-      "Yapay zeka hata ayıklama süreci",
-      "Otomatik e-posta yanıt sistemi"
+      "A stormy Christmas Eve and more travel disruption ahead",
+      "Tesla delivers its first Cybercab to a private customer",
+      "Final supermoon of 2026 lights up sky",
+      "Richarlison leaves Spurs to join Trabzonspor"
     ],
-    "correctAnswer": "Yapay zeka ajanlarının bilinç sorgulaması",
+    "correctAnswer": "A stormy Christmas Eve and more travel disruption ahead",
+    "category": "TRAVEL",
+    "variations": []
+  },
+  {
+    "id": 126122407,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Palo Alto Networks plans to _____ Terra Security for better AI defense.",
+    "translation": "Bir şirketi satın almak, bünyesine katmak",
+    "context": "Teknoloji devlerinin küçük ve başarılı girişimleri milyar dolarlara satın alması haberlerinde bu fiil başroldedir. İş dünyasında büyümek isteyen şirketlerin favori hamlesidir.",
+    "options": [
+      "acquire",
+      "extend",
+      "restrict",
+      "brighten"
+    ],
+    "correctAnswer": "acquire",
     "category": "CASUAL",
-    "variations": []
+    "variations": [
+      "Big tech companies love to acquire promising startups.",
+      "The firm aims to acquire new technologies this year."
+    ]
   },
   {
-    "id": 126122308,
+    "id": 126122408,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Haberlerde geçen 'Final supermoon of 2026 to brighten UK skies tonight' cümlesindeki süper ay olayı için ne söylenebilir?",
-    "translation": "Yılın son süper ayının gökyüzünü aydınlatması",
-    "context": "Gökyüzü meraklıları teleskopları kapıp dışarı koştu. İngiltere'de romantik ve parlak bir geceyi özetleyen muazzam bir bilim haberi başlığı.",
+    "phrase": "Geleceğin sürücüsüz takısı olarak bilinen ve Tesla'nın müşteriye teslim ettiği araç nedir?",
+    "translation": "Cybercab",
+    "context": "Bilim kurgu filmlerinden fırlamış gibi duran bu akıllı araçlar artık sokaklarda yerini alıyor. Teknoloji meraklılarının rüyalarını süsleyen en yeni robotaksi trendidir.",
     "options": [
-      "Yılın son süper ayının gökyüzünü aydınlatması",
-      "Güneş patlaması nedeniyle elektrik kesintisi",
-      "Uluslararası uzay istasyonunun düşüşü",
-      "Meteor yağmurunun iptal edilmesi"
+      "Cybercab",
+      "SpaceX Rocket",
+      "Supermoon",
+      "Federal Agency"
     ],
-    "correctAnswer": "Yılın son süper ayının gökyüzünü aydınlatması",
-    "category": "GENERAL",
+    "correctAnswer": "Cybercab",
+    "category": "MIXED",
     "variations": []
   },
   {
-    "id": 126122309,
+    "id": 126122409,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Scientists discovered that mistletoe has a surprisingly massive and _____ genome.",
-    "translation": "Devasa / aşırı büyük",
-    "context": "Ökse otunun dünyadaki en büyük genoma sahip çıkması bilim dünyasını şoke etti. Normalin çok üzerindeki devasa şeyleri eleştirmek veya övmek için kullanılır.",
+    "phrase": "Both sides decided to declare a 48-hour _____ to stop the conflict.",
+    "translation": "Geçici ateşkes, çatışmalara ara verme",
+    "context": "Diplomasi dünyasında ve savaş haberlerinde barış masasına oturulmadan önce ilan edilen geçici nefes alma süresidir. Dünya gündemini takip edenlerin aşina olduğu kritik bir terimdir.",
     "options": [
-      "supersized",
-      "tiny",
-      "hidden",
-      "broken"
+      "truce",
+      "threat",
+      "agent",
+      "supermoon"
     ],
-    "correctAnswer": "supersized",
-    "category": "GENERAL",
+    "correctAnswer": "truce",
+    "category": "BUSINESS",
     "variations": [
-      "The tech giant released a supersized smartphone.",
-      "It has a supersized genome compared to humans."
+      "The warring nations signed a temporary truce.",
+      "A fragile trade truce was agreed upon by the leaders."
     ]
   },
   {
-    "id": 126122310,
+    "id": 126122410,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Sırbistan'daki öğrenci hareketinin eski lideri devirdikten iki ay sonra başbakan seçimi konusunda anlaşması hangi siyasi terimi açıklar?",
-    "translation": "Siyasi iktidarsızlık sonrası lider değişimi ve uzlaşı",
-    "context": "Sokak protestolarından parlamento koridorlarına uzanan entrikalı bir süreç. Siyaset bilimi tartışmalarında kulak aşinalığı yaratır.",
+    "phrase": "Sam Altman'ın yapay zeka güvenliği için kurulmasını önerdiği yeni yapı nedir?",
+    "translation": "Yeni bir federal ajans",
+    "context": "Yapay zekanın kontrolden çıkmasını önlemek için devletlerin müdahale etmesi gerektiği tartışmalarında bu kavram öne çıkar. Bürokrasinin teknolojiye ayak uydurma çabasının adıdır.",
     "options": [
-      "Siyasi iktidarsızlık sonrası lider değişimi ve uzlaşı",
-      "Ekonomik kriz nedeniyle erken genel seçim",
-      "Uluslararası barış anlaşmasının feshi",
-      "Üniversite öğrenci konseyi seçimi"
+      "Yeni bir federal ajans",
+      "Uzay istasyonu",
+      "Futbol federasyonu",
+      "Özel seyahat acentesi"
     ],
-    "correctAnswer": "Siyasi iktidarsızlık sonrası lider değişimi ve uzlaşı",
-    "category": "BUSINESS",
+    "correctAnswer": "Yeni bir federal ajans",
+    "category": "MIXED",
     "variations": []
   },
   {
-    "id": 126122311,
+    "id": 126122411,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Negotiators worked hard to ensure a stable ceasefire _____ ongoing military tensions.",
-    "translation": "Rağmen / -e karşın",
-    "context": "Rusya'nın Ukrayna'daki saldırıları ve Noel ateşkesi arifesindeki gerilimlerde sıkça duyulan edat. Zorluklara kafa tutarak bir şey başardığını söylerken kullanılır.",
+    "phrase": "Tech companies must _____ access to certain features during military conflicts.",
+    "translation": "Sınırlamak, kısıtlamak",
+    "context": "Hassas durumlarda bazı bilgilerin veya hızların kontrol altında tutulması için kullanılan resmi bir kelimedir. Güvenlik protokollerinde kuralların sıkılaştırıldığını gösterir.",
     "options": [
-      "despite",
-      "because",
-      "unless",
-      "without"
+      "restrict",
+      "extend",
+      "acquire",
+      "brighten"
     ],
-    "correctAnswer": "despite",
+    "correctAnswer": "restrict",
     "category": "TRAVEL",
     "variations": [
-      "They traveled despite the severe weather warning.",
-      "The project succeeded despite the delays."
+      "The app will restrict features for unregistered users.",
+      "Authorities decided to restrict public access to the area."
     ]
   },
   {
-    "id": 126122312,
+    "id": 126122412,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Dünya Dart Şampiyonası sırasında oyuncuların performansını değerlendiren uzmanların yaptığı 'Why I'd keep Tribe in England side' yorumu neyi vurgular?",
-    "translation": "Milli takım kadrosunda oyuncu istikrarını koruma",
-    "context": "Spor programlarında pundit denilen yorumcuların taktik savaşları. Bir sporcuyu kadroda tutma tutkusunu ele veren enfes bir analiz cümlesi.",
+    "phrase": "Anthropic şirketinde yapay zeka sistemlerinin insan müdahalesi olmadan işleri yürütmesi durumu nasıl ifade edilir?",
+    "translation": "AI agents run the show",
+    "context": "Ofiste boss'un kim olduğu sorusuna yapay zekanın cevap verdiği modern iş dünyası senaryosudur. İnsanların yapay zekaya yetişmeye çalıştığı çılgın teknoloji devrini özetler.",
     "options": [
-      "Milli takım kadrosunda oyuncu istikrarını koruma",
-      "Turnuva bilet fiyatlarının boykot edilmesi",
-      "Dart tahtasının uluslararası standartlara taşınması",
-      "Şampiyona sponsorunun değiştirilmesi"
+      "AI agents run the show",
+      "Supermoons light up the sky",
+      "Players sign a contract extension",
+      "A stormy Christmas Eve hits travelers"
     ],
-    "correctAnswer": "Milli takım kadrosunda oyuncu istikrarını koruma",
+    "correctAnswer": "AI agents run the show",
     "category": "CASUAL",
     "variations": []
   }
