@@ -1,224 +1,224 @@
 [
   {
-    "id": 126122401,
+    "id": 126122501,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "A stormy Christmas Eve will _____ travel for millions.",
-    "translation": "Seyahati aksatmak, seyahat kesintisine neden olmak",
-    "context": "Noel aramasında uçak biletin yanarsa veya tatil yolunda kar fırtınasına yakalanırsan havalimanında bu kelimeyi sıkça duyarsın. Kötü hava şartlarının planlarını altüst ettiği anların favori kelimesidir.",
+    "phrase": "We need to _____ our pet's daily vitals with a smart app.",
+    "translation": "evcil hayvanımızın hayati belirtilerini akıllı bir uygulamayla takip etmek",
+    "context": "Teknoloji dünyasında evcil hayvan sağlığı trend olurken, sokakta veya kafede 'Let's track our pet's health' diyerek bu pratik ifadeyi havalı bir şekilde kullanabilirsin!",
     "options": [
-      "disrupt",
-      "travel",
-      "extend",
-      "agree"
+      "track",
+      "destroy",
+      "ignore",
+      "forget"
     ],
-    "correctAnswer": "disrupt",
+    "correctAnswer": "track",
     "category": "TRAVEL",
     "variations": [
-      "Bad weather can disrupt your weekend holiday plans.",
-      "The storm will disrupt flights across the country."
+      "You should track your fitness goals every day.",
+      "Can we track the package delivery status?"
     ]
   },
   {
-    "id": 126122402,
+    "id": 126122502,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Elon Musk's SpaceX şirketi Ukrayna'da drone savaşları nedeniyle neyi kısıtladı?",
-    "translation": "Uydu hızları",
-    "context": "Teknoloji haberlerinde SpaceX ve Starlink gibi uzay devlerinin hız sınırlandırmaları yapması sıkça gündeme gelir. İnternetin yavaşladığı o sinir bozucu anları anlatırken bu terimi hatırlayabilirsin.",
-    "options": [
-      "Uydu hızları",
-      "Uçuş biletleri",
-      "Süper ay görüntüleri",
-      "Futbol transferleri"
-    ],
-    "correctAnswer": "Uydu hızları",
     "category": "BUSINESS",
+    "phrase": "Roblox şirketinin Teksas'taki çocuk güvenliği davasını sonlandırmak için ödeyeceği 75 milyon dolarlık anlaşma bedeli (settlement) için hangi ifade kullanılır?",
+    "translation": "Para cezası veya anlaşma bedeli ödemek",
+    "context": "İş dünyasında şirketler mahkeme masraflarından kaçmak için 'pay to settle' yani anlaşma bedeli öderler. Toplantılarda CEO'lar bu tarz finansal terimleri çok sever!",
+    "options": [
+      "to pay a settlement",
+      "to win a free ticket",
+      "to buy a new pet",
+      "to lose a game"
+    ],
+    "correctAnswer": "to pay a settlement",
     "variations": []
   },
   {
-    "id": 126122403,
+    "id": 126122503,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The final supermoon of 2026 will _____ the night sky.",
-    "translation": "Gökyüzünü aydınlatmak",
-    "context": "Doğa kamplarında veya gece yürüyüşlerinde gökyüzündeki devasa dolunayı görünce hayran kalırsın. İşte bu büyüleyici anları kafede arkadaşına anlatırken bu fiili tam yerinde kullanırsın.",
+    "phrase": "The football player signed a brand new _____ with the club.",
+    "translation": "kulüple yepyeni bir sözleşme imzalamak",
+    "context": "Transfer sezonunda spor barlarında maç izlerken 'Did he sign a new deal?' diye sormak taraftarların favori eğlencesidir!",
     "options": [
-      "brighten",
-      "disrupt",
-      "transfer",
-      "acquire"
+      "deal",
+      "storm",
+      "crab",
+      "bomb"
     ],
-    "correctAnswer": "brighten",
+    "correctAnswer": "deal",
     "category": "CASUAL",
     "variations": [
-      "The full moon will brighten the dark night.",
-      "Neon lights brighten the city streets at night."
+      "We made a great business deal today.",
+      "She signed the deal yesterday morning."
     ]
   },
   {
-    "id": 126122404,
+    "id": 126122504,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Futbol dünyasında bir kulübün başka bir takımdan oyuncu satın alması veya kiralamasına ne denir?",
-    "translation": "Transfer",
-    "context": "Futbol pazarında takımlar yıldız oyuncuları kadrosuna katmak için milyonlar harcar. Transfer döneminde televizyon başından kalkmayanların en iyi bildiği kelimedir.",
-    "options": [
-      "Transfer",
-      "Cybercab",
-      "Supermoon",
-      "Truce"
-    ],
-    "correctAnswer": "Transfer",
     "category": "MIXED",
+    "phrase": "Noel Günü'nde Noel Adası'nda (Christmas Island) 100 milyon yengeçle karşılaşan birinin yapacağı ilk şey ne olmalıdır?",
+    "translation": "Yengeç istilası veya kalabalığı karşısında şaşkına dönmek",
+    "context": "Doğa belgesellerinde sıkça geçen 'crab migration' yani yengeç göçü, seyahat ederken karşına çıkabilecek en tuhaf ve eğlenceli manzaralardan biridir.",
+    "options": [
+      "Watching millions of migrating crabs",
+      "Eating a big pizza",
+      "Driving a fast car",
+      "Sleeping all day"
+    ],
+    "correctAnswer": "Watching millions of migrating crabs",
     "variations": []
   },
   {
-    "id": 126122405,
+    "id": 126122505,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "US and China agreed to _____ their trade deal for six months.",
-    "translation": "Anlaşmayı veya süreyi uzatmak",
-    "context": "İş dünyasında veya günlük hayatta süre yetmediğinde kullanılan havalı bir ifadedir. Kafede oturma süreni uzatmak istediğinde veya şirketler sözleşme yenilediğinde bu kelime havada uçuşur.",
+    "phrase": "Heavy Christmas Eve storms caused severe flight _____ in the United States.",
+    "translation": "Noel arifesindeki fırtınaların Amerika'da uçuş kaosu yaratması",
+    "context": "Havaalanında mahsur kaldığında görevliye 'Is there any flight delay or chaos?' diye sorarken bu kelime hayat kurtarır!",
     "options": [
-      "extend",
-      "disrupt",
-      "restrict",
-      "acquire"
+      "chaos",
+      "peace",
+      "harmony",
+      "silence"
     ],
-    "correctAnswer": "extend",
-    "category": "BUSINESS",
-    "variations": [
-      "We need to extend our hotel reservation by one day.",
-      "They decided to extend the truce for another month."
-    ]
-  },
-  {
-    "id": 126122406,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Hangi haber başlığı seyahat planlarının olumsuz etkileneceğini vurgular?",
-    "translation": "A stormy Christmas Eve and more travel disruption ahead",
-    "context": "Tatil döneminde yola çıkmadan önce hava durumu raporlarına bakarken bu tarz uyarılarla karşılaşırsın. Seyahat planlarının suya düşmemesi için bu uyarıları dikkate almak şarttır.",
-    "options": [
-      "A stormy Christmas Eve and more travel disruption ahead",
-      "Tesla delivers its first Cybercab to a private customer",
-      "Final supermoon of 2026 lights up sky",
-      "Richarlison leaves Spurs to join Trabzonspor"
-    ],
-    "correctAnswer": "A stormy Christmas Eve and more travel disruption ahead",
-    "category": "TRAVEL",
-    "variations": []
-  },
-  {
-    "id": 126122407,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Palo Alto Networks plans to _____ Terra Security for better AI defense.",
-    "translation": "Bir şirketi satın almak, bünyesine katmak",
-    "context": "Teknoloji devlerinin küçük ve başarılı girişimleri milyar dolarlara satın alması haberlerinde bu fiil başroldedir. İş dünyasında büyümek isteyen şirketlerin favori hamlesidir.",
-    "options": [
-      "acquire",
-      "extend",
-      "restrict",
-      "brighten"
-    ],
-    "correctAnswer": "acquire",
-    "category": "CASUAL",
-    "variations": [
-      "Big tech companies love to acquire promising startups.",
-      "The firm aims to acquire new technologies this year."
-    ]
-  },
-  {
-    "id": 126122408,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Geleceğin sürücüsüz takısı olarak bilinen ve Tesla'nın müşteriye teslim ettiği araç nedir?",
-    "translation": "Cybercab",
-    "context": "Bilim kurgu filmlerinden fırlamış gibi duran bu akıllı araçlar artık sokaklarda yerini alıyor. Teknoloji meraklılarının rüyalarını süsleyen en yeni robotaksi trendidir.",
-    "options": [
-      "Cybercab",
-      "SpaceX Rocket",
-      "Supermoon",
-      "Federal Agency"
-    ],
-    "correctAnswer": "Cybercab",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126122409,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Both sides decided to declare a 48-hour _____ to stop the conflict.",
-    "translation": "Geçici ateşkes, çatışmalara ara verme",
-    "context": "Diplomasi dünyasında ve savaş haberlerinde barış masasına oturulmadan önce ilan edilen geçici nefes alma süresidir. Dünya gündemini takip edenlerin aşina olduğu kritik bir terimdir.",
-    "options": [
-      "truce",
-      "threat",
-      "agent",
-      "supermoon"
-    ],
-    "correctAnswer": "truce",
-    "category": "BUSINESS",
-    "variations": [
-      "The warring nations signed a temporary truce.",
-      "A fragile trade truce was agreed upon by the leaders."
-    ]
-  },
-  {
-    "id": 126122410,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Sam Altman'ın yapay zeka güvenliği için kurulmasını önerdiği yeni yapı nedir?",
-    "translation": "Yeni bir federal ajans",
-    "context": "Yapay zekanın kontrolden çıkmasını önlemek için devletlerin müdahale etmesi gerektiği tartışmalarında bu kavram öne çıkar. Bürokrasinin teknolojiye ayak uydurma çabasının adıdır.",
-    "options": [
-      "Yeni bir federal ajans",
-      "Uzay istasyonu",
-      "Futbol federasyonu",
-      "Özel seyahat acentesi"
-    ],
-    "correctAnswer": "Yeni bir federal ajans",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126122411,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Tech companies must _____ access to certain features during military conflicts.",
-    "translation": "Sınırlamak, kısıtlamak",
-    "context": "Hassas durumlarda bazı bilgilerin veya hızların kontrol altında tutulması için kullanılan resmi bir kelimedir. Güvenlik protokollerinde kuralların sıkılaştırıldığını gösterir.",
-    "options": [
-      "restrict",
-      "extend",
-      "acquire",
-      "brighten"
-    ],
-    "correctAnswer": "restrict",
+    "correctAnswer": "chaos",
     "category": "TRAVEL",
     "variations": [
-      "The app will restrict features for unregistered users.",
-      "Authorities decided to restrict public access to the area."
+      "Holiday shopping creates total chaos in the mall.",
+      "Traffic chaos started after heavy rain."
     ]
   },
   {
-    "id": 126122412,
+    "id": 126122506,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "category": "BUSINESS",
+    "phrase": "Yapay zeka şairlerin kapitalizm karşıtı duruşunu savunan makaleler için kullanılan 'anti-capitalist poet AI agents' ifadesi iş dünyasında neyi temsil eder?",
+    "translation": "Sistem eleştirisi yapan yapay zeka ajanları",
+    "context": "Modern iş dünyasında teknoloji ve felsefe artık kol kola. 'AI ethics' tartışmalarında bu tarz yenilikçi kavramlar kahve molalarının vazgeçilmezidir.",
+    "options": [
+      "AI systems questioning traditional economic models",
+      "Robots selling coffee in the office",
+      "Computers playing chess all day",
+      "Smartphones with longer battery life"
+    ],
+    "correctAnswer": "AI systems questioning traditional economic models",
+    "variations": []
+  },
+  {
+    "id": 126122507,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The boxer suffered a massive knockout loss and had to _____ from the ring.",
+    "translation": "boksörün nakavt olup ringden çekilmesi",
+    "context": "Dövüş sporları gecelerinde arkadaşlarla heyecanla bağırırken 'What a huge KO loss!' diyerek olayın şokunu ifade edebilirsin.",
+    "options": [
+      "retire",
+      "dance",
+      "sing",
+      "smile"
+    ],
+    "correctAnswer": "retire",
+    "category": "CASUAL",
+    "variations": [
+      "He had to retire early due to a knee injury.",
+      "Champions never retire after a single defeat."
+    ]
+  },
+  {
+    "id": 126122508,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "category": "MIXED",
+    "phrase": "Cep telefonlarına ve teknolojiye bakarken bu yıl insanlara hissettirilen o garip ruh halini anlatan 'Tech made us feel insane' cümlesinin en iyi karşılığı nedir?",
+    "translation": "Teknolojinin insanları deliye döndürmesi",
+    "context": "Sosyal medyada sürekli akışa (feed) bakmaktan kafayı yediğimizde kendi kendimize 'Technology is making me insane!' diye haykırmak çok doğaldır.",
+    "options": [
+      "Technology drove people crazy with constant updates",
+      "Tech products became cheaper this year",
+      "Phones started working much faster",
+      "Computers learned how to cook meals"
+    ],
+    "correctAnswer": "Technology drove people crazy with constant updates",
+    "variations": []
+  },
+  {
+    "id": 126122509,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Soldiers near the front line remain on _____ combat alert during the holiday truce.",
+    "translation": "cephe hattındaki askerlerin sürekli muharebe alarmında olması",
+    "context": "Haberlerde ve askeri strateji belgesellerinde geçen bu ciddi kalıp, gergin ve dikkat gerektiren anları ifade etmek için kullanılır.",
+    "options": [
+      "constant",
+      "occasional",
+      "lazy",
+      "gentle"
+    ],
+    "correctAnswer": "constant",
+    "category": "TRAVEL",
+    "variations": [
+      "We faced constant rain during our camping trip.",
+      "She lives under constant pressure at work."
+    ]
+  },
+  {
+    "id": 126122510,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Anthropic şirketinde yapay zeka sistemlerinin insan müdahalesi olmadan işleri yürütmesi durumu nasıl ifade edilir?",
-    "translation": "AI agents run the show",
-    "context": "Ofiste boss'un kim olduğu sorusuna yapay zekanın cevap verdiği modern iş dünyası senaryosudur. İnsanların yapay zekaya yetişmeye çalıştığı çılgın teknoloji devrini özetler.",
+    "category": "BUSINESS",
+    "phrase": "İngiliz kriket oyuncusunun acil göz ameliyatı sonrasında serinin geri kalanından çıkarılması (ruled out) iş projelerinde hangi duruma benzer?",
+    "translation": "Bir projenin veya kişinin kadro dışı kalması",
+    "context": "Kurumsal hayatta bir çalışan sağlık sorunları nedeniyle projeden çıkarıldığında yöneticiler 'He has been ruled out for this quarter' derler.",
     "options": [
-      "AI agents run the show",
-      "Supermoons light up the sky",
-      "Players sign a contract extension",
-      "A stormy Christmas Eve hits travelers"
+      "Being permanently removed from active duty or roster",
+      "Getting a promotion to a higher managerial level",
+      "Winning an award for best performance of the year",
+      "Taking a long paid vacation in the Caribbean"
     ],
-    "correctAnswer": "AI agents run the show",
+    "correctAnswer": "Being permanently removed from active duty or roster",
+    "variations": []
+  },
+  {
+    "id": 126122511,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Both nations agreed to _____ a fragile truce as Christmas approached.",
+    "translation": "iki ülkenin Noel yaklaşırken kırılgan bir ateşkesi sürdürmesi",
+    "context": "Diplomasi ve uluslararası ilişkiler haberlerinde barışı korumak adına antlaşmalara uymak için 'observe a truce' fiili kullanılır.",
+    "options": [
+      "observe",
+      "break",
+      "forget",
+      "ignore"
+    ],
+    "correctAnswer": "observe",
     "category": "CASUAL",
+    "variations": [
+      "Citizens must observe local traffic rules.",
+      "We should observe nature without disturbing it."
+    ]
+  },
+  {
+    "id": 126122512,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "category": "MIXED",
+    "phrase": "Kinşasa'daki felaket ve Noel Adaları'ndaki yengeç istilası gibi dünyadaki zıt olayları özetleyen en havalı İngilizce deyim hangisidir?",
+    "translation": "Dünyanın bir ucunda trajedi varken diğer ucunda doğa olaylarının olması",
+    "context": "Küresel haberleri takip ederken dünyanın ne kadar çılgın ve dengesiz bir yer olduğunu vurgulamak için bu tarz edebi ve felsefi cümleler kurulur.",
+    "options": [
+      "The world is full of contrasting extremes at once",
+      "Everything in nature happens for a boring reason",
+      "Global news is always predictable and simple",
+      "Noel Island is the only interesting place on Earth"
+    ],
+    "correctAnswer": "The world is full of contrasting extremes at once",
     "variations": []
   }
 ]
