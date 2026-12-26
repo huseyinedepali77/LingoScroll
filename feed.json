@@ -1,224 +1,242 @@
 [
   {
-    "id": 126122501,
+    "id": 126122601,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "We need to _____ our pet's daily vitals with a smart app.",
-    "translation": "evcil hayvanımızın hayati belirtilerini akıllı bir uygulamayla takip etmek",
-    "context": "Teknoloji dünyasında evcil hayvan sağlığı trend olurken, sokakta veya kafede 'Let's track our pet's health' diyerek bu pratik ifadeyi havalı bir şekilde kullanabilirsin!",
+    "phrase": "Severe storms _____ thousands of people without power on Christmas Day.",
+    "translation": "bırakmak, mahrum bırakmak",
+    "context": "Haberlerde fırtınalar yüzünden binlerce insanın elektriksiz kaldığını anlatırken kullanılan harika bir fiil. Günlük hayatta birini şaşkın veya zor durumda bıraktığında da yapıştır gitsin!",
     "options": [
-      "track",
-      "destroy",
-      "ignore",
-      "forget"
+      "leave",
+      "make",
+      "take",
+      "give"
     ],
-    "correctAnswer": "track",
+    "correctAnswer": "leave",
     "category": "TRAVEL",
     "variations": [
-      "You should track your fitness goals every day.",
-      "Can we track the package delivery status?"
+      "Heavy snow will leave you stranded at the airport.",
+      "The sudden rain can leave travelers with no tickets."
     ]
   },
   {
-    "id": 126122502,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "category": "BUSINESS",
-    "phrase": "Roblox şirketinin Teksas'taki çocuk güvenliği davasını sonlandırmak için ödeyeceği 75 milyon dolarlık anlaşma bedeli (settlement) için hangi ifade kullanılır?",
-    "translation": "Para cezası veya anlaşma bedeli ödemek",
-    "context": "İş dünyasında şirketler mahkeme masraflarından kaçmak için 'pay to settle' yani anlaşma bedeli öderler. Toplantılarda CEO'lar bu tarz finansal terimleri çok sever!",
-    "options": [
-      "to pay a settlement",
-      "to win a free ticket",
-      "to buy a new pet",
-      "to lose a game"
-    ],
-    "correctAnswer": "to pay a settlement",
-    "variations": []
-  },
-  {
-    "id": 126122503,
+    "id": 126122602,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The football player signed a brand new _____ with the club.",
-    "translation": "kulüple yepyeni bir sözleşme imzalamak",
-    "context": "Transfer sezonunda spor barlarında maç izlerken 'Did he sign a new deal?' diye sormak taraftarların favori eğlencesidir!",
+    "phrase": "I am spending Christmas Day on an island with 100 million _____.",
+    "translation": "yengeçler",
+    "context": "Noel'i 100 milyon yengeçle kutlayan şanslı (ya da tuhaf!) bir uzay/bilim habercisinin eğlenceli cümlesi. Sokakta arkadaşlarını trollemek için sahilde yengeçleri saydığını söylerken kullanabilirsin.",
     "options": [
-      "deal",
-      "storm",
-      "crab",
-      "bomb"
+      "crabs",
+      "dogs",
+      "cats",
+      "birds"
     ],
-    "correctAnswer": "deal",
+    "correctAnswer": "crabs",
     "category": "CASUAL",
     "variations": [
-      "We made a great business deal today.",
-      "She signed the deal yesterday morning."
+      "Those tiny crabs are running fast on the beach.",
+      "Be careful, don't let the crabs pinch your toes."
     ]
   },
   {
-    "id": 126122504,
-    "type": "QUIZ_MULTIPLE_CHOICE",
+    "id": 126122603,
+    "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "category": "MIXED",
-    "phrase": "Noel Günü'nde Noel Adası'nda (Christmas Island) 100 milyon yengeçle karşılaşan birinin yapacağı ilk şey ne olmalıdır?",
-    "translation": "Yengeç istilası veya kalabalığı karşısında şaşkına dönmek",
-    "context": "Doğa belgesellerinde sıkça geçen 'crab migration' yani yengeç göçü, seyahat ederken karşına çıkabilecek en tuhaf ve eğlenceli manzaralardan biridir.",
+    "phrase": "England made an excellent start to the second _____ in cricket.",
+    "translation": "kriket maçı serisi",
+    "context": "Spor haberlerinde test maçlarının heyecanını yaşarken kullanılan temel bir terim. İngilizlerin krikette harika başlangıç yaptığını kahvehanede veya barda satmak birebir!",
     "options": [
-      "Watching millions of migrating crabs",
-      "Eating a big pizza",
-      "Driving a fast car",
-      "Sleeping all day"
+      "test",
+      "match",
+      "game",
+      "play"
     ],
-    "correctAnswer": "Watching millions of migrating crabs",
-    "variations": []
+    "correctAnswer": "test",
+    "category": "BUSINESS",
+    "variations": [
+      "The cricket test is starting early in the morning.",
+      "Our team won the first test without any trouble."
+    ]
   },
   {
-    "id": 126122505,
+    "id": 126122604,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "The defense minister admits failures over a tragic _____ death.",
+    "translation": "asker",
+    "context": "Dünya gündemindeki resmi açıklamalarda sıkça geçen 'soldier' kelimesi. Askeri haberlerde veya aksiyon filmlerinde kulakların kesinlikle aşina olduğu sevimli ama ciddi bir kelime.",
+    "options": [
+      "soldier",
+      "teacher",
+      "doctor",
+      "driver"
+    ],
+    "correctAnswer": "soldier",
+    "category": "MIXED",
+    "variations": [
+      "Every soldier must follow strict rules in the camp.",
+      "The brave soldier returned home safely for Christmas."
+    ]
+  },
+  {
+    "id": 126122605,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Heavy Christmas Eve storms caused severe flight _____ in the United States.",
-    "translation": "Noel arifesindeki fırtınaların Amerika'da uçuş kaosu yaratması",
-    "context": "Havaalanında mahsur kaldığında görevliye 'Is there any flight delay or chaos?' diye sorarken bu kelime hayat kurtarır!",
+    "phrase": "Russia resumes military _____ across Ukraine after the ceasefire.",
+    "translation": "saldırı patlamaları, hava akınları",
+    "context": "Dünya haberlerinde ateşkes sonrası yeniden başlayan askeri operasyonları ve hava saldırılarını ifade etmek için kullanılan çarpıcı bir kelime.",
+    "options": [
+      "strikes",
+      "parties",
+      "walks",
+      "talks"
+    ],
+    "correctAnswer": "strikes",
+    "category": "BUSINESS",
+    "variations": [
+      "Air strikes caused massive damage to the city center.",
+      "Workers announced a series of sudden strikes today."
+    ]
+  },
+  {
+    "id": 126122606,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Maven Pet tracks your dog vitals so you can _____ them over with AI.",
+    "translation": "tartışmak, uzun uzun düşünmek",
+    "context": "Teknoloji dünyasında evcil hayvanların sağlık verilerini yapay zeka ile masaya yatırıp incelemek anlamında kullanılan popüler bir deyimsel fiil.",
+    "options": [
+      "chew",
+      "throw",
+      "burn",
+      "pull"
+    ],
+    "correctAnswer": "chew",
+    "category": "CASUAL",
+    "variations": [
+      "Let us chew over this new tech idea tomorrow.",
+      "He likes to chew over his problems before sleeping."
+    ]
+  },
+  {
+    "id": 126122607,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Christmas Eve storms brought flight _____ and flood warnings.",
+    "translation": "kaos, kargaşa",
+    "context": "Seyahat ederken uçuşların iptal olmasıyla yaşanan o büyük havalimanı kargaşasını ve tam anlamıyla 'chaos' durumunu özetleyen harika bir sözcük.",
     "options": [
       "chaos",
       "peace",
-      "harmony",
-      "silence"
+      "order",
+      "calm"
     ],
     "correctAnswer": "chaos",
     "category": "TRAVEL",
     "variations": [
-      "Holiday shopping creates total chaos in the mall.",
-      "Traffic chaos started after heavy rain."
+      "Bad weather created total chaos at the airport.",
+      "Traffic chaos delayed my bus for three hours."
     ]
   },
   {
-    "id": 126122506,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "category": "BUSINESS",
-    "phrase": "Yapay zeka şairlerin kapitalizm karşıtı duruşunu savunan makaleler için kullanılan 'anti-capitalist poet AI agents' ifadesi iş dünyasında neyi temsil eder?",
-    "translation": "Sistem eleştirisi yapan yapay zeka ajanları",
-    "context": "Modern iş dünyasında teknoloji ve felsefe artık kol kola. 'AI ethics' tartışmalarında bu tarz yenilikçi kavramlar kahve molalarının vazgeçilmezidir.",
-    "options": [
-      "AI systems questioning traditional economic models",
-      "Robots selling coffee in the office",
-      "Computers playing chess all day",
-      "Smartphones with longer battery life"
-    ],
-    "correctAnswer": "AI systems questioning traditional economic models",
-    "variations": []
-  },
-  {
-    "id": 126122507,
+    "id": 126122608,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "The boxer suffered a massive knockout loss and had to _____ from the ring.",
-    "translation": "boksörün nakavt olup ringden çekilmesi",
-    "context": "Dövüş sporları gecelerinde arkadaşlarla heyecanla bağırırken 'What a huge KO loss!' diyerek olayın şokunu ifade edebilirsin.",
+    "phrase": "Australia reached 81-3 as _____ affected the third cricket test.",
+    "translation": "yağmur, yağış",
+    "context": "Spor müsabakalarında maçın orta yerinde bastıran ve oyunun ritmini bozan o sinir bozucu yağmur durumu için kullanılan temel doğa olayı.",
     "options": [
-      "retire",
-      "dance",
-      "sing",
-      "smile"
+      "rain",
+      "sun",
+      "wind",
+      "dust"
     ],
-    "correctAnswer": "retire",
-    "category": "CASUAL",
+    "correctAnswer": "rain",
+    "category": "MIXED",
     "variations": [
-      "He had to retire early due to a knee injury.",
-      "Champions never retire after a single defeat."
+      "Heavy rain stopped the match immediately.",
+      "We had to run inside because of the sudden rain."
     ]
   },
   {
-    "id": 126122508,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "category": "MIXED",
-    "phrase": "Cep telefonlarına ve teknolojiye bakarken bu yıl insanlara hissettirilen o garip ruh halini anlatan 'Tech made us feel insane' cümlesinin en iyi karşılığı nedir?",
-    "translation": "Teknolojinin insanları deliye döndürmesi",
-    "context": "Sosyal medyada sürekli akışa (feed) bakmaktan kafayı yediğimizde kendi kendimize 'Technology is making me insane!' diye haykırmak çok doğaldır.",
-    "options": [
-      "Technology drove people crazy with constant updates",
-      "Tech products became cheaper this year",
-      "Phones started working much faster",
-      "Computers learned how to cook meals"
-    ],
-    "correctAnswer": "Technology drove people crazy with constant updates",
-    "variations": []
-  },
-  {
-    "id": 126122509,
+    "id": 126122609,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Soldiers near the front line remain on _____ combat alert during the holiday truce.",
-    "translation": "cephe hattındaki askerlerin sürekli muharebe alarmında olması",
-    "context": "Haberlerde ve askeri strateji belgesellerinde geçen bu ciddi kalıp, gergin ve dikkat gerektiren anları ifade etmek için kullanılır.",
+    "phrase": "2026 was the year AI pace-_____ became a major trend.",
+    "translation": "bırakma, işi asma, erken ayrılma",
+    "context": "Teknoloji dünyasında yapay zeka hızına ayak uyduramayıp tükenmişlik yaşayarak trendleri sessizce terk etme olayına verilen son moda tabir.",
     "options": [
-      "constant",
-      "occasional",
-      "lazy",
-      "gentle"
+      "quitting",
+      "running",
+      "jumping",
+      "flying"
     ],
-    "correctAnswer": "constant",
+    "correctAnswer": "quitting",
+    "category": "BUSINESS",
+    "variations": [
+      "Pace-quitting is the new corporate burnout style.",
+      "His pace-quitting surprised all his tech teammates."
+    ]
+  },
+  {
+    "id": 126122610,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "KSI face-off shows Paul really _____ me before the fight.",
+    "translation": "küçümsemek, hafife almak",
+    "context": "Dövüş sporları magazininde ve viral röportajlarda rakiplerin birbirini aşağıda görmesi, hafife alması durumunu anlatan muazzam bir fiil.",
+    "options": [
+      "underestimated",
+      "overcooked",
+      "overloaded",
+      "undertook"
+    ],
+    "correctAnswer": "underestimated",
+    "category": "CASUAL",
+    "variations": [
+      "Never underestimate your opponent in the ring.",
+      "She underestimated the difficulty of the coding test."
+    ]
+  },
+  {
+    "id": 126122611,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The European _____ of 2026 reached billion-dollar valuations.",
+    "translation": "milyar doları aşan start-up / girişim şirketi",
+    "context": "Finans ve teknoloji dünyasında henüz halka arz edilmemiş ama değeri 1 milyar doları aşan nadide efsanevi girişimler için kullanılan unvan.",
+    "options": [
+      "unicorns",
+      "dragons",
+      "giants",
+      "titans"
+    ],
+    "correctAnswer": "unicorns",
     "category": "TRAVEL",
     "variations": [
-      "We faced constant rain during our camping trip.",
-      "She lives under constant pressure at work."
+      "Tech unicorns are changing the European market.",
+      "Every startup founder dreams of becoming a unicorn."
     ]
   },
   {
-    "id": 126122510,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "category": "BUSINESS",
-    "phrase": "İngiliz kriket oyuncusunun acil göz ameliyatı sonrasında serinin geri kalanından çıkarılması (ruled out) iş projelerinde hangi duruma benzer?",
-    "translation": "Bir projenin veya kişinin kadro dışı kalması",
-    "context": "Kurumsal hayatta bir çalışan sağlık sorunları nedeniyle projeden çıkarıldığında yöneticiler 'He has been ruled out for this quarter' derler.",
-    "options": [
-      "Being permanently removed from active duty or roster",
-      "Getting a promotion to a higher managerial level",
-      "Winning an award for best performance of the year",
-      "Taking a long paid vacation in the Caribbean"
-    ],
-    "correctAnswer": "Being permanently removed from active duty or roster",
-    "variations": []
-  },
-  {
-    "id": 126122511,
+    "id": 126122612,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Both nations agreed to _____ a fragile truce as Christmas approached.",
-    "translation": "iki ülkenin Noel yaklaşırken kırılgan bir ateşkesi sürdürmesi",
-    "context": "Diplomasi ve uluslararası ilişkiler haberlerinde barışı korumak adına antlaşmalara uymak için 'observe a truce' fiili kullanılır.",
+    "phrase": "In defense of OpenAI anti-capitalist poet AI _____.",
+    "translation": "aracı programlar, yapay zeka ajanları",
+    "context": "Yapay zeka ekosisteminde kullanıcı adına işlem yapan o akıllı otonom yazılım birimlerini ve asistanları ifade eden en popüler kelime.",
     "options": [
-      "observe",
-      "break",
-      "forget",
-      "ignore"
+      "agents",
+      "actors",
+      "authors",
+      "artists"
     ],
-    "correctAnswer": "observe",
-    "category": "CASUAL",
-    "variations": [
-      "Citizens must observe local traffic rules.",
-      "We should observe nature without disturbing it."
-    ]
-  },
-  {
-    "id": 126122512,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
+    "correctAnswer": "agents",
     "category": "MIXED",
-    "phrase": "Kinşasa'daki felaket ve Noel Adaları'ndaki yengeç istilası gibi dünyadaki zıt olayları özetleyen en havalı İngilizce deyim hangisidir?",
-    "translation": "Dünyanın bir ucunda trajedi varken diğer ucunda doğa olaylarının olması",
-    "context": "Küresel haberleri takip ederken dünyanın ne kadar çılgın ve dengesiz bir yer olduğunu vurgulamak için bu tarz edebi ve felsefi cümleler kurulur.",
-    "options": [
-      "The world is full of contrasting extremes at once",
-      "Everything in nature happens for a boring reason",
-      "Global news is always predictable and simple",
-      "Noel Island is the only interesting place on Earth"
-    ],
-    "correctAnswer": "The world is full of contrasting extremes at once",
-    "variations": []
+    "variations": [
+      "Smart AI agents can book your flights instantly.",
+      "The virtual agents are handling customer requests now."
+    ]
   }
 ]
