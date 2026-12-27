@@ -1,242 +1,233 @@
 [
   {
-    "id": 126122601,
+    "id": 126122701,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Severe storms _____ thousands of people without power on Christmas Day.",
-    "translation": "bırakmak, mahrum bırakmak",
-    "context": "Haberlerde fırtınalar yüzünden binlerce insanın elektriksiz kaldığını anlatırken kullanılan harika bir fiil. Günlük hayatta birini şaşkın veya zor durumda bıraktığında da yapıştır gitsin!",
+    "phrase": "Heavy storms continue to _____ holiday travel and flights.",
+    "translation": "Tatil seyahatini ve uçuşları aksatmak, kesintiye uğratmak",
+    "context": "Yolculuk yaparken planlarının alt üst olduğunu hayal et! 'Disrupt' kelimesi tam da bu gibi durumlarda, yani işler sarpa sardığında ve seyahat planların suya düştüğünde imdadına yetişir.",
     "options": [
-      "leave",
-      "make",
-      "take",
-      "give"
+      "disrupt",
+      "improve",
+      "support",
+      "create"
     ],
-    "correctAnswer": "leave",
+    "correctAnswer": "disrupt",
     "category": "TRAVEL",
     "variations": [
-      "Heavy snow will leave you stranded at the airport.",
-      "The sudden rain can leave travelers with no tickets."
+      "Bad weather can disrupt your flight.",
+      "The storm will disrupt our travel plans."
     ]
   },
   {
-    "id": 126122602,
+    "id": 126122702,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "I am spending Christmas Day on an island with 100 million _____.",
-    "translation": "yengeçler",
-    "context": "Noel'i 100 milyon yengeçle kutlayan şanslı (ya da tuhaf!) bir uzay/bilim habercisinin eğlenceli cümlesi. Sokakta arkadaşlarını trollemek için sahilde yengeçleri saydığını söylerken kullanabilirsin.",
+    "phrase": "North Korean crypto hacks are _____ by AI and social engineering.",
+    "translation": "Yapay zeka ile desteklenmek, gücünü yapay zekadan almak",
+    "context": "Teknoloji dünyasında işlerin nasıl yürüdüğünü anlatırken 'powered by' tabiri sıkça kullanılır. Telefonunun arkasında 'Powered by Android' yazması gibi, siber saldırıların arkasındaki gücü belirtmek için de bu kalıbı yapıştırırsın!",
     "options": [
-      "crabs",
-      "dogs",
-      "cats",
-      "birds"
+      "powered",
+      "stopped",
+      "finished",
+      "broken"
     ],
-    "correctAnswer": "crabs",
-    "category": "CASUAL",
-    "variations": [
-      "Those tiny crabs are running fast on the beach.",
-      "Be careful, don't let the crabs pinch your toes."
-    ]
-  },
-  {
-    "id": 126122603,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "England made an excellent start to the second _____ in cricket.",
-    "translation": "kriket maçı serisi",
-    "context": "Spor haberlerinde test maçlarının heyecanını yaşarken kullanılan temel bir terim. İngilizlerin krikette harika başlangıç yaptığını kahvehanede veya barda satmak birebir!",
-    "options": [
-      "test",
-      "match",
-      "game",
-      "play"
-    ],
-    "correctAnswer": "test",
+    "correctAnswer": "powered",
     "category": "BUSINESS",
     "variations": [
-      "The cricket test is starting early in the morning.",
-      "Our team won the first test without any trouble."
+      "This system is powered by AI.",
+      "The new startup is powered by renewable energy."
     ]
   },
   {
-    "id": 126122604,
+    "id": 126122703,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The defense minister admits failures over a tragic _____ death.",
-    "translation": "asker",
-    "context": "Dünya gündemindeki resmi açıklamalarda sıkça geçen 'soldier' kelimesi. Askeri haberlerde veya aksiyon filmlerinde kulakların kesinlikle aşina olduğu sevimli ama ciddi bir kelime.",
+    "phrase": "It is a really tough time for digital content _____ right now.",
+    "translation": "Dijital içerik üreticileri, fenomenler",
+    "context": "Sosyal medyada gün boyu kaydırırken karşına çıkan fenomenler için kullanılan bu kelime, dilimize de çoktan yerleşti. 'Influencer' olmak dışarıdan kolay görünse de günümüzde işler pek de tatlı gitmiyor!",
     "options": [
-      "soldier",
-      "teacher",
-      "doctor",
-      "driver"
+      "influencers",
+      "drivers",
+      "cooks",
+      "builders"
     ],
-    "correctAnswer": "soldier",
+    "correctAnswer": "influencers",
+    "category": "CASUAL",
+    "variations": [
+      "Many influencers post daily vlogs.",
+      "Brands work with popular influencers."
+    ]
+  },
+  {
+    "id": 126122704,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "BEGINNER",
+    "phrase": "Noel'i 100 milyon yengeçle geçirmek ne anlama gelir?",
+    "translation": "Yılbaşını tropik bir adada yüz milyon yengeç eşliğinde kutlamak",
+    "context": "Düşünsene, karlı bir kış günü yerine etrafını 100 milyon yengeç sarıyor! Noel'i sıradışı bir adada geçirmek tam da böyle tuhaf ve eğlenceli bir deneyim olurdu.",
+    "options": [
+      "Yılbaşını yengeçlerle geçirmek",
+      "Evde yalnız kalmak",
+      "Kayak yapmak",
+      "Ofiste çalışmak"
+    ],
+    "correctAnswer": "Yılbaşını yengeçlerle geçirmek",
+    "category": "MIXED",
+    "variations": []
+  },
+  {
+    "id": 126122705,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Put away your digital screens to _____ a happier life.",
+    "translation": "Daha mutlu bir yaşam sağlamak, elde etmek",
+    "context": "Ekran bağımlılığından kurtulup 'dijital detoks' yapmak ruh sağlığına iyi gelir. Hayattan keyif almak ve daha mutlu bir yaşam yaratmak için 'make for' kalıbı tam yerinde bir ifadedir.",
+    "options": [
+      "make for",
+      "run away",
+      "give up",
+      "look after"
+    ],
+    "correctAnswer": "make for",
+    "category": "CASUAL",
+    "variations": [
+      "Good communication makes for a happy team.",
+      "Fresh ingredients make for a great meal."
+    ]
+  },
+  {
+    "id": 126122706,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The US ambassador stated that the regime in Cuba is _____.",
+    "translation": "Sallantıda, istikrarsız, zayıf",
+    "context": "Siyaset konuşurken işler karışınca kullanılan harika bir sıfat! 'Shaky' kelimesini sadece depremde sallanan zemin için değil, sarsıntılı giden işler veya zayıf rejimler için de güvenle kullanabilirsin.",
+    "options": [
+      "shaky",
+      "solid",
+      "steady",
+      "strong"
+    ],
+    "correctAnswer": "shaky",
+    "category": "BUSINESS",
+    "variations": [
+      "Their economic strategy looks shaky.",
+      "My start in the new job was a bit shaky."
+    ]
+  },
+  {
+    "id": 126122707,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "South Africa pace attack _____ the England top order early on.",
+    "translation": "Parçalamak, dağıtmak, yerle bir etmek",
+    "context": "Maç özetlerinde spikerin coşkuyla bağırdığı an! Rakibin savunmasını darmadağın eden sert bir atak için 'dismantle' kelimesi kullanılır. Sadece sporda değil, bozuk bir cihazı sökerken de bu fiil işine yarar.",
+    "options": [
+      "dismantled",
+      "protected",
+      "assisted",
+      "welcomed"
+    ],
+    "correctAnswer": "dismantled",
     "category": "MIXED",
     "variations": [
-      "Every soldier must follow strict rules in the camp.",
-      "The brave soldier returned home safely for Christmas."
+      "Their bowlers dismantled our batting lineup.",
+      "The technician dismantled the old engine."
     ]
   },
   {
-    "id": 126122605,
-    "type": "QUIZ_COMPLETION",
+    "id": 126122708,
+    "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Russia resumes military _____ across Ukraine after the ceasefire.",
-    "translation": "saldırı patlamaları, hava akınları",
-    "context": "Dünya haberlerinde ateşkes sonrası yeniden başlayan askeri operasyonları ve hava saldırılarını ifade etmek için kullanılan çarpıcı bir kelime.",
+    "phrase": "Uçuş kaosuna ve sel uyarılarına neden olan hava olayı aşağıdakilerden hangisidir?",
+    "translation": "Noel arifesinde seyahat kaosuna yol açan şiddetli fırtınalar",
+    "context": "Tatil döneminde seyahat planı yaparken havacılık sektörünü vuran kış fırtınaları, tüm dünyada uçuşların iptal olmasına ve büyük kaosa neden olur.",
     "options": [
-      "strikes",
-      "parties",
-      "walks",
-      "talks"
+      "Şiddetli kış fırtınaları",
+      "Güneş tutulması",
+      "Sıcak hava dalgası",
+      "Hafif ilkbahar rüzgarı"
     ],
-    "correctAnswer": "strikes",
-    "category": "BUSINESS",
-    "variations": [
-      "Air strikes caused massive damage to the city center.",
-      "Workers announced a series of sudden strikes today."
-    ]
-  },
-  {
-    "id": 126122606,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Maven Pet tracks your dog vitals so you can _____ them over with AI.",
-    "translation": "tartışmak, uzun uzun düşünmek",
-    "context": "Teknoloji dünyasında evcil hayvanların sağlık verilerini yapay zeka ile masaya yatırıp incelemek anlamında kullanılan popüler bir deyimsel fiil.",
-    "options": [
-      "chew",
-      "throw",
-      "burn",
-      "pull"
-    ],
-    "correctAnswer": "chew",
-    "category": "CASUAL",
-    "variations": [
-      "Let us chew over this new tech idea tomorrow.",
-      "He likes to chew over his problems before sleeping."
-    ]
-  },
-  {
-    "id": 126122607,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Christmas Eve storms brought flight _____ and flood warnings.",
-    "translation": "kaos, kargaşa",
-    "context": "Seyahat ederken uçuşların iptal olmasıyla yaşanan o büyük havalimanı kargaşasını ve tam anlamıyla 'chaos' durumunu özetleyen harika bir sözcük.",
-    "options": [
-      "chaos",
-      "peace",
-      "order",
-      "calm"
-    ],
-    "correctAnswer": "chaos",
+    "correctAnswer": "Şiddetli kış fırtınaları",
     "category": "TRAVEL",
-    "variations": [
-      "Bad weather created total chaos at the airport.",
-      "Traffic chaos delayed my bus for three hours."
-    ]
+    "variations": []
   },
   {
-    "id": 126122608,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Australia reached 81-3 as _____ affected the third cricket test.",
-    "translation": "yağmur, yağış",
-    "context": "Spor müsabakalarında maçın orta yerinde bastıran ve oyunun ritmini bozan o sinir bozucu yağmur durumu için kullanılan temel doğa olayı.",
-    "options": [
-      "rain",
-      "sun",
-      "wind",
-      "dust"
-    ],
-    "correctAnswer": "rain",
-    "category": "MIXED",
-    "variations": [
-      "Heavy rain stopped the match immediately.",
-      "We had to run inside because of the sudden rain."
-    ]
-  },
-  {
-    "id": 126122609,
+    "id": 126122709,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "2026 was the year AI pace-_____ became a major trend.",
-    "translation": "bırakma, işi asma, erken ayrılma",
-    "context": "Teknoloji dünyasında yapay zeka hızına ayak uyduramayıp tükenmişlik yaşayarak trendleri sessizce terk etme olayına verilen son moda tabir.",
+    "phrase": "AI chatbots _____ safe medical advice when users push back.",
+    "translation": "Vazgeçmek, bırakmak, terk etmek",
+    "context": "Yapay zeka modelleri kullanıcılar ısrar ettiğinde bazen güvenli tıbbi tavsiyeleri bir kenara bırakır. 'Abandon' kelimesi, gemiyi terk etmekten kuralları çiğnemeye kadar geniş bir alanda dramatik bir vazgeçişi ifade eder.",
     "options": [
-      "quitting",
-      "running",
-      "jumping",
-      "flying"
+      "abandon",
+      "maintain",
+      "follow",
+      "cherish"
     ],
-    "correctAnswer": "quitting",
+    "correctAnswer": "abandon",
     "category": "BUSINESS",
     "variations": [
-      "Pace-quitting is the new corporate burnout style.",
-      "His pace-quitting surprised all his tech teammates."
+      "Never abandon your dreams.",
+      "The pilot had to abandon the plane."
     ]
   },
   {
-    "id": 126122610,
+    "id": 126122710,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "KSI face-off shows Paul really _____ me before the fight.",
-    "translation": "küçümsemek, hafife almak",
-    "context": "Dövüş sporları magazininde ve viral röportajlarda rakiplerin birbirini aşağıda görmesi, hafife alması durumunu anlatan muazzam bir fiil.",
+    "phrase": "Zelensky warns of potential _____ Russian strikes before the ceasefire.",
+    "translation": "Devasa, çok büyük, masif",
+    "context": "Savaş haberlerinde veya büyük çaplı teknolojik arızalarda karşımıza çıkan 'massive' kelimesi, kelimenin tam anlamıyla göz korkutucu büyüklükteki olayları tanımlamak için mükemmeldir.",
     "options": [
-      "underestimated",
-      "overcooked",
-      "overloaded",
-      "undertook"
+      "massive",
+      "slight",
+      "minimal",
+      "gentle"
     ],
-    "correctAnswer": "underestimated",
-    "category": "CASUAL",
-    "variations": [
-      "Never underestimate your opponent in the ring.",
-      "She underestimated the difficulty of the coding test."
-    ]
-  },
-  {
-    "id": 126122611,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "The European _____ of 2026 reached billion-dollar valuations.",
-    "translation": "milyar doları aşan start-up / girişim şirketi",
-    "context": "Finans ve teknoloji dünyasında henüz halka arz edilmemiş ama değeri 1 milyar doları aşan nadide efsanevi girişimler için kullanılan unvan.",
-    "options": [
-      "unicorns",
-      "dragons",
-      "giants",
-      "titans"
-    ],
-    "correctAnswer": "unicorns",
-    "category": "TRAVEL",
-    "variations": [
-      "Tech unicorns are changing the European market.",
-      "Every startup founder dreams of becoming a unicorn."
-    ]
-  },
-  {
-    "id": 126122612,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "In defense of OpenAI anti-capitalist poet AI _____.",
-    "translation": "aracı programlar, yapay zeka ajanları",
-    "context": "Yapay zeka ekosisteminde kullanıcı adına işlem yapan o akıllı otonom yazılım birimlerini ve asistanları ifade eden en popüler kelime.",
-    "options": [
-      "agents",
-      "actors",
-      "authors",
-      "artists"
-    ],
-    "correctAnswer": "agents",
+    "correctAnswer": "massive",
     "category": "MIXED",
     "variations": [
-      "Smart AI agents can book your flights instantly.",
-      "The virtual agents are handling customer requests now."
+      "We faced a massive technical error.",
+      "There was a massive crowd at the concert."
     ]
+  },
+  {
+    "id": 126122711,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "England will try to _____ against the strong bowling attack.",
+    "translation": "Karşı atakta bulunmak, direnç göstermek",
+    "context": "Maçta köşeye sıkıştığında sessiz kalmaz, hemen 'counterattack' yaparsın! Hem stratejik oyunlarda hem de gerçek spor müsabakalarında rakibin hamlesine karşı anında sert bir misilleme yapma durumudur.",
+    "options": [
+      "counterattack",
+      "surrender",
+      "withdraw",
+      "collapse"
+    ],
+    "correctAnswer": "counterattack",
+    "category": "CASUAL",
+    "variations": [
+      "The team launched a smart counterattack.",
+      "We need to counterattack quickly."
+    ]
+  },
+  {
+    "id": 126122712,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Tarih yazmaya çalışan sporcunun 'World' (Dünya Şampiyonası) öncesinde yaşadığı ruh hali nasıldı?",
+    "translation": "Şampiyona öncesinde tekrar oynamak istemediğini itiraf eden sporcunun psikolojik durumu",
+    "context": "Kritik turnuvalar öncesi sporcuların yaşadığı tükenmişlik ve baskı bazen 'bir daha oynamak istemiyorum' dedirtecek kadar ağır olabilir. Zihinsel dayanıklılığın test edildiği en üst seviye durumdur.",
+    "options": [
+      "Oynamak istemeyecek kadar tükenmiş hissetmek",
+      "Çok neşeli ve rahat olmak",
+      "Hiç antrenman yapmamış olmak",
+      "Turnuvayı iptal etmek"
+    ],
+    "correctAnswer": "Oynamak istemeyecek kadar tükenmiş hissetmek",
+    "category": "TRAVEL",
+    "variations": []
   }
 ]
