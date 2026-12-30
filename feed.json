@@ -1,242 +1,242 @@
 [
   {
-    "id": 126122901,
+    "id": 126123001,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The pope welcomes a cute puppy to the _____.",
-    "translation": "Papa, sevimli bir yavru köpeği Vatikan'a kabul etti.",
-    "context": "Papa'nın Chow Chow cinsi Max adında bir köpeği sahiplenmesiyle gündeme gelen bu kelime, günlük hayatta dinî merkezleri veya devasa saray yapılarını anlatırken neşeyle kullanılır!",
+    "phrase": "Google says cutting-edge AI code stolen in Christmas _____.",
+    "translation": "Noel tatilindeki siber saldırı/hack olayı",
+    "context": "Teknoloji dünyasında gizli bilgilerin çalınması veya sistemlerin çökertilmesi durumunda bu kelimeyi sıkça duyarsın. Kahveni yudumlarken ofiste teknoloji dedikodusu yaparken tam yeridir!",
     "options": [
-      "Vatican",
-      "airport",
-      "kitchen",
-      "stadium"
-    ],
-    "correctAnswer": "Vatican",
-    "category": "TRAVEL",
-    "variations": [
-      "We visited the famous Vatican during our Italy trip.",
-      "The Vatican announced a very surprising new furry guest."
-    ]
-  },
-  {
-    "id": 126122902,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "AI tools will bring more security _____ to patch in 2027.",
-    "translation": "Yapay zeka araçları 2027'de yamalanması gereken daha fazla güvenlik açığı getirecek.",
-    "context": "Teknoloji dünyasında yazılımlardaki açıklar için kullanılan bu terim, ofis sohbetlerinde ve yazılım toplantılarında acil durumları belirtirken sıkça kulak aşinası olacağın bir kelimedir.",
-    "options": [
-      "holes",
-      "windows",
-      "doors",
-      "pockets"
-    ],
-    "correctAnswer": "holes",
-    "category": "BUSINESS",
-    "variations": [
-      "Developers worked all night to fix the security holes.",
-      "Every new software update usually covers unexpected holes."
-    ]
-  },
-  {
-    "id": 126122903,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "A spectacular fireball meteor shower will _____ the year.",
-    "translation": "Muhteşem bir ateş topu meteor yağmuru yılı sonlandıracak.",
-    "context": "Uzay haberlerinde gök olaylarını anlatırken bayıla bayıla kullanılan bu fiil, günlük hayatta da bir partiyi, tatili veya dönemi bitirirken havalı bir şekilde kullanılabilir.",
-    "options": [
-      "end",
-      "start",
-      "freeze",
-      "melt"
-    ],
-    "correctAnswer": "end",
-    "category": "CASUAL",
-    "variations": [
-      "We plan to end the party with amazing fireworks.",
-      "Can this meteor shower truly end the year with a bang?"
-    ]
-  },
-  {
-    "id": 126122904,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Chelsea star player avoids serious knee _____ after the match.",
-    "translation": "Chelsea'nin yıldız futbolcusu maçtan sonra ciddi diz sakatlığından kurtuldu.",
-    "context": "Spor bültenlerinin vazgeçilmez kelimesi! Futbolcuların başına sıkça gelen bu talihsiz durumu arkadaşlarına açıklarken veya spor salonunda sakatlık konuşurken doğrudan kullanırsın.",
-    "options": [
-      "injury",
+      "hack",
+      "vacation",
       "party",
-      "victory",
-      "trophy"
+      "dinner"
     ],
-    "correctAnswer": "injury",
-    "category": "MIXED",
-    "variations": [
-      "He avoided a serious injury thanks to quick medical care.",
-      "Sports injuries are always tough for young athletes."
-    ]
-  },
-  {
-    "id": 126122905,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The president stated that a brutal heatwave will _____ 13 people.",
-    "translation": "Başkan, şiddetli bir sıcak hava dalgasının 13 kişinin ölümüne yol açtığını belirtti.",
-    "context": "Bolivya'daki El Nino bağlantılı felaket haberinde geçen bu fiil, trajik olayları veya kazaları rapor ederken ciddi basın dilinde ve haber başlıklarında sıkça karşına çıkar.",
-    "options": [
-      "kills",
-      "helps",
-      "saves",
-      "cheers"
-    ],
-    "correctAnswer": "kills",
+    "correctAnswer": "hack",
     "category": "TRAVEL",
     "variations": [
-      "Sudden extreme heatwaves kills vulnerable wildlife.",
-      "The unexpected storm kills all hopes for a nice weekend."
+      "The recent hack surprised everyone in the tech world.",
+      "Never click suspicious links to avoid a security hack."
     ]
   },
   {
-    "id": 126122906,
+    "id": 126123002,
     "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Megaspeed now faces criminal _____ in Singapore.",
-    "translation": "Megaspeed artık Singapur'da cezai suçlamalarla karşı karşıya.",
-    "context": "Şirketlerin mahkemelik olduğu büyük skandallarda ve iş dünyası haberlerinde kullanılan bu terim, ofiste riskli durumlardan bahsederken oldukça havalı durur.",
+    "level": "BEGINNER",
+    "phrase": "XPeng CEO says humanoid robots could become more _____ than cars.",
+    "translation": "Daha karlı veya kazançlı",
+    "context": "İş hayatında veya girişimcilik sohbetlerinde bir projenin ne kadar çok para kazandıracağını konuşurken bu kelimeye sarılırsın. Yatırımcıların favori kelimesidir!",
     "options": [
-      "charges",
-      "prizes",
-      "tickets",
-      "smiles"
+      "profitable",
+      "boring",
+      "slow",
+      "expensive"
     ],
-    "correctAnswer": "charges",
+    "correctAnswer": "profitable",
     "category": "BUSINESS",
     "variations": [
-      "The tech startup faces serious criminal charges this week.",
-      "She denied all charges during the court meeting."
+      "This new business idea looks very profitable.",
+      "Making humanoid robots might be more profitable than selling cars."
     ]
   },
   {
-    "id": 126122907,
+    "id": 126123003,
     "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "England batters crumble and _____ their second Test defeat.",
-    "translation": "İngiltere vuruşçuları döküldü ve ikinci Test yenilgisine katlandı.",
-    "context": "Güney Afrika karşısında alınan kriket mağlubiyetinde kullanılan bu kelime, zor bir durumu veya acı bir gerçeği kabullenmek zorunda kaldığında günlük dilde de diline dolanır.",
+    "level": "BEGINNER",
+    "phrase": "Russia and Ukraine carry out deadly strikes ahead of new year _____.",
+    "translation": "Yeni yıl ateşkesi",
+    "context": "Savaşların veya çatışmaların geçici olarak durdurulduğu anları ifade eder. Dünya gündemini takip ederken haber bültenlerinde en çok karşılaştığın kelimelerden biridir.",
     "options": [
-      "suffer",
-      "enjoy",
-      "celebrate",
-      "ignore"
+      "ceasefire",
+      "party",
+      "dinner",
+      "flight"
     ],
-    "correctAnswer": "suffer",
+    "correctAnswer": "ceasefire",
     "category": "CASUAL",
     "variations": [
-      "Fans suffer a lot when their favorite team loses.",
-      "Do not suffer in silence when you have computer problems."
+      "Both sides agreed on a temporary ceasefire.",
+      "We all hope for a lasting ceasefire next year."
     ]
   },
   {
-    "id": 126122908,
+    "id": 126123004,
     "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "US northeast braces for another powerful winter _____.",
-    "translation": "ABD'nin kuzeydoğusu bir başka şiddetli kış fırtınasına hazırlanıyor.",
-    "context": "Hava durumu raporlarında yaklaşan felaketleri haber verirken kullanılan bu kelime, hayatta büyük bir zorluğa veya kaosa hazırlandığında metaforik olarak da harika uyar.",
+    "level": "BEGINNER",
+    "phrase": "England floored by punch in the nose and must get back _____.",
+    "translation": "Yeniden ayağa kalkmak, toparlanmak",
+    "context": "Sporda veya hayatta aldığın ağır bir darbeden sonra pes etmeyip tekrar mücadeleye başlama halidir. Motive edici bir konuşma yaparken mükemmel gider!",
     "options": [
-      "storm",
-      "sun",
-      "beach",
-      "dance"
-    ],
-    "correctAnswer": "storm",
-    "category": "MIXED",
-    "variations": [
-      "Citizens brace for a massive winter storm tonight.",
-      "A sudden storm ruined our outdoor weekend picnic."
-    ]
-  },
-  {
-    "id": 126122909,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Putin admits that a Russian cruise missile _____ Finnish airspace.",
-    "translation": "Putin, bir Rus seyir füzesinin Finlandiya hava sahasına girdiğini kabul etti.",
-    "context": "Uluslararası politika haberlerinin anahtar fiili! Sınır ihlallerini veya gizlice bir yere girmeyi ifade eden bu kelime, diplomatik krizlerde gazetecilerin favorisidir.",
-    "options": [
-      "entered",
-      "painted",
-      "cleaned",
-      "avoided"
-    ],
-    "correctAnswer": "entered",
-    "category": "TRAVEL",
-    "variations": [
-      "The stray cat quietly entered through the open window.",
-      "No unauthorized vehicle has ever entered this secure zone."
-    ]
-  },
-  {
-    "id": 126122910,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Democrats push war _____ measure after recent strikes on Cuba.",
-    "translation": "Demokratlar, Küba'ya düzenlenen son saldırıların ardından savaş yetkileri ön kararını bastırıyor.",
-    "context": "ABD Kongresi'nin askeri hamleleri denetlemek için kullandığı bu siyasi terim, güç, yetki ve yasal hak tartışmalarında elit siyaset sohbetlerinin vazgeçilmezidir.",
-    "options": [
-      "powers",
-      "flowers",
-      "towers",
-      "hours"
-    ],
-    "correctAnswer": "powers",
-    "category": "BUSINESS",
-    "variations": [
-      "Congress debates war powers to limit presidential actions.",
-      "The new legislation grants emergency powers to local leaders."
-    ]
-  },
-  {
-    "id": 126122911,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "A teenager joins a local project to save her hometown _____.",
-    "translation": "Bir genç kız, memleketinin sahil şeridini kurtarmak için yerel bir projeye katılıyor.",
-    "context": "Coğrafya ve çevre haberlerinde deniz ile karanın buluştuğu o muazzam kıyı şeridini anlatmak için kullanılan bu havalı kelime, sahil tatillerinde ve doğa yürüyüşlerinde diline dolanacak.",
-    "options": [
-      "coastline",
-      "highway",
-      "mountain",
-      "desert"
-    ],
-    "correctAnswer": "coastline",
-    "category": "CASUAL",
-    "variations": [
-      "We drove along the scenic coastline during sunset.",
-      "Protecting the natural coastline is vital for marine life."
-    ]
-  },
-  {
-    "id": 126122912,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Fulham manager insists he is the right man to turn things _____.",
-    "translation": "Fulham teknik direktörü, işleri tersine çevirecek doğru adam olduğu konusunda ısrarcı.",
-    "context": "Kötü giden bir takımı veya başarısız bir projeyi düzlüğe çıkarmak, yani kaderini tamamen tersine döndürmek anlamına gelen bu enfes deyim, iş dünyasında ve sporda başarı hikayelerinin kalbidir!",
-    "options": [
-      "around",
+      "up",
       "down",
       "away",
-      "over"
+      "out"
     ],
-    "correctAnswer": "around",
-    "category": "MIXED",
+    "correctAnswer": "up",
+    "category": "MIXED/GENERAL",
     "variations": [
-      "The new CEO promised to turn the company around in a year.",
-      "We need a miracle to turn this losing match around."
+      "After a tough defeat, we must get back up.",
+      "Never stay down, always get back up."
+    ]
+  },
+  {
+    "id": 126123005,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Meta has been selling a sunny story about AI, but in _____, its chief officer painted a different picture.",
+    "translation": "Özelinde, gizlide, baş başa kalındığında",
+    "context": "Kamuoyuna söylenenler ile kapalı kapılar ardında konuşulanların farklı olduğunu vurgulamak istediğinde bu kalıbı patlatırsın. Şirket dedikodularının vazgeçilmezidir!",
+    "options": [
+      "private",
+      "public",
+      "front",
+      "sight"
+    ],
+    "correctAnswer": "private",
+    "category": "TRAVEL",
+    "variations": [
+      "They act friendly in public, but in private they disagree.",
+      "He shared his real thoughts in private."
+    ]
+  },
+  {
+    "id": 126123006,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "SpaceX made investors a lot of money and now they want _____.",
+    "translation": "Daha fazlasını istemek, doymak bilmemek",
+    "context": "İş dünyasında başarı yakalandıktan sonra iştahın kabarması ve daha çok kazanç talep edilmesi durumudur. Yatırımcıların asla doymayan ruhunu özetler!",
+    "options": [
+      "more",
+      "less",
+      "little",
+      "none"
+    ],
+    "correctAnswer": "more",
+    "category": "BUSINESS",
+    "variations": [
+      "After tasting success, investors always want more.",
+      "Give them an inch and they will want more."
+    ]
+  },
+  {
+    "id": 126123007,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Cubans tell of anxiety and _____ over what could follow US strikes.",
+    "translation": "Endişe, korku ve kaygı",
+    "context": "Gelecekte ne olacağını bilmediğin o sinir bozucu anlarda hissettiğin derin korku ve gerginlik halidir. Sokakta birine çok gergin görünüyorsun demek için idealdir.",
+    "options": [
+      "fears",
+      "jokes",
+      "smiles",
+      "prizes"
+    ],
+    "correctAnswer": "fears",
+    "category": "CASUAL",
+    "variations": [
+      "Overcoming your fears is the first step to growth.",
+      "The news brought new fears to the local community."
+    ]
+  },
+  {
+    "id": 126123008,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Six dead during US East Coast storm as West Coast _____ for own disruption.",
+    "translation": "Kötü bir duruma karşı hazırlık yapmak, kendini hazırlamak",
+    "context": "Doğa olayları, krizler veya zorlu sınavlar kapıdayken 'kemerleri sıkın, fırtına geliyor' derken kullanılan harika bir fiildir.",
+    "options": [
+      "braces",
+      "sleeps",
+      "ignores",
+      "forgets"
+    ],
+    "correctAnswer": "braces",
+    "category": "MIXED/GENERAL",
+    "variations": [
+      "The city braces for the upcoming heavy snowstorm.",
+      "Brace yourself for some surprising news."
+    ]
+  },
+  {
+    "id": 126123009,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Brighton manager is happy with incredible set-piece _____.",
+    "translation": "Ustalık, beceri, üstün yetenek",
+    "context": "Sporda veya iş hayatında belirli bir alanda gösterilen kusursuz ve hayran bırakan beceriyi anlatmak için kullanılır. Övgü dolu spor programlarının favori kelimesidir.",
+    "options": [
+      "prowess",
+      "failure",
+      "weakness",
+      "laziness"
+    ],
+    "correctAnswer": "prowess",
+    "category": "TRAVEL",
+    "variations": [
+      "His technical prowess on the field amazed everyone.",
+      "The team showed great tactical prowess during the match."
+    ]
+  },
+  {
+    "id": 126123010,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Van Gerwen says missing the darts title is an _____ missed.",
+    "translation": "Kaçırılmış büyük fırsat",
+    "context": "Elindeki harika bir şansı son anda tepip ellerinin kayıp gitmesine izin verdiğinde hayıflanmak için bu kalıbı kullanırsın. Hayal kırıklığı kokan bir ifadedir!",
+    "options": [
+      "opportunity",
+      "disaster",
+      "journey",
+      "problem"
+    ],
+    "correctAnswer": "opportunity",
+    "category": "BUSINESS",
+    "variations": [
+      "Rejecting that job offer was a huge opportunity missed.",
+      "We must learn from every opportunity missed."
+    ]
+  },
+  {
+    "id": 126123011,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Trump says US talking to Cuba on a daily _____ after strikes.",
+    "translation": "Düzenli olarak, her gün temelinde",
+    "context": "Diplomaside veya iş dünyasında iki tarafın her gün düzenli olarak iletişim kurduğunu belirtmek için kullanılan resmi ama havalı bir ifadedir.",
+    "options": [
+      "basis",
+      "theory",
+      "season",
+      "moment"
+    ],
+    "correctAnswer": "basis",
+    "category": "CASUAL",
+    "variations": [
+      "We update our project plans on a daily basis.",
+      "They communicate with foreign partners on a daily basis."
+    ]
+  },
+  {
+    "id": 126123012,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Flooding and power outages hit US coasts as storms cause major _____.",
+    "translation": "Aksama, kesinti, altüst olma durumu",
+    "context": "İşlerin, ulaşımın veya günlük hayatın rutin akışının fırtına ya da grev yüzünden sekteye uğraması durumudur. Planların mahvolduğunu anlatmak için birebirdir!",
+    "options": [
+      "disruption",
+      "solution",
+      "comfort",
+      "harmony"
+    ],
+    "correctAnswer": "disruption",
+    "category": "MIXED/GENERAL",
+    "variations": [
+      "The system update caused a brief traffic disruption.",
+      "Weather events can cause major disruption to flights."
     ]
   }
 ]
