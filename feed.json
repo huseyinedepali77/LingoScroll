@@ -1,242 +1,224 @@
 [
   {
-    "id": 126123001,
+    "id": 126123101,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Google says cutting-edge AI code stolen in Christmas _____.",
-    "translation": "Noel tatilindeki siber saldırı/hack olayı",
-    "context": "Teknoloji dünyasında gizli bilgilerin çalınması veya sistemlerin çökertilmesi durumunda bu kelimeyi sıkça duyarsın. Kahveni yudumlarken ofiste teknoloji dedikodusu yaparken tam yeridir!",
+    "phrase": "The severe _____ caused heavy traffic delays across the city.",
+    "translation": "Fırtına / Şiddetli hava durumu",
+    "context": "Haberlerde fırtına uyarıları yapılırken sokakta arkadaşına 'What a terrible storm!' diyerek şikayet edebilirsin.",
     "options": [
-      "hack",
-      "vacation",
+      "storm",
+      "book",
+      "table",
+      "chair"
+    ],
+    "correctAnswer": "storm",
+    "category": "TRAVEL",
+    "variations": [
+      "A sudden storm surprised us during the trip.",
+      "The winter storm closed the main roads."
+    ]
+  },
+  {
+    "id": 126123102,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "BEGINNER",
+    "phrase": "Spora yeni başlayan ve henüz profesyonel sözleşme imzalamayan bir genç sporcu için kullanılan en doğru ifade hangisidir?",
+    "translation": "Amatör veya kulüp altyapı oyuncusu",
+    "context": "Arsenal'in genç yeteneği gibi spor haberlerini okurken bu terim hayat kurtarır. Sokakta halı saha maçına çağırırken bile duyabilirsin.",
+    "options": [
+      "Amateur player",
+      "CEO",
+      "Tourist",
+      "Chef"
+    ],
+    "correctAnswer": "Amateur player",
+    "category": "BUSINESS",
+    "variations": []
+  },
+  {
+    "id": 126123103,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "Let us _____ the new tech gadget after the holidays.",
+    "translation": "Kendini ödüllendirmek / Keyif yapmak",
+    "context": "Tatil dönüşü akıllı saat alıp kendini ödüllendirdiğinde 'I need to treat myself' kalıbını kahve içerken rahatça kullanabilirsin.",
+    "options": [
+      "treat yourself",
+      "break it",
+      "lose money",
+      "ignore"
+    ],
+    "correctAnswer": "treat yourself",
+    "category": "CASUAL",
+    "variations": [
+      "Go ahead and treat yourself to a nice dinner.",
+      "You should treat yourself after working hard."
+    ]
+  },
+  {
+    "id": 126123104,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "BEGINNER",
+    "phrase": "Kış tatilinde veya seyahat ederken buzlu yollara karşı yapılan uyarılar için hangi ifade kullanılır?",
+    "translation": "Buzlu yüzeyler için sarı uyarı",
+    "context": "Hava durumu bültenlerinde ve seyahat planı yaparken buzlanma uyarılarını anlamak için bu ifade çok önemlidir.",
+    "options": [
+      "Yellow weather warning for icy surfaces",
+      "Sunny beach day",
+      "Heavy rain shower",
+      "Hot summer heatwave"
+    ],
+    "correctAnswer": "Yellow weather warning for icy surfaces",
+    "category": "MIXED",
+    "variations": []
+  },
+  {
+    "id": 126123105,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The company reported a major security _____ involving customer data.",
+    "translation": "Veri sızıntısı / Güvenlik ihlali",
+    "context": "Teknoloji haberlerinde siber saldırıları konuşurken 'data breach' kelimesi oldukça popülerdir. İş yerinde IT departmanı uyarı yaparken sıkça duyarız.",
+    "options": [
+      "breach",
+      "success",
       "party",
-      "dinner"
+      "holiday"
     ],
-    "correctAnswer": "hack",
-    "category": "TRAVEL",
-    "variations": [
-      "The recent hack surprised everyone in the tech world.",
-      "Never click suspicious links to avoid a security hack."
-    ]
-  },
-  {
-    "id": 126123002,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "XPeng CEO says humanoid robots could become more _____ than cars.",
-    "translation": "Daha karlı veya kazançlı",
-    "context": "İş hayatında veya girişimcilik sohbetlerinde bir projenin ne kadar çok para kazandıracağını konuşurken bu kelimeye sarılırsın. Yatırımcıların favori kelimesidir!",
-    "options": [
-      "profitable",
-      "boring",
-      "slow",
-      "expensive"
-    ],
-    "correctAnswer": "profitable",
+    "correctAnswer": "breach",
     "category": "BUSINESS",
     "variations": [
-      "This new business idea looks very profitable.",
-      "Making humanoid robots might be more profitable than selling cars."
+      "The recent cyber breach affected millions of users.",
+      "Preventing a security breach requires strong passwords."
     ]
   },
   {
-    "id": 126123003,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Russia and Ukraine carry out deadly strikes ahead of new year _____.",
-    "translation": "Yeni yıl ateşkesi",
-    "context": "Savaşların veya çatışmaların geçici olarak durdurulduğu anları ifade eder. Dünya gündemini takip ederken haber bültenlerinde en çok karşılaştığın kelimelerden biridir.",
+    "id": 126123106,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Uluslararası siyasi gerginlik haberlerinde geçen 'locked and loaded' deyiminin en yakın anlamı nedir?",
+    "translation": "Çatışmaya veya operasyona tamamen hazır durumda",
+    "context": "Savaş ve kriz haberlerinde liderlerin açıklamalarını takip ederken bu askeri kökenli deyimle sıkça karşılaşırız.",
     "options": [
-      "ceasefire",
+      "Fully prepared and ready for action",
+      "Sleeping peacefully",
+      "Relaxing on vacation",
+      "Canceling the meeting"
+    ],
+    "correctAnswer": "Fully prepared and ready for action",
+    "category": "MIXED",
+    "variations": []
+  },
+  {
+    "id": 126123107,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Geothermal energy will help _____ the power grid next year.",
+    "translation": "Yeniden şekillendirmek / Dönüştürmek",
+    "context": "Yeni enerji teknolojilerini konuşurken 'reshape the grid' ifadesi geleceğin trendlerini anlatır.",
+    "options": [
+      "reshape",
+      "destroy",
+      "forget",
+      "hide"
+    ],
+    "correctAnswer": "reshape",
+    "category": "TRAVEL",
+    "variations": [
+      "New technologies will reshape our daily lives.",
+      "The startup aims to reshape the energy market."
+    ]
+  },
+  {
+    "id": 126123108,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "INTERMEDIATE",
+    "phrase": "Maç sonu analizlerinde teknik direktörün takımın performansını eleştirirken kullandığı 'Not acceptable' ifadesi ne anlama gelir?",
+    "translation": "Kabul edilemez / Yetersiz",
+    "context": "Spor programlarında veya iş yerinde başarısız bir sonuç alındığında yöneticilerin ilk söylediği sert ama net tepki cümlesidir.",
+    "options": [
+      "Unacceptable and poor performance",
+      "Great job done",
+      "Very funny moment",
+      "Amazing weather today"
+    ],
+    "correctAnswer": "Unacceptable and poor performance",
+    "category": "CASUAL",
+    "variations": []
+  },
+  {
+    "id": 126123109,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Rescue teams are searching for survivors after the deadly _____ in the mountains.",
+    "translation": "Çığ düşmesi",
+    "context": "Kış aylarında dağlık bölgelerdeki felaket haberlerinde 'avalanche' kelimesi korkutucu ama bilinmesi gereken bir doğa olaydır.",
+    "options": [
+      "avalanche",
+      "festival",
+      "concert",
+      "market"
+    ],
+    "correctAnswer": "avalanche",
+    "category": "TRAVEL",
+    "variations": [
+      "The skiers were warned about a possible avalanche.",
+      "An unexpected avalanche blocked the mountain pass."
+    ]
+  },
+  {
+    "id": 126123110,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Finans piyasaları ve tahmin borsaları (prediction markets) hakkında yapılan bir analizde küçük yatırımcıların dezavantajlı durumunu anlatan 'stacked against the little guy' ifadesi neyi vurgular?",
+    "translation": "Sistemin sıradan ve küçük yatırımcının aleyhine işlemesini",
+    "context": "Finans ve ekonomi haberlerinde büyük balıkların küçükleri ezdiğini anlatırken kullanılan harika bir deyimdir.",
+    "options": [
+      "The system is rigged or unfair for ordinary people",
+      "Everyone makes a huge profit easily",
+      "The game is designed for children",
+      "Small businesses get free funding"
+    ],
+    "correctAnswer": "The system is rigged or unfair for ordinary people",
+    "category": "BUSINESS",
+    "variations": []
+  },
+  {
+    "id": 126123111,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Diplomatic talks helped to arrange a successful prisoner _____.",
+    "translation": "Değişke / Tutsak değişimi",
+    "context": "Savaş ve barış anlaşmaları haberlerinde 'prisoner swap' terimi devletler arası diplomatik pazarlıkları özetler.",
+    "options": [
+      "swap",
       "party",
-      "dinner",
-      "flight"
+      "flight",
+      "sale"
     ],
-    "correctAnswer": "ceasefire",
+    "correctAnswer": "swap",
+    "category": "MIXED",
+    "variations": [
+      "The historic prisoner swap brought families together.",
+      "Both countries agreed on a peaceful prisoner swap."
+    ]
+  },
+  {
+    "id": 126123112,
+    "type": "QUIZ_MULTIPLE_CHOICE",
+    "level": "ADVANCED",
+    "phrase": "Spor dünyasında oyuncuların performans yarışını ve kıyasıya rekabeti anlatan 'race heats up' deyimi hangi durumu ifade eder?",
+    "translation": "Rekabetin kızışması ve heyecanın artması",
+    "context": "Sezon sonuna doğru şampiyonluk yarışının kızıştığını yabancı spor spikerlerinden naklen dinlerken bu deyimi duyarsın.",
+    "options": [
+      "Competition becomes much more intense and exciting",
+      "The weather is getting very hot outdoors",
+      "Players are taking a long summer break",
+      "The match is delayed due to rain"
+    ],
+    "correctAnswer": "Competition becomes much more intense and exciting",
     "category": "CASUAL",
-    "variations": [
-      "Both sides agreed on a temporary ceasefire.",
-      "We all hope for a lasting ceasefire next year."
-    ]
-  },
-  {
-    "id": 126123004,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "England floored by punch in the nose and must get back _____.",
-    "translation": "Yeniden ayağa kalkmak, toparlanmak",
-    "context": "Sporda veya hayatta aldığın ağır bir darbeden sonra pes etmeyip tekrar mücadeleye başlama halidir. Motive edici bir konuşma yaparken mükemmel gider!",
-    "options": [
-      "up",
-      "down",
-      "away",
-      "out"
-    ],
-    "correctAnswer": "up",
-    "category": "MIXED/GENERAL",
-    "variations": [
-      "After a tough defeat, we must get back up.",
-      "Never stay down, always get back up."
-    ]
-  },
-  {
-    "id": 126123005,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Meta has been selling a sunny story about AI, but in _____, its chief officer painted a different picture.",
-    "translation": "Özelinde, gizlide, baş başa kalındığında",
-    "context": "Kamuoyuna söylenenler ile kapalı kapılar ardında konuşulanların farklı olduğunu vurgulamak istediğinde bu kalıbı patlatırsın. Şirket dedikodularının vazgeçilmezidir!",
-    "options": [
-      "private",
-      "public",
-      "front",
-      "sight"
-    ],
-    "correctAnswer": "private",
-    "category": "TRAVEL",
-    "variations": [
-      "They act friendly in public, but in private they disagree.",
-      "He shared his real thoughts in private."
-    ]
-  },
-  {
-    "id": 126123006,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "SpaceX made investors a lot of money and now they want _____.",
-    "translation": "Daha fazlasını istemek, doymak bilmemek",
-    "context": "İş dünyasında başarı yakalandıktan sonra iştahın kabarması ve daha çok kazanç talep edilmesi durumudur. Yatırımcıların asla doymayan ruhunu özetler!",
-    "options": [
-      "more",
-      "less",
-      "little",
-      "none"
-    ],
-    "correctAnswer": "more",
-    "category": "BUSINESS",
-    "variations": [
-      "After tasting success, investors always want more.",
-      "Give them an inch and they will want more."
-    ]
-  },
-  {
-    "id": 126123007,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Cubans tell of anxiety and _____ over what could follow US strikes.",
-    "translation": "Endişe, korku ve kaygı",
-    "context": "Gelecekte ne olacağını bilmediğin o sinir bozucu anlarda hissettiğin derin korku ve gerginlik halidir. Sokakta birine çok gergin görünüyorsun demek için idealdir.",
-    "options": [
-      "fears",
-      "jokes",
-      "smiles",
-      "prizes"
-    ],
-    "correctAnswer": "fears",
-    "category": "CASUAL",
-    "variations": [
-      "Overcoming your fears is the first step to growth.",
-      "The news brought new fears to the local community."
-    ]
-  },
-  {
-    "id": 126123008,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Six dead during US East Coast storm as West Coast _____ for own disruption.",
-    "translation": "Kötü bir duruma karşı hazırlık yapmak, kendini hazırlamak",
-    "context": "Doğa olayları, krizler veya zorlu sınavlar kapıdayken 'kemerleri sıkın, fırtına geliyor' derken kullanılan harika bir fiildir.",
-    "options": [
-      "braces",
-      "sleeps",
-      "ignores",
-      "forgets"
-    ],
-    "correctAnswer": "braces",
-    "category": "MIXED/GENERAL",
-    "variations": [
-      "The city braces for the upcoming heavy snowstorm.",
-      "Brace yourself for some surprising news."
-    ]
-  },
-  {
-    "id": 126123009,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Brighton manager is happy with incredible set-piece _____.",
-    "translation": "Ustalık, beceri, üstün yetenek",
-    "context": "Sporda veya iş hayatında belirli bir alanda gösterilen kusursuz ve hayran bırakan beceriyi anlatmak için kullanılır. Övgü dolu spor programlarının favori kelimesidir.",
-    "options": [
-      "prowess",
-      "failure",
-      "weakness",
-      "laziness"
-    ],
-    "correctAnswer": "prowess",
-    "category": "TRAVEL",
-    "variations": [
-      "His technical prowess on the field amazed everyone.",
-      "The team showed great tactical prowess during the match."
-    ]
-  },
-  {
-    "id": 126123010,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Van Gerwen says missing the darts title is an _____ missed.",
-    "translation": "Kaçırılmış büyük fırsat",
-    "context": "Elindeki harika bir şansı son anda tepip ellerinin kayıp gitmesine izin verdiğinde hayıflanmak için bu kalıbı kullanırsın. Hayal kırıklığı kokan bir ifadedir!",
-    "options": [
-      "opportunity",
-      "disaster",
-      "journey",
-      "problem"
-    ],
-    "correctAnswer": "opportunity",
-    "category": "BUSINESS",
-    "variations": [
-      "Rejecting that job offer was a huge opportunity missed.",
-      "We must learn from every opportunity missed."
-    ]
-  },
-  {
-    "id": 126123011,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Trump says US talking to Cuba on a daily _____ after strikes.",
-    "translation": "Düzenli olarak, her gün temelinde",
-    "context": "Diplomaside veya iş dünyasında iki tarafın her gün düzenli olarak iletişim kurduğunu belirtmek için kullanılan resmi ama havalı bir ifadedir.",
-    "options": [
-      "basis",
-      "theory",
-      "season",
-      "moment"
-    ],
-    "correctAnswer": "basis",
-    "category": "CASUAL",
-    "variations": [
-      "We update our project plans on a daily basis.",
-      "They communicate with foreign partners on a daily basis."
-    ]
-  },
-  {
-    "id": 126123012,
-    "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Flooding and power outages hit US coasts as storms cause major _____.",
-    "translation": "Aksama, kesinti, altüst olma durumu",
-    "context": "İşlerin, ulaşımın veya günlük hayatın rutin akışının fırtına ya da grev yüzünden sekteye uğraması durumudur. Planların mahvolduğunu anlatmak için birebirdir!",
-    "options": [
-      "disruption",
-      "solution",
-      "comfort",
-      "harmony"
-    ],
-    "correctAnswer": "disruption",
-    "category": "MIXED/GENERAL",
-    "variations": [
-      "The system update caused a brief traffic disruption.",
-      "Weather events can cause major disruption to flights."
-    ]
+    "variations": []
   }
 ]
