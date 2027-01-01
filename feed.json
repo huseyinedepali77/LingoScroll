@@ -1,224 +1,233 @@
 [
   {
-    "id": 126123101,
+    "id": 127010101,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The severe _____ caused heavy traffic delays across the city.",
-    "translation": "Fırtına / Şiddetli hava durumu",
-    "context": "Haberlerde fırtına uyarıları yapılırken sokakta arkadaşına 'What a terrible storm!' diyerek şikayet edebilirsin.",
+    "phrase": "The flight was delayed because of the heavy _____.",
+    "translation": "kar",
+    "context": "Havaalanında uçuşların iptal edildiğini duyduğunda bu kelimeyi hemen kullanırsın! Kış tatillerinde dışarı çıkarken dostlarına hava durumunu özetlemek için birebirdir.",
     "options": [
-      "storm",
-      "book",
-      "table",
-      "chair"
+      "snow",
+      "sun",
+      "rain",
+      "wind"
     ],
-    "correctAnswer": "storm",
+    "correctAnswer": "snow",
     "category": "TRAVEL",
     "variations": [
-      "A sudden storm surprised us during the trip.",
-      "The winter storm closed the main roads."
+      "We saw heavy snow during our trip.",
+      "The road was closed due to snow."
     ]
   },
   {
-    "id": 126123102,
+    "id": 127010102,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "BEGINNER",
-    "phrase": "Spora yeni başlayan ve henüz profesyonel sözleşme imzalamayan bir genç sporcu için kullanılan en doğru ifade hangisidir?",
-    "translation": "Amatör veya kulüp altyapı oyuncusu",
-    "context": "Arsenal'in genç yeteneği gibi spor haberlerini okurken bu terim hayat kurtarır. Sokakta halı saha maçına çağırırken bile duyabilirsin.",
+    "phrase": "Startup dünyasında yeni bir yatırıma ortak olmak için hangi ifade kullanılır?",
+    "translation": "start-up hissesi",
+    "context": "Girişimcilik ve iş dünyası sohbetlerinde en popüler terimlerden biridir. Silikon Vadisi kahvelerinde masaların vazgeçilmez konusudur!",
     "options": [
-      "Amateur player",
-      "CEO",
-      "Tourist",
-      "Chef"
+      "startup stake",
+      "coffee break",
+      "market loss",
+      "office tour"
     ],
-    "correctAnswer": "Amateur player",
+    "correctAnswer": "startup stake",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126123103,
+    "id": 127010103,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Let us _____ the new tech gadget after the holidays.",
-    "translation": "Kendini ödüllendirmek / Keyif yapmak",
-    "context": "Tatil dönüşü akıllı saat alıp kendini ödüllendirdiğinde 'I need to treat myself' kalıbını kahve içerken rahatça kullanabilirsin.",
+    "phrase": "Let us celebrate the _____ year with our friends!",
+    "translation": "yeni",
+    "context": "Yılbaşı partilerinde geri sayım biter bitmez herkes birbirine bu kelimeyle seslenir. Kutlamaların neşeli ve enerjik ruhunu taşır.",
     "options": [
-      "treat yourself",
-      "break it",
-      "lose money",
+      "new",
+      "old",
+      "bad",
+      "sad"
+    ],
+    "correctAnswer": "new",
+    "category": "CASUAL",
+    "variations": [
+      "Happy new year to everyone!",
+      "This is a new beginning for us."
+    ]
+  },
+  {
+    "id": 127010104,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "Our team will _____ the championship this weekend.",
+    "translation": "kazanmak",
+    "context": "Maç izlerken tezahürat yaparken ya da kendi takımının galibiyetini kutlarken dilinden düşmeyecek en coşkulu fiildir.",
+    "options": [
+      "win",
+      "lose",
+      "run",
+      "sit"
+    ],
+    "correctAnswer": "win",
+    "category": "MIXED",
+    "variations": [
+      "We hope to win the game.",
+      "They want to win the cup."
+    ]
+  },
+  {
+    "id": 127010105,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "We must _____ all obstacles to reach our travel destination.",
+    "translation": "üstesinden gelmek",
+    "context": "Seyahat esnasında trenin iptal olması veya yolun kapanması gibi aksiliklerle karşılaştığında morali bozmayıp bu kelimeyi hatırlamalısın!",
+    "options": [
+      "overcome",
+      "create",
+      "forget",
       "ignore"
     ],
-    "correctAnswer": "treat yourself",
-    "category": "CASUAL",
-    "variations": [
-      "Go ahead and treat yourself to a nice dinner.",
-      "You should treat yourself after working hard."
-    ]
-  },
-  {
-    "id": 126123104,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "BEGINNER",
-    "phrase": "Kış tatilinde veya seyahat ederken buzlu yollara karşı yapılan uyarılar için hangi ifade kullanılır?",
-    "translation": "Buzlu yüzeyler için sarı uyarı",
-    "context": "Hava durumu bültenlerinde ve seyahat planı yaparken buzlanma uyarılarını anlamak için bu ifade çok önemlidir.",
-    "options": [
-      "Yellow weather warning for icy surfaces",
-      "Sunny beach day",
-      "Heavy rain shower",
-      "Hot summer heatwave"
-    ],
-    "correctAnswer": "Yellow weather warning for icy surfaces",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126123105,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The company reported a major security _____ involving customer data.",
-    "translation": "Veri sızıntısı / Güvenlik ihlali",
-    "context": "Teknoloji haberlerinde siber saldırıları konuşurken 'data breach' kelimesi oldukça popülerdir. İş yerinde IT departmanı uyarı yaparken sıkça duyarız.",
-    "options": [
-      "breach",
-      "success",
-      "party",
-      "holiday"
-    ],
-    "correctAnswer": "breach",
-    "category": "BUSINESS",
-    "variations": [
-      "The recent cyber breach affected millions of users.",
-      "Preventing a security breach requires strong passwords."
-    ]
-  },
-  {
-    "id": 126123106,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "Uluslararası siyasi gerginlik haberlerinde geçen 'locked and loaded' deyiminin en yakın anlamı nedir?",
-    "translation": "Çatışmaya veya operasyona tamamen hazır durumda",
-    "context": "Savaş ve kriz haberlerinde liderlerin açıklamalarını takip ederken bu askeri kökenli deyimle sıkça karşılaşırız.",
-    "options": [
-      "Fully prepared and ready for action",
-      "Sleeping peacefully",
-      "Relaxing on vacation",
-      "Canceling the meeting"
-    ],
-    "correctAnswer": "Fully prepared and ready for action",
-    "category": "MIXED",
-    "variations": []
-  },
-  {
-    "id": 126123107,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "Geothermal energy will help _____ the power grid next year.",
-    "translation": "Yeniden şekillendirmek / Dönüştürmek",
-    "context": "Yeni enerji teknolojilerini konuşurken 'reshape the grid' ifadesi geleceğin trendlerini anlatır.",
-    "options": [
-      "reshape",
-      "destroy",
-      "forget",
-      "hide"
-    ],
-    "correctAnswer": "reshape",
+    "correctAnswer": "overcome",
     "category": "TRAVEL",
     "variations": [
-      "New technologies will reshape our daily lives.",
-      "The startup aims to reshape the energy market."
+      "You can overcome any difficulty.",
+      "We must overcome the travel delays."
     ]
   },
   {
-    "id": 126123108,
+    "id": 127010106,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "INTERMEDIATE",
-    "phrase": "Maç sonu analizlerinde teknik direktörün takımın performansını eleştirirken kullandığı 'Not acceptable' ifadesi ne anlama gelir?",
-    "translation": "Kabul edilemez / Yetersiz",
-    "context": "Spor programlarında veya iş yerinde başarısız bir sonuç alındığında yöneticilerin ilk söylediği sert ama net tepki cümlesidir.",
+    "phrase": "İş dünyasında başarısız olan veya kapanan projeler için hangi deyim kullanılır?",
+    "translation": "yapay zeka mezarlığı",
+    "context": "Teknoloji dünyasında tutunamayan fikirler için mizahi bir yaklaşımdır. Kahve molasında eski projelerden bahsederken havalı durur.",
     "options": [
-      "Unacceptable and poor performance",
-      "Great job done",
-      "Very funny moment",
-      "Amazing weather today"
+      "The AI graveyard",
+      "The fast track",
+      "The smart office",
+      "The happy hour"
     ],
-    "correctAnswer": "Unacceptable and poor performance",
-    "category": "CASUAL",
+    "correctAnswer": "The AI graveyard",
+    "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126123109,
+    "id": 127010107,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "The artificial intelligence creates _____ math theories.",
+    "translation": "garip",
+    "context": "Yapay zekanın insan beynini zorlayan acayip fikirler üretmesi durumunda hayretle kullanılır. Sokakta şaşkınlık bildirmek için harikadır.",
+    "options": [
+      "strange",
+      "boring",
+      "flat",
+      "weak"
+    ],
+    "correctAnswer": "strange",
+    "category": "CASUAL",
+    "variations": [
+      "I heard a strange noise outside.",
+      "That is a strange idea for a startup."
+    ]
+  },
+  {
+    "id": 127010108,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "Both players are level with a semi-final spot up for _____.",
+    "translation": "kapışma / tehlikede olma",
+    "context": "Heyecanlı bir dart veya futbol maçında son vuruş yapılırken spikerlerin en çok kullandığı deyimdir. Rekabetin doruk noktasını gösterir.",
+    "options": [
+      "grabs",
+      "sleep",
+      "lunch",
+      "walk"
+    ],
+    "correctAnswer": "grabs",
+    "category": "MIXED",
+    "variations": [
+      "The championship trophy is up for grabs.",
+      "Great opportunities are up for grabs."
+    ]
+  },
+  {
+    "id": 127010109,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Rescue teams are searching for survivors after the deadly _____ in the mountains.",
-    "translation": "Çığ düşmesi",
-    "context": "Kış aylarında dağlık bölgelerdeki felaket haberlerinde 'avalanche' kelimesi korkutucu ama bilinmesi gereken bir doğa olaydır.",
+    "phrase": "Rescue teams searched for people missing after the _____.",
+    "translation": "çığ",
+    "context": "Kış dağcılığı yaparken veya dağ köylerindeki hava olaylarından haber bültenlerinde bahsederken karşına çıkacak ciddi bir doğa olayı terimidir.",
     "options": [
       "avalanche",
-      "festival",
-      "concert",
-      "market"
+      "volcano",
+      "tornado",
+      "drought"
     ],
     "correctAnswer": "avalanche",
     "category": "TRAVEL",
     "variations": [
-      "The skiers were warned about a possible avalanche.",
-      "An unexpected avalanche blocked the mountain pass."
+      "The avalanche blocked the mountain road.",
+      "Skiers were warned about a sudden avalanche."
     ]
   },
   {
-    "id": 126123110,
+    "id": 127010110,
     "type": "QUIZ_MULTIPLE_CHOICE",
     "level": "ADVANCED",
-    "phrase": "Finans piyasaları ve tahmin borsaları (prediction markets) hakkında yapılan bir analizde küçük yatırımcıların dezavantajlı durumunu anlatan 'stacked against the little guy' ifadesi neyi vurgular?",
-    "translation": "Sistemin sıradan ve küçük yatırımcının aleyhine işlemesini",
-    "context": "Finans ve ekonomi haberlerinde büyük balıkların küçükleri ezdiğini anlatırken kullanılan harika bir deyimdir.",
+    "phrase": "Hukuki bir davada mahkumiyet kararını temyize götürmek veya mücadele etmek anlamındaki ifade hangisidir?",
+    "translation": "suçlu bulunmasına karşı mücadele etmek",
+    "context": "Hukuk dramalarında ve büyük iş dünyası skandallarında mahkeme koridorlarında geçen haberlerin ana temasıdır.",
     "options": [
-      "The system is rigged or unfair for ordinary people",
-      "Everyone makes a huge profit easily",
-      "The game is designed for children",
-      "Small businesses get free funding"
+      "fighting her conviction",
+      "signing a new contract",
+      "launching a startup",
+      "winning the match"
     ],
-    "correctAnswer": "The system is rigged or unfair for ordinary people",
+    "correctAnswer": "fighting her conviction",
     "category": "BUSINESS",
     "variations": []
   },
   {
-    "id": 126123111,
+    "id": 127010111,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Diplomatic talks helped to arrange a successful prisoner _____.",
-    "translation": "Değişke / Tutsak değişimi",
-    "context": "Savaş ve barış anlaşmaları haberlerinde 'prisoner swap' terimi devletler arası diplomatik pazarlıkları özetler.",
+    "phrase": "Cities around the world celebrated with _____ fireworks.",
+    "translation": "göz alıcı / muhteşem",
+    "context": "Yılbaşı gecesi gökyüzünü kaplayan devasa havai fişek gösterilerini izlerken hayranlıkla mırıldanacağın en şık sıfattır.",
     "options": [
-      "swap",
-      "party",
-      "flight",
-      "sale"
+      "spectacular",
+      "silent",
+      "hidden",
+      "broken"
     ],
-    "correctAnswer": "swap",
-    "category": "MIXED",
+    "correctAnswer": "spectacular",
+    "category": "CASUAL",
     "variations": [
-      "The historic prisoner swap brought families together.",
-      "Both countries agreed on a peaceful prisoner swap."
+      "The view from the hotel was spectacular.",
+      "We had a spectacular night out."
     ]
   },
   {
-    "id": 126123112,
-    "type": "QUIZ_MULTIPLE_CHOICE",
+    "id": 127010112,
+    "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "Spor dünyasında oyuncuların performans yarışını ve kıyasıya rekabeti anlatan 'race heats up' deyimi hangi durumu ifade eder?",
-    "translation": "Rekabetin kızışması ve heyecanın artması",
-    "context": "Sezon sonuna doğru şampiyonluk yarışının kızıştığını yabancı spor spikerlerinden naklen dinlerken bu deyimi duyarsın.",
+    "phrase": "The strong team will _____ the division title tonight.",
+    "translation": "kesinleştirmek / garantilemek",
+    "context": "Spor liglerinde şampiyonluk ipini göğüsleme anında spikerlerin coşkuyla bağırdığı profesyonel bir terimdir.",
     "options": [
-      "Competition becomes much more intense and exciting",
-      "The weather is getting very hot outdoors",
-      "Players are taking a long summer break",
-      "The match is delayed due to rain"
+      "clinch",
+      "release",
+      "forget",
+      "borrow"
     ],
-    "correctAnswer": "Competition becomes much more intense and exciting",
-    "category": "CASUAL",
-    "variations": []
+    "correctAnswer": "clinch",
+    "category": "MIXED",
+    "variations": [
+      "They managed to clinch the victory.",
+      "Our team can clinch the title today."
+    ]
   }
 ]
