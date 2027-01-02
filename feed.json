@@ -1,233 +1,242 @@
 [
   {
-    "id": 127010101,
+    "id": 127010201,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "The flight was delayed because of the heavy _____.",
-    "translation": "kar",
-    "context": "Havaalanında uçuşların iptal edildiğini duyduğunda bu kelimeyi hemen kullanırsın! Kış tatillerinde dışarı çıkarken dostlarına hava durumunu özetlemek için birebirdir.",
+    "phrase": "The flight was delayed because a massive snow _____ hit the region.",
+    "translation": "Kar fırtınası",
+    "context": "Havaalanında veya sokakta ani hava değişimlerinden bahsederken bu kelimeyi yapıştır gitsin! Storm kelimesiyle birleşince ortalığı kasıp kavuran bir hava olayını anlatır, tam seyahat çilesidir.",
     "options": [
-      "snow",
-      "sun",
+      "storm",
       "rain",
+      "sun",
       "wind"
     ],
-    "correctAnswer": "snow",
+    "correctAnswer": "storm",
     "category": "TRAVEL",
     "variations": [
-      "We saw heavy snow during our trip.",
-      "The road was closed due to snow."
+      "A huge snow storm cancelled our weekend trip.",
+      "Be careful driving during the snow storm."
     ]
   },
   {
-    "id": 127010102,
-    "type": "QUIZ_MULTIPLE_CHOICE",
+    "id": 127010202,
+    "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Startup dünyasında yeni bir yatırıma ortak olmak için hangi ifade kullanılır?",
-    "translation": "start-up hissesi",
-    "context": "Girişimcilik ve iş dünyası sohbetlerinde en popüler terimlerden biridir. Silikon Vadisi kahvelerinde masaların vazgeçilmez konusudur!",
+    "phrase": "Our company had to _____ a new manager for the local branch.",
+    "translation": "Atamak, görevlendirmek",
+    "context": "Şirketler yeni birini işe başlattığında veya bir pozisyona getirdiğinde bu havalı fişi kullanır. Spor kulüpleri de yeni teknik direktör getirdiklerinde hep bu kelimeyi seçer!",
     "options": [
-      "startup stake",
-      "coffee break",
-      "market loss",
-      "office tour"
+      "appoint",
+      "dismiss",
+      "leave",
+      "forget"
     ],
-    "correctAnswer": "startup stake",
+    "correctAnswer": "appoint",
     "category": "BUSINESS",
-    "variations": []
-  },
-  {
-    "id": 127010103,
-    "type": "QUIZ_COMPLETION",
-    "level": "BEGINNER",
-    "phrase": "Let us celebrate the _____ year with our friends!",
-    "translation": "yeni",
-    "context": "Yılbaşı partilerinde geri sayım biter bitmez herkes birbirine bu kelimeyle seslenir. Kutlamaların neşeli ve enerjik ruhunu taşır.",
-    "options": [
-      "new",
-      "old",
-      "bad",
-      "sad"
-    ],
-    "correctAnswer": "new",
-    "category": "CASUAL",
     "variations": [
-      "Happy new year to everyone!",
-      "This is a new beginning for us."
+      "They decided to appoint a new CEO today.",
+      "The board will appoint him next week."
     ]
   },
   {
-    "id": 127010104,
+    "id": 127010203,
     "type": "QUIZ_COMPLETION",
     "level": "BEGINNER",
-    "phrase": "Our team will _____ the championship this weekend.",
-    "translation": "kazanmak",
-    "context": "Maç izlerken tezahürat yaparken ya da kendi takımının galibiyetini kutlarken dilinden düşmeyecek en coşkulu fiildir.",
+    "phrase": "I need to _____ my social media feed to stop seeing boring stuff.",
+    "translation": "Kontrolü ele almak, düzenlemek",
+    "context": "Sosyal medyada kaybolduğunda ve algoritma seni delirttiğinde 'feed' üzerindeki hakimiyeti geri almak için tam bu kalıbı patlatırsın!",
     "options": [
-      "win",
+      "regain control of",
       "lose",
-      "run",
-      "sit"
-    ],
-    "correctAnswer": "win",
-    "category": "MIXED",
-    "variations": [
-      "We hope to win the game.",
-      "They want to win the cup."
-    ]
-  },
-  {
-    "id": 127010105,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "We must _____ all obstacles to reach our travel destination.",
-    "translation": "üstesinden gelmek",
-    "context": "Seyahat esnasında trenin iptal olması veya yolun kapanması gibi aksiliklerle karşılaştığında morali bozmayıp bu kelimeyi hatırlamalısın!",
-    "options": [
-      "overcome",
-      "create",
       "forget",
-      "ignore"
+      "delete"
     ],
-    "correctAnswer": "overcome",
-    "category": "TRAVEL",
-    "variations": [
-      "You can overcome any difficulty.",
-      "We must overcome the travel delays."
-    ]
-  },
-  {
-    "id": 127010106,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "INTERMEDIATE",
-    "phrase": "İş dünyasında başarısız olan veya kapanan projeler için hangi deyim kullanılır?",
-    "translation": "yapay zeka mezarlığı",
-    "context": "Teknoloji dünyasında tutunamayan fikirler için mizahi bir yaklaşımdır. Kahve molasında eski projelerden bahsederken havalı durur.",
-    "options": [
-      "The AI graveyard",
-      "The fast track",
-      "The smart office",
-      "The happy hour"
-    ],
-    "correctAnswer": "The AI graveyard",
-    "category": "BUSINESS",
-    "variations": []
-  },
-  {
-    "id": 127010107,
-    "type": "QUIZ_COMPLETION",
-    "level": "INTERMEDIATE",
-    "phrase": "The artificial intelligence creates _____ math theories.",
-    "translation": "garip",
-    "context": "Yapay zekanın insan beynini zorlayan acayip fikirler üretmesi durumunda hayretle kullanılır. Sokakta şaşkınlık bildirmek için harikadır.",
-    "options": [
-      "strange",
-      "boring",
-      "flat",
-      "weak"
-    ],
-    "correctAnswer": "strange",
+    "correctAnswer": "regain control of",
     "category": "CASUAL",
     "variations": [
-      "I heard a strange noise outside.",
-      "That is a strange idea for a startup."
+      "She wants to regain control of her daily schedule.",
+      "It is time to regain control of your habits."
     ]
   },
   {
-    "id": 127010108,
+    "id": 127010204,
+    "type": "QUIZ_COMPLETION",
+    "level": "BEGINNER",
+    "phrase": "Tourists got stuck in the heavy snow and needed a _____.",
+    "translation": "Yaşam çizgisi, kurtarıcı destek",
+    "context": "Mahsur kaldığında seni hayata bağlayan o muhteşem kurtarıcı köylü dayı veya sıcak çorba var ya, işte tam o can simidi duruma bu isim verilir.",
+    "options": [
+      "lifeline",
+      "hotel",
+      "map",
+      "ticket"
+    ],
+    "correctAnswer": "lifeline",
+    "category": "MIXED",
+    "variations": [
+      "My phone charger is my absolute lifeline.",
+      "Locals became a true lifeline for the tourists."
+    ]
+  },
+  {
+    "id": 127010205,
     "type": "QUIZ_COMPLETION",
     "level": "INTERMEDIATE",
-    "phrase": "Both players are level with a semi-final spot up for _____.",
-    "translation": "kapışma / tehlikede olma",
-    "context": "Heyecanlı bir dart veya futbol maçında son vuruş yapılırken spikerlerin en çok kullandığı deyimdir. Rekabetin doruk noktasını gösterir.",
+    "phrase": "Cuba claims that those drones were for _____ use only.",
+    "translation": "Savunma amaçlı",
+    "context": "Askeri ve diplomatik krizlerde ülkeler saldırı yaptıklarında bile 'biz sadece kendimizi koruyoruz' demek için bu kelimeyi dilinden düşürmez.",
     "options": [
-      "grabs",
-      "sleep",
-      "lunch",
-      "walk"
+      "defensive",
+      "aggressive",
+      "sporty",
+      "casual"
     ],
-    "correctAnswer": "grabs",
+    "correctAnswer": "defensive",
     "category": "MIXED",
     "variations": [
-      "The championship trophy is up for grabs.",
-      "Great opportunities are up for grabs."
+      "The army took a defensive position quickly.",
+      "His reaction was purely defensive."
     ]
   },
   {
-    "id": 127010109,
+    "id": 127010206,
     "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Rescue teams searched for people missing after the _____.",
-    "translation": "çığ",
-    "context": "Kış dağcılığı yaparken veya dağ köylerindeki hava olaylarından haber bültenlerinde bahsederken karşına çıkacak ciddi bir doğa olayı terimidir.",
+    "level": "INTERMEDIATE",
+    "phrase": "Robot startups are using _____ to raise money and go public fast.",
+    "translation": "Özel amaçlı satın alma şirketi",
+    "context": "Borsa dünyasının en hızlı ve çılgın yoludur. Şirketler halka açılma sürecini hızlandırmak için bu finansal kestirme yola bayılır.",
     "options": [
-      "avalanche",
-      "volcano",
-      "tornado",
-      "drought"
+      "SPACs",
+      "banks",
+      "loans",
+      "debts"
     ],
-    "correctAnswer": "avalanche",
-    "category": "TRAVEL",
-    "variations": [
-      "The avalanche blocked the mountain road.",
-      "Skiers were warned about a sudden avalanche."
-    ]
-  },
-  {
-    "id": 127010110,
-    "type": "QUIZ_MULTIPLE_CHOICE",
-    "level": "ADVANCED",
-    "phrase": "Hukuki bir davada mahkumiyet kararını temyize götürmek veya mücadele etmek anlamındaki ifade hangisidir?",
-    "translation": "suçlu bulunmasına karşı mücadele etmek",
-    "context": "Hukuk dramalarında ve büyük iş dünyası skandallarında mahkeme koridorlarında geçen haberlerin ana temasıdır.",
-    "options": [
-      "fighting her conviction",
-      "signing a new contract",
-      "launching a startup",
-      "winning the match"
-    ],
-    "correctAnswer": "fighting her conviction",
+    "correctAnswer": "SPACs",
     "category": "BUSINESS",
-    "variations": []
+    "variations": [
+      "SPACs are back in the tech market again.",
+      "Many robotics firms chose SPACs for funding."
+    ]
   },
   {
-    "id": 127010111,
+    "id": 127010207,
     "type": "QUIZ_COMPLETION",
-    "level": "ADVANCED",
-    "phrase": "Cities around the world celebrated with _____ fireworks.",
-    "translation": "göz alıcı / muhteşem",
-    "context": "Yılbaşı gecesi gökyüzünü kaplayan devasa havai fişek gösterilerini izlerken hayranlıkla mırıldanacağın en şık sıfattır.",
+    "level": "INTERMEDIATE",
+    "phrase": "The sky turned dark as clouds of smoke began to _____ the area.",
+    "translation": "Doldurmak, kaplamak, göndermek",
+    "context": "Patlama veya yangın haberlerinde gökyüzünün dumanla kaplandığını anlatmak için kullanılan en dramatik fiştir.",
     "options": [
-      "spectacular",
-      "silent",
-      "hidden",
-      "broken"
+      "send into",
+      "clean",
+      "wash",
+      "paint"
     ],
-    "correctAnswer": "spectacular",
+    "correctAnswer": "send into",
     "category": "CASUAL",
     "variations": [
-      "The view from the hotel was spectacular.",
-      "We had a spectacular night out."
+      "The explosion will send smoke into the sky.",
+      "The loud noise sent panic into the crowd."
     ]
   },
   {
-    "id": 127010112,
+    "id": 127010208,
+    "type": "QUIZ_COMPLETION",
+    "level": "INTERMEDIATE",
+    "phrase": "We are looking forward to seeing the next solar _____ in 2027.",
+    "translation": "Güneş tutulması",
+    "context": "Gökyüzü meraklılarının coştuğu, herkesin o özel gözlükleri takıp sokağa fırladığı muazzam kozmik şölen için kullanılır.",
+    "options": [
+      "eclipse",
+      "storm",
+      "rain",
+      "flash"
+    ],
+    "correctAnswer": "eclipse",
+    "category": "TRAVEL",
+    "variations": [
+      "People traveled miles to watch the solar eclipse.",
+      "A total solar eclipse is a rare spectacle."
+    ]
+  },
+  {
+    "id": 127010209,
     "type": "QUIZ_COMPLETION",
     "level": "ADVANCED",
-    "phrase": "The strong team will _____ the division title tonight.",
-    "translation": "kesinleştirmek / garantilemek",
-    "context": "Spor liglerinde şampiyonluk ipini göğüsleme anında spikerlerin coşkuyla bağırdığı profesyonel bir terimdir.",
+    "phrase": "Artificial intelligence can now _____ strange math formulas on its own.",
+    "translation": "Ortaya çıkarmak, üretmek, bulmak",
+    "context": "Yapay zeka laboratuvarlarında makineler o kadar kafayı sıyırır ki, insan matbaacılığının bile anlamadığı formüller üretirler. İşte bu yaratım süreci için bu fiir kullanılır.",
     "options": [
-      "clinch",
-      "release",
-      "forget",
-      "borrow"
+      "come up with",
+      "give up",
+      "put down",
+      "take off"
     ],
-    "correctAnswer": "clinch",
+    "correctAnswer": "come up with",
+    "category": "CASUAL",
+    "variations": [
+      "Can you come up with a better idea?",
+      "The team came up with a brilliant solution."
+    ]
+  },
+  {
+    "id": 127010210,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Political tensions continue to _____ old conflicts in the region.",
+    "translation": "Yeniden alevlendirmek, yeniden başlatmak",
+    "context": "Siyasetçiler iki kelime edip ortalığı birbirine kattığında, sönmek üzere olan ateşi körüklediklerini belirtmek için bu havalı fiş kullanılır.",
+    "options": [
+      "reignite",
+      "extinguish",
+      "cool",
+      "freeze"
+    ],
+    "correctAnswer": "reignite",
+    "category": "BUSINESS",
+    "variations": [
+      "The speech helped reignite the old debate.",
+      "Do not reignite past arguments."
+    ]
+  },
+  {
+    "id": 127010211,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "Turbulent times are ahead for farming due to unpredictable _____.",
+    "translation": "Hava durumu, iklim koşulları",
+    "context": "Çiftçilerin tarlada dua ederken izlediği, bir gün kar bir gün güneş çıkartan o çılgın atmosfer olayları bütünüdür.",
+    "options": [
+      "weather",
+      "traffic",
+      "market",
+      "policy"
+    ],
+    "correctAnswer": "weather",
+    "category": "TRAVEL",
+    "variations": [
+      "Bad weather ruined our travel plans.",
+      "Farmers must adapt to changing weather."
+    ]
+  },
+  {
+    "id": 127010212,
+    "type": "QUIZ_COMPLETION",
+    "level": "ADVANCED",
+    "phrase": "The government decided to _____ a final startup stake before the deadline.",
+    "translation": "Sıkıştırmak, araya kaynatmak, son anda eklemek",
+    "context": "Bürokratların mesai bitimine beş kala apar topar dosya imzalatması durumunu anlatan harika bir deyimsel fiştir.",
+    "options": [
+      "squeeze in",
+      "throw out",
+      "break down",
+      "turn off"
+    ],
+    "correctAnswer": "squeeze in",
     "category": "MIXED",
     "variations": [
-      "They managed to clinch the victory.",
-      "Our team can clinch the title today."
+      "Let us squeeze in a quick meeting before lunch.",
+      "Can we squeeze in one more question?"
     ]
   }
 ]
